@@ -1,0 +1,26 @@
+---
+tags:
+  - Microbiology
+---
+> [!infobox|right wikipedia]+ 
+> # Enzymes and Nucleic Acid Chemistry
+> 
+
+
+
+|                                                              |                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **DNA Polymerase**                      | Catalyze DNA replication in the **5' to 3' **direction<br><br>Heat stable; Taq Polymerase (derived from: Thermus aquaticus)                                                                                                                                                                                                                                                                                            |
+| **DNA**-dependent RNA polymerase        | Copy a template strand of **DNA into RNA**<br><br>POL I & III (synthesize NONcoding RNA)<br>POL II (synthesize mRNA)                                                                                                                                                                                                                                                                                                   |
+| **RNA**-dependent RNA polymerase        | Copy a template strand of **RNA into RNA**                                                                                                                                                                                                                                                                                                                                                                             |
+| **DNA Ligase**                          | Catalyzes formation of **phosphodiester bonds** between nucleotides                                                                                                                                                                                                                                                                                                                                                    |
+| **ENDOnuclease**                        | **Cleave the sugar-phosphate bonds** within a strand of DNA, **generating either BLUNT ENDS or a 5’ and 3’ OVERHANG**                                                                                                                                                                                                                                                                                                  |
+| **EXOnuclease**                         | **Removes nucleotides** from ends of single stranded DNA (results to formation of blunt ends: used for molecular cloning processes)                                                                                                                                                                                                                                                                                    |
+| **Reverse Transcriptase**               | - **RNA-dependent DNA polymerase**<br>- Uses a **hairpin formation** on the end of the newly synthesized DNA strand **to prime synthesis of the complementary DNA strand.**<br><br>![[Pasted image 20240516202403.png]]                                                                                                                                                                           |
+| **Primers** (made up of: 15 - 30 bases) | - **Short sequences of DNA** that will **hybridize to a target** and **direct polymerases to the target sequence** to be copied by the polymerase. <br>- PRIMER PAIRS should have **SIMILAR melting temperatures**  <br><br>- Tm too HIGH: **mishybridization** (results to: **F POSitive rx**)  <br>- Tm too LOW: **lack of hybridization** (results to: **F NEGative rx**) |
+| **Probes**                              | A segment of nucleic acid (DNA probes), **complementary to the target sequence**, with a covalently attached **reporter molecule**                                                                                                                                                                                                                                                                                     |
+
+
+
+
+[[Molecular Biology (ASCPi)#Enzymes and Nucleic Acid Chemistry|*]]

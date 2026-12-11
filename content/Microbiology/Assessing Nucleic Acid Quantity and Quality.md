@@ -1,0 +1,17 @@
+---
+tags:
+  - Microbiology
+---
+> [!infobox|right wikipedia]+ 
+> # Assessing Nucleic Acid Quantity and Quality
+> 
+
+
+| Method                            | Remarks                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Spectrophotometry**             | - Quantification is based on the principle that, because of **adenine residues**, nucleic acids adsorb light at **260nm**. <br>**Concentration (ug/mL) = (OD260 x df x absorptivity constant)**<br>Absorptivity const.: **DNA (50ug/mL)**, **RNA (40ug/mL)**<br><br>- Protein adsorbs light at **280 nm** (influenced by AA **Tryptophan**). Assessment of **purity** is achieved by examining the **260/280 ratio**.<br>-- good quality DNA (1.6 - 2.0)<br>-- good quality RNA (2.0 - 2.3)<br><br>Other wavelengths can be used for contamination (peak absorbance): **Phenol (270nm), Thiocyanate (230nm)** |
+| **Fluorometry**                   | - Measures nucleic acid concentration in association with **specific dyes** to intact dsDNA or ssDNA or RNA <br>- **Hoechst 33258**: **most common fluorescent dye** used for **DNA concentration measurement**                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Electrophoresis** (agarose gel) | - High-molecular-weight DNA or RNA will produce **strong bands with low mobility** <br>- **Smearing of bands** is generally indicative of **nucleic acid degradation** and may indicate that the quality is **UNACCEPTABLE for downstream molecular applications**.                                                                                                                                                                                                                                                                                                                                           |
+
+
+[[Molecular Biology (ASCPi)#ASSESSING NUCLEIC ACID QUANTITY AND QUALITY|*]]

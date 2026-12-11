@@ -1,0 +1,23 @@
+---
+tags:
+  - rcMicro
+  - Microbiology
+---
+> [!infobox|right wikipedia]+ 
+> # Plating Media for Anaerobes
+> 
+
+
+| MEDIUM                                                                       | USE                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ---------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Bacteroides bile-esculin agar (BBE)**                 | Selective differential medium for isolation and identification of **[[Bacteroides fragilis]]**.<br><br>**Bile salts** and **gentamicin** act as INHIBITORS.<br><br>Hydrolysis of esculin indicated by BLACKENING of agar.                                                                                                                                         |
+| **Blood agar, anaerobic, CDC**                          | Enrichment medium for isolation of fastidious anaerobes.<br><br>Contains **yeast extract, L-cysteine, hemin**, and **vitamin K**. Nonselective.                                                                                                                                                                                                                                        |
+| **Cycloserine cefoxitin fructose egg yolk agar (CCFA)** | Selective medium for **[[Clostridium difficile]]**                                                                                                                                                                                                                                                                                                                                                          |
+| **Cooked meat medium**                                  | For isolation of anaerobes, especially pathogenic **Clostridium**                                                                                                                                                                                                                                                                                                                                           |
+| **Egg-yolk agar (EYA)**                                 | For determination of **lecithinase and lipase production** by **clostridia** and **fusobacteria**                                                                                                                                                                                                                                                                                      |
+| **Laked kanamycin-vancomycin blood agar (LKV)**         | Selective medium for **Bacteroides** and **Prevotella**                                                                                                                                                                                                                                                                                                                                |
+| **Phenylethyl alcohol agar (PEA)**                      | INHIBITS enteric **gram-negative rods** and **swarming by some clostridia**                                                                                                                                                                                                                                                                                                                                                      |
+| **Thioglycollate broth (THIO)**                         | **All-purpose medium** that supports the growth of **most aerobes and anaerobes**. <br>Can be used as a backup broth to **detect organisms present in small numbers** or anaerobes.<br><br>**Thioglycollate** acts as a REDUCING AGENT. <br>**Aerobes grow at TOP**, **strict anaerobes at BOTTOM**, **facultative anaerobes THROUGHOUT**.<br><br>Store at room temperature and boil and cool prior to use. |
+
+
+[[Microbiology - Handouts#5 PLATING MEDIA FOR ANAEROBES|*]]

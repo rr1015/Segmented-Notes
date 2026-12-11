@@ -1,0 +1,20 @@
+---
+tags:
+  - Microbiology
+---
+> [!infobox|right wikipedia]+ 
+> # Isolation of Nucleic Acid
+> 
+
+
+> [!NOTE]+
+> - Extraction methods (isolate nucleic acid from other cell components while rendering the sample noninfectious)
+
+| Method                                                           | Remarks                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Silica/solid-phase isolation** method     | - **Nucleic acid will adsorb to silica** at a certain pH and salt concentration. <br>- Sample is applied to column, washed with buffer, and DNA is eluted with water (only appropriate for FRAGMENTED DNA)                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Salting out** method                      | - Cells are **lysed with detergent**. <br>- **DNA is precipitated with *ALCOHOL*** washed, and **dissolved in the appropriate solution** <br><br>↓ pH & ↑ salt conc.: **precipitation of proteins**; <br>appropriate for isolating LARGE amounts of HMW DNA: **Southern Blot**                                                                                                                                                                                                                                                                                                                                                          |
+| **Organic **method (**phenol/ chloroform**) | - Use high salt, low pH and organic reagents.<br>-  **DNA will be in the *AQUEOUS phase***, **proteins in the *INTERPHASE*** and **RNA in the *ORGANIC* phase**. <br>![[Pasted image 20240516211334.png]]<br><br>- Modification with **Guanidium thiocyanate** for recovery of **large quantities of RNA**. **RNA will be in the *AQUEOUS phase***, **DNA in the *INTERPHASE***, **proteins and lipids in the *ORGANIC phase***<br>![[Pasted image 20240516211422.png]]<br><br>Guanidium thiocyanate (denature protein, could separate ribosomal RNA from ribosomes)<br>Can recover **LARGE quantities of nucleic acid**; suitable also for **FRAGMENTED nucleic acids** |
+
+
+[[Molecular Biology (ASCPi)#ISOLATION OF NUCLEIC ACID|*]]
