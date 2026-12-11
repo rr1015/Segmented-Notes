@@ -1,6 +1,5 @@
                      ---
-tags:
-	- micropara
+tags: micropara
 ---
 # **BASIC PARASITOLOGY**
 
