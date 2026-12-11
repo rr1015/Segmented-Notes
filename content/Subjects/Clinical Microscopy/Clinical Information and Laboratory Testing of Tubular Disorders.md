@@ -1,0 +1,18 @@
+---
+tags:
+  - rcCM
+  - Clinical_Microscopy
+---
+> [!infobox|right wikipedia]+ 
+> # Clinical Information and Laboratory Testing of Tubular Disorders
+> 
+
+| Disorder     #big-col-1                                        | Etiology and Clinical Course                                                                                                                                                                                                                                                    | Primary UA result & Other tests                                                                                                                        |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Acute Tubular Necrosis**<br>ODORLESS URINE ☺☺            | - Damage to renal tubular cells caused by **ischemia** ☺ (lack of oxygen, decreased blood flow ↓ ) or **toxic agents** ☺<hr><br>- **Ischemia**: <br>→ **Cardiac Failures**, **Sepsis**, **Anaphylaxis**<br>- **Toxic Agents**: <br>→**Antibiotics**, **Heavy Metals**, **Dyes** | - **Microscopic Hematuria**, **Proteinuria**<br>- **RTE Cells**, **RTE Casts** (hallmark) ☺☺<br>- **Hyaline**, **granular**, **waxy**, **broad** casts |
+| **Fanconi Syndrome** <br>(Generalized failure to reabsorb) | - **Inherited** in association with **Cystinosis** ☺ and **Hartnup Disease** ☺ or **acquired** through exposure to **toxic agents**<br><br>→ Failure of **Tubular Reabsorption** in the **PCT** ø                                                                               | - **Glucosuria**, Normal **Serum Glucose**<br>- Possible **Cystine Crystals**<br>- **Acidic pH**  ↓ (failure to reabsorb Bicarb)                       |
+| **Uromodulin-Associated Kidney Disease** (**UKD**)             | - **Inherited** (**Autosomal Mutation**) defect in the **production** of normal **uromodulin** by the renal tubules and increased **uric acid**  ↑☺ causing **gout**  ↑(as early as teens)                                                                                      | - **Early** Stage: (+) **RTE Cells** ☺<br>- **Late** Stage: Similar to **CGN** ☺                                                                       |
+| **Nephrotic Diabetes Insipidus** (**DI**)                      | - **Inherited** defect (**sex-linked**) of tubular response to **ADH** or acquired from **medications** (**lithium**, **Amphotericin B**)<br><br>→ **Nephrogenic** DI: **Inability to respond** to ADH<br>→ **Neurogenic** DI: **Failure to produce** ADH                       | - Low **S.G**  ↓(As low as **1.001**) ☺<br>- **Polyuria** (**>15 L/day**) ☺<br>- Possible False (-) **Reagent Strip** ☺                                |
+| **Renal Glucosuria**                                           | - **Inherited** **autosomal recessive** trait (Benign disorder)<br>- Defective **renal tubular reabsorbion**  ☺of **glucose** only                                                                                                                                              | - **Glucosuria** (Increased **Urine Glucose**) ↑ ☺<br>- Normal **Serum Glucose**                                                                       |
+
+[[CM - Handouts#CLINICAL INFORMATION AND LABORATORY TESTING OF TUBULAR DISORDERS|*]]

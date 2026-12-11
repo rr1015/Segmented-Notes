@@ -1,0 +1,15 @@
+> [!infobox|right wikipedia]+ 
+> # Fecal Enzymes
+> 
+
+
+> [!NOTE]+
+> - Enzymes supplied to the GI tract by the pancreas are essential for digesting dietary proteins, carbohydrates, and fats.
+> 	- Decreased production of these enzymes (**pancreatic insufficiency**) – associated with **chronic pancreatitis** and **cystic fibrosis**.
+> 	- Steatorrhea occurs, and undigested food appears in the feces.
+> - Analysis of the feces focuses primarily on the proteolytic enzymes **trypsin**, **chymotrypsin**, and **elastase I**.
+
+| #table-column | Chymotrypsin                                                                                                                                                                             | Elastase I                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|               | - capable of gelatin hydrolysis but is most frequently measured by spectrophotometric methods                                                                                            | - an isoenzyme of the enzyme elastase<br>- the enzyme form produced by the pancreas<br>- present in high concentrations in pancreatic secretions<br>- strongly resistant to degradation<br>- accounts for about 6% of all secreted pancreatic enzymes                                                                                                                                                                                         |
+| Fecal         | - more resistant to intestinal degradation<br>- more sensitive indicator of less severe cases of pancreatic insufficiency<br>- remains stable in fecal specimens for up to 10 days at RT | - **strongly resistant to degradation**<br>- **pancreas specific**<br>- concentration is about 5x higher than in pancreatic juice<br>- **not affected by motility disorders or mucosal defects**<br>- can be measured by immunoassay using the ELISA kit<br>  - provides a very sensitive indicator of exocrine pancreatic insufficiency<br>  - specific in differentiating pancreatic from nonpancreatic causes in patients with steatorrhea |

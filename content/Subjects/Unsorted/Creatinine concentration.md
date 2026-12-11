@@ -1,0 +1,4 @@
+- Because there may be technical problems associated with [[amniocentesis]], contamination with maternal urine should be considered in evaluating specimens submitted for amniotic fluid analysis. 
+- Urinary concentrations of ==**creatinine and urea nitrogen** are anywhere from **10 to 50 times** the amniotic fluid concentrations==, and an increased concentration of either in the amniotic fluid would be sensitive indicators of urinary contamination. 
+- Measurements of albumin, total protein, or lactate dehydrogenase would be of little use for this purpose because their relative concentrations in urine and amniotic fluid are not predictably different. 
+- A delta absorbance at 410 nm would be used to assess the presence of bilirubin in the sample, as in assessment of [[erythroblastosis fetalis.]] 

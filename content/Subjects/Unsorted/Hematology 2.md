@@ -1,0 +1,9 @@
+- [[Topic 01 - Specimen Collection and Processing for Hemostasis Testing]]
+- [[Topic 02 - Basic Methods and Specimen Collection in Hematology]]
+- [[Topic 03 - Introduction to Platelets]]
+- [[Topic 04.1 - Platelet Methodologies 1 & 2]]
+- [[Topic 04.2 - Platelet Methodologies 3 & 4]]
+- Topic 05.1 - Hemostasis 1 & 2
+- Topic 05.2 - Hemostasis 3
+- Topic 06 - Coagulation Test
+- Topic 07 - Automation 

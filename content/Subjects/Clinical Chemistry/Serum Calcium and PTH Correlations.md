@@ -1,0 +1,16 @@
+---
+tags:
+  - CCascpi
+  - Clinical_Chemistry
+---
+> [!infobox|right wikipedia]+ 
+> # Serum Calcium and PTH Correlations
+> 
+
+| Possible Causes                                                               | Quick Notes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | iCa2+                      | PTH                        |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- | -------------------------- |
+| **PARATHYROID adenoma/carcinoma**                        | - most common cause of **1° HYPERparathyroidism**<br>- 3 hypo, only 1 hypertrophy (produces PTH)                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | **↑** | **↑** |
+| **METASTATIC carcinoma**                                 | **hyperthyroidism**, **MULTIPLE MYELOMA**, **SARCOIDOSIS**, **iatrogenic** causes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | **↑** | **N** |
+| **Parathyroid hyperplasia**<br>- **4-gland hyperplasia** | **Parathyroid hyperplasia because of an *INHERITED SYNDROME***<br>- **MEN (Multiple Endocrine Neoplasia)**<br>- **Isolated Familial Hyperparathyroidism** (**↑ PTH → ↑ Ca2+**)<br><br>**Parathyroid hyperplasia *SECONDARY TO A DISEASE*** (COMMON FORM OF P HYPERPLASIA)<br>- **Chronic Vitamin D deficiency**<br>- **Chronic kidney disease**<br>- **↓ Ca2+ → ↑ PTH**<br>- PTH ↑ consistently in response to ↓ Ca2+ to normalize levels (PTH  increases when Ca2+ is low) | **↓** | **↑** |
+
+[[CC (ASCPi)#SERUM CALCIUM AND PTH CORRELATIONS|*]]

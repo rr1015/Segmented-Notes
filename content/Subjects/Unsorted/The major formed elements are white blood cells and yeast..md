@@ -1,0 +1,4 @@
+- There are minimal bacteria present in [[Color Plate 46]]. Both ==budding yeast and WBCs predominate== this microscopic field. 
+- Patients with diabetes mellitus are prone to such yeast infections because of the increased glucose in their urine. 
+- The epithelial cells visualized in this field are ***transitional*** and not squamous. They can be distinguished by their ==size (about 15-20 ¼m), **less cytoplasm** than a squamous cell would have, and their **central nucleus==**. Increased squamous epithelial cells would suggest improper collection, whereas <mark style="background: #D2B3FFA6;">transitional cells, if greater than 5 cells/hpf, would indicated pathology</mark>. 
+- There are fewer than 5 RBCs in this field, and that would be below the sensitivity of the blood pad on the reagent strip.

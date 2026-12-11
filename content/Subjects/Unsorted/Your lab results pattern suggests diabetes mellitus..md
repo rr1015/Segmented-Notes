@@ -1,0 +1,1 @@
+- A positive urine glucose plus a positive serum ketone strongly suggest uncontrolled diabetes mellitus. There is an increased rate of fatty acid oxidation occurring in light of the inaccessibility of the glucose, especially to skeletal muscle. If the patient had only been dieting, the glucose would be negative

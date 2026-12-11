@@ -1,0 +1,18 @@
+---
+tags:
+  - rcCM
+  - table
+  - Clinical_Microscopy
+---
+> [!infobox|right wikipedia]+ 
+> # Clinical Information and Laboratory Testing of Interstitial Disorders
+> 
+
+| Disorder                  #big-col-1                                                   | Etiology and Clinical Course                                                                                                                                                                                                                                                                      | Primary UA result & Other tests                                                                                                                                 |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Cystitis** <br>(*Lower* UTI)                                                       | - **Most frequently encountered** UTI ☺<br>- **Ascending** bacterial infection of the **bladder** ☺☺<br><br>→ More often seen in **women** and **children**<br>→ Present with **urinary frequency** and **burning**                                                                               | - **Leukocyturia**, **Bacteriuria**<br>- <br>**Microscopic** Hematuria<br>- **NO CASTS** ø☺☺<br>- Mild **Proteinuria**, Increased **pH** ↑                      |
+| **Acute Pyelonephritis** <br>(*Upper* UTI)                                           | - Infection of the **renal tubules** and **interstitium** ☺<br><br>- related to **interference** of **urine flow** to the bladder, **reflux of urine** from the bladder, and **untreated cystitis**<br><br>→ **Vesicoureteral Reflux (VUR)**<br>→ Obstructions: **Renal Calculi**, **Pregnancy** | - **Leukocyturia**, **Bacteriuria**<br>- **WBC casts** ☺☺<br>- **Bacterial Casts**☺<br>- **Microscopic** Hematuria, **Proteinuria**                            |
+| **Chronic Pyelonephritis**<br>(*Upper* UTI)                                          | - **Recurrent infection** ☺ of the **renal tubules** & **interstitium**<br>→ caused by **congenital** **structural abnormalities** ☺<br>→ affecting **flow of urine**;<br>-  frequently diagnosed in **children**<br><br>- Abnormality results to **reflux nephropathy** ☺                        | - **Leukocyturia**, **Bacteriuria**<br>- **WBC Casts**, **Bacterial Casts**<br>- **Granular**, **Waxy**, **Broad** Casts ☺☺<br>- **Hematuria**, **Proteinuria** |
+| **Acute Interstitial Nephritis** (**AIN**)/<br>**Drug-induced Interstitial Nephritis** | - **Allergic inflammation**  ☺ of the **renal interstitium** <br>→ in response to **certain medications**; ☺<br>-  seen w/ **Skin Rash** ☺<br><br>- **Penicillin**, **NSAIDs**, **Cimetidine**, **Diuretics**                                                                                     | -  **Hematuria**, **Proteinuria**<br>- **NO BACTERIA** ø☺☺<br>- **Leukocyturia** (↑ **Eosinophil**) ☺<br>- **WBC (Eosinophil) Casts** ☺                         |
+
+[[CM - Handouts#CLINICAL INFORMATION AND LABORATORY TESTING OF INTERSTITIAL DISORDERS|*]]

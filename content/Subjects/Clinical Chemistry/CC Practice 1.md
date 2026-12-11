@@ -1,0 +1,157 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+- Clinical Chemistry - Practice Set 1
+- Quiz Questions
+- Two control sera are desirable for each general chemistry procedure. Which of these combinations would be appropriate?
+	- Low normal range and abnormal (low)
+	- High normal range and abnormal (high)
+	- Mean of normal range and abnormal (high)
+	- Abnormal (low) and abnormal (high)
+- Which of the following statements is true of albumin
+	- Its size prevents its passage through even a damaged glomerular barrier
+	- clinical problems are usually related to high serum values
+	- Compared to globulin, it makes up the lesser portion of total protein.
+	- it is produced in the liver
+- The conversion factor for BUN to Urea is 
+	- 6.25
+	- 2.14
+	- 1.10
+	- 3.14
+- Contamination of the glucose reagent with catalase is a problem with which glucose method?
+	- Alkaline cupric ion reduction (neocuproine)
+	- Glucose oxidase
+	- Alkaline ferric ion reduction (ferricyanide)
+	- Hexokinase
+- The most anodic protein on electrophoresis at pH 8.6
+	- alpha-1-globulin
+	- albumin
+	- beta-globulin
+	- gamma-globulin
+- Seliwanoff's Test detects
+	- Lactose
+	- Dextrose
+	- Fructose
+	- Glucose
+- Ethylenediamine tetraacetic acid (EDTA) works as an anticoagulant by
+	- Forming an insoluble complex with calcium
+	- Binding magnesium
+	- Preventing conversion of prothrombin to thrombin
+	- Chelating Calcium
+- The uricase method for uric acid assay depends on
+	- Collection of evolved gas after uricase treatment
+	- Measurement of a blue-violet color
+	- Increase in absorption after uricase treatment
+	- Ultraviolet absorption peak at 290 nm before and after treatment with uricase
+- A diseases state with an elevation of serum uric acid is
+	- Arthritis
+	- Gout
+	- Atherosclerosis
+	- DIabetes
+- Which amino acid cannot rotate polarized light?
+	- Thionine
+	- Histine
+	- Glycine
+	- Cystine
+- Quality control should be used with all procedures to determine
+	- Reliability
+	- Precision
+	- Coefficient of Variation
+	- Accuracy
+- The usual determination of osmolality involves measurement of 
+	- Electrolytes
+	- Sodium and Potassium
+	- pCO2 and pO2
+	- Freezing Point Depression
+- Standard solutions from which 99.5% of the chemical can be retrieved are referred to as
+	- Preset Standards
+	- Primary Standards
+	- Lyophilized Standards
+	- Secondary Standards
+- Which of these statements is NOT applicable to mucoproteins
+	- Hormones and coagulation proteins are included in this class
+	- They are proteins complexed with carbohydrates
+	- They contain more than 4% hexosamine
+	- They are related to glycoproteins
+- Pure water has a pH of
+	- 7.0
+	- 7.4
+	- 9.0
+	- 6.8
+- Hemolyzed serum should not be used for total protein because
+	- Hemoglobin is absorbed at the same wavelength as protein in biuret reagent
+	- Hemoglobin reacts with biuret reagent
+	- The value will be falsely lowered
+	- Of elevated protein amounts in red blood cells as compared to serum
+- As urine is heated, a precipitate appears at 60C and disappears at 100C. The substance present is a:
+	- Bence Jones Protein
+	- Protease
+	- Macroglobulin
+	- Cryoglobulin
+- A normal serum protein electrophoresis has approximately 60% albumin and 5-10% each of the other 4 fractions. If an electrophoretic pattern showed 30% albumin, 4-10% of other fractions except gamma which was 45%, you wuld expect what condition to exist in the patient?
+	- Chronic Lymphocytic Leukemia
+	- Monoclonal Gammopathy
+	- Cirrhosis
+	- Inflammation
+- Which of these substances cannot be preserved by freezing?
+	- BUN
+	- CK Isoenzymes
+	- Prostatic Acid Phosphatase
+	- LD
+- The most precise method for amino acid determination is 
+	- Alkaline oxidation
+	- Color development with Berthelot reagent
+	- Gasometric ninhydrin reaction
+	- Isothermal distillation
+- Which of the proteins is soluble in water?
+	- Histones
+	- Gamma Globulins
+	- Beta Globulins
+	- Albumin
+- Prehepatic bilirubin has which of the following for a protein carrier?
+	- Alpha-2-globulin
+	- Beta globulin
+	- Albumin
+	- Gamma globulin
+- Which of the following is NOT true of the Biuret reaction
+	- It depends on the presence of at least two peptide linkages
+	- It is relatively free from interference by lipids and hemoglobin
+	- It is insensitive to the low protein levels of urine.
+	- It follows Beer's law for a reasonable range of protein
+- The pipette with a bulb close to the delivery tip is used for viscous fluids and is called a
+	- Ostwald-Folin pipette
+	- Lewis-Dahn pipette
+	- Mohr pipette
+	- Volumetric pipette
+- Optical density according to Beer's Law, is
+	- Proportional to the square of the concentration
+	- Inversely proportional to the concentration
+	- Directly proportional to the concentration
+	- Proportional to the square root of the concentration
+- To store a sample for a lipoprotein electrophoresis, one should
+	- Cap and refrigerate
+	- Freeze the sample
+	- Store at room temperature
+	- Instead perform immediately, as lipids are unstable.
+- Untreated urine can be used for the determination of urea by the diacetyl monoxime method because
+	- The method is not measuring ammonia
+	- the increased temperature destroys the ammonia
+	- zinc does not interfere
+	- Dialysis in an autoanalyzer removes interfering substances
+- If a laboratory worker accidentally gets a drop of 0.1 N mineral acid in the eye, you should
+	- Use weak vinegar to wash the eye for this is always  a soothing substance
+	- Use 0.1N base to neutralize the acid and see a physician
+	- Wash the eye immediately with running water and notify a physician
+	- Avoid touching the eye as this is a delicate mechanism, and find a doctor
+- The test that gives a two-to-three (2-3) month picture of a diabetic's glucose level is 
+	- 3 Hour Glucose Tolerance Test
+	- Hemoglobin A1
+	- 2 Hour Postprandial Sugar
+	- Hemoglobin A1c
+- The classic creatinine reaction is that of 
+	- Lloyd
+	- Kjeldahl
+	- Nessler
+	- Jaffe

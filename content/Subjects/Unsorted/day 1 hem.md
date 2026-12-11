@@ -1,0 +1,205 @@
+1 - fatty
+2 plasma
+3 buffy
+4 pcv/rbc
+
+hand wash - at least 15 sec rodak
+- if cm, stras 20 secc
+
+sterilization
+- destruction of all forms of microbial life including **spores**
+
+if sink disinfection
+- 1:5 or 1:10 volume/volume dilution sodium hypochlorite 
+
+phenol based (amphyl)
+- in ph, lysol
+
+- na citrate (light blue)
+	- but can be black (esr)
+	- so memo the anticoag
+
+- red (glass)
+	- no anticoag
+		- so clots 30 - 60 minutes (takes long)
+- red (plastic)
+	- silica clot activator
+		- silica 
+			-  enhance the surface area of platelets
+- lavender glass 
+	- K3 ETA 
+		- aka SEQUESTRENE
+		- liquid form
+		- if short draw, 
+			- overanticoagulation occurs
+				- rbc shrinkage results
+					- falsely decrease
+						- HCT
+						- ESR
+- pink
+	- order of draw still 5, bec still EDTA
+- Na2EDTA
+	- disodium salt EDTA
+	- aka VERSENE
+- LIGHT BLUE
+	-  for coag tests
+	- contains sodium citrate
+	- appropriate blood:anticoagulant ratio
+		- 9:1
+	- comes in 2 concentration
+		- 3.2% - preferred
+		- 3.8%
+			- problem is if sample has high hematocrit, 
+				- since concentration is high, there will be excess unbound citrate
+					- excess unbound citrate leads to 
+						- prolongation of coagulation test
+	- black (Na citrate) B:A
+		- 4:1
+- HEPARIN 
+	- enhances antithrombin 3 
+	- dont use in pbs
+		- causes blue background in pbs
+			- blue because it attracts methylene blue
+- Gray
+	- oxalate ancoagulant
+	- sodium fluoride - antiglycolytic
+		- antiglycolytic bec it inhibits the enzyme enolase by
+			- binding magnesium
+		- dont use gray with sodium fluoride if performing BUN
+			- NaF inhibtis enzyme urease
+			- instead, substitute with Lithium iodoacetate, for BUN
+				- eg for glucose testing, can use Li Iodoacetate 
+				- also color Gray
+					- so gray comes in 2 forms, sodium fluoride & lithium iodoacete
+					- anticoagulant does not change, only antiglycolytic
+- SPS - blood culture
+- Tan
+	- lead teasing
+- Yellow/gray and gold
+	- separator gels DO not used in TDM (Therapeutic Drug Monitoring)
+		- some drugs get absorbed, so no longer measured
+	- Thixotropic property
+		- when viscoity changes when centrifuged
+			- why the gel rises up and separates
+- PERFERRED CONCNETRATION OF ANTICOAGULANTS
+	- OXALATE
+		- 1 - 2 mg/mL of blood
+	- Citrate 
+		- 3.2 - 3.8 g/dL (0.105 or 0.129 M)
+	- EDDTA
+		- 1 - 2 mg/mL of blood or 1.5 mg/mL (Steininger)
+	- Fluoride
+		- 10 mg/mL of blood
+	- Heparin
+		- 0.2 mg/mL of blood
+- iNVERSIONS
+	- red, gold - 5
+		- with activators
+	- glass, red - no invert
+- Complications of Venipuncture
+	- Arteriovenous fistula
+		- abnormal connection or opening
+- Equipments in venipuncture
+	- Needles
+		- 21g, 1.0 - 1.5 inches (steininger)
+		- 21 g, 1 inch (rodaks)
+		- Pediatric Needle
+			- **23 g - 25 g**
+	- Antiseptics
+		- if chem, dont use alcohol
+			- can use benzalkonium chloride
+- Sample Collection
+	- If patient refuses venipuncture
+		- inform the doc, let the doctor do it
+		- inform the nurse, let the nurse do the procedure,
+		- let the patient sign a waiver
+		- **gently persuade the patient** (Rodak)
+	- 
+	- Skin puncture
+		- Newborn, Pediatric patients below 1 y/o
+			- Newborn → **0 - 28 days**
+			- Pediatric patietns below 1 y/o → called infant 
+			- prone to iatrogenic anemia
+		- Adults who are severely burned
+			- dehydration, do not use veni
+		- Elderly patients
+			- veins collapse easily
+		- Capillary Blood
+			- tissue fluid dilutes rbc, hematocrit, hemoglobin, why it goes down ^yz6a3x
+			- Collection sites
+				- Lateral side of the plantar surface
+				- third o
+	- Stress
+		- increase WBC count
+			- Physiologic shift/pseudophillia
+				- marginating pool  → adheres vessel wall 
+				- marginating pool transfers to circulating pool = increase WBC count
+	- Acid base balance
+		- hyperventilation, lose co2, increase ph 
+	- Lipemic → blood becomes turbid
+		- turbidity lead to → increase absorbance 
+			- increase absorbance → increase hemoglobin
+	- Smoking
+		- ↑ WBCs
+		- ↑ Hb 
+			- chronic smokers experience smoking induces emphysema
+			- protein deficiencies in px with emphysema
+				- alpha 1 antitrypsin
+					- degrades elastase (
+						- if alpha 1 deficient, elastase degrades alveoli
+			- in chronic smoker, alpha 1 antitrpysin gets protein substition, still cannot get elastase, 
+			- emphysema → hypoxia → ↑ EPO → ↑ RBC production → ↑ Hb
+- CBC
+	- platelet count not part of CBC
+	- Hemoglobin
+		- 4 heme + 4 globin 
+		- Heme = Fe2+ + PIX → 4 Pyrolle rings (Ratio 1:4)
+		- diurnal variation 
+			- ↑ AM
+			- ↓ Evening
+		- ↓ in supine posture
+		- Methods
+			- Cyanmethemoglobin Method
+				- method used by our machiens
+				- aka modified drabkin's reagent
+				- Hemoglobin to methemoglobin - pot ferricyanide
+				- Reagent Composoitions
+					- Dihydrogen potassium phosphate
+						- shortens the reaction time from 15 - 3 minutes (Brown)
+						- 10 minutes (Rodak) #discrepancy
+					- Nonionic detergent
+				- sulfhemoglobin cannot be oxidized, so cannot be measured
+		- Hematocrit
+			- ~ Machines do not measure hematocrit, only compute
+				- Machine HCT: RBC x MCV / 10
+			- Blood was aspirated to 0.5 mark, diluted up to the 101 mark
+				- 100/0.5 = 200 dilution
+			- Blood was aspirated to 1 mark, diluted up to the 101 mark
+				- 100/1 = 100 dilution
+		- $ WBC ESTIMATE
+			- get ave of 10 hpfs
+			- multiplied by factor 2000
+			- eg 80 in 10 hpf
+				- 80 / 10 = 8 ave
+				- 8 x 2000 = 16000/uL
+		- Differential Count 
+			- Absolute neutrophil count -= % neutrophil x wbc count
+	- RED BLOOD CELL INDICES AND RDW #mnemonic 
+		- ATIS
+		- AHA
+
+
+- Inflammation → ↑ Il-1, Il-2, TNF-A → ↑ APRS →↓ zeta potential → roul → ↑ ESR
+
+- Sickle Cell Tests
+	-  HbS → AA substitute at 16th pos b (146) chain
+		- Glutamate → Valine
+- PNH
+	- lack of CD55 (DAF), CD59 (MIRL)
+	- RBCs sensitive to complement
+	- ~ gold standard to detect → flow cytometry
+	- specimen: sodium citrate
+- 
+  if cells immature → more resistant
+- if used word detectable - liver
+- if use word embryonic = mesoblastic

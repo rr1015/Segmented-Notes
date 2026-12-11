@@ -1,0 +1,21 @@
+- 
+- 
+- ==most anodal== is albumin ^45kgpm
+- Alpha 1 Globulins ^lbldd5
+	- **GC Globulins**
+	- **HDL**
+- Alpha 2 Globulins ^q1zbki
+	- **A2 macroglobulins**
+	- **Ceruloplasmin**
+	- **Haptoglobin**
+- Beta Globulin ^a2c5ph
+	- **Transferrin**
+	- **Hemopexin**
+	- **Complement**
+	- **LDL**
+	- **CRP**
+	- ~ **Fibrinogen**
+		- which of the ff proteins in beta region of serum protein electrophoresis #tips 
+			- exclude fibrinogen bec ==serum does not contain fibrinogen==
+- Gamma globulins ^e86tyq
+	- **Antibodies**

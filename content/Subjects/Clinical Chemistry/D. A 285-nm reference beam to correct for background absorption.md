@@ -1,0 +1,12 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+- D. A 285-nm reference beam to correct for background absorption
+- D Atomic absorption requires a lamp with a ==cathode made from the metal to be assayed==. 
+	- The **lamp** emits the line spectrum of the metal, providing the wavelength that the atoms can absorb. 
+	- The **chopper** ==pulses the source light==, allowing it to be discriminated from light emitted by excited atoms. 
+	- A **monochromator** ==eliminates light emitted by the ideal gas== in the lamp. 
+	- **Deuterium** (==wide bandpass light==) or **Zeeman correction** ==(splitting the incident light into side bands== by a **magnetic field**) 
+		- may be used to ==correct for background absorption.==

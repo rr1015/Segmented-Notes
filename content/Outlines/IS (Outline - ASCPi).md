@@ -1,0 +1,78 @@
+---
+cssclasses:
+  - link-black
+---
+
+
+# Immunoserology #h-title #h-center 
+
+- [[Principles of Immunology]]  %% fold %% 
+	- [[Immune System Physiology]]
+	- [[Acute Phase Reactants]]
+	- [[Phagocytosis]]
+	- [[Lymphoid Organs]]
+	- [[Lymphocytes|Lymphocytes]] %% fold %%
+		- Maturation Stages of Lymphocytes
+			- [[B Cell Maturation]]
+			- [[T Cell Maturation]]
+		- [[Laboratory Identification of Lymphocytes Using Flow Cytometry]]
+	- [[Major Histocompatibility Complex (MHC)|HLA]] %% fold %%
+		- [[HLA Disease and Drug Hypersensitivity Associations]]
+	- [[Immunoglobulins]] %% fold %%
+		- [[Structure of Immunoglobulins]]
+		- [[Immunoglobulin Classes]]
+		- [[Immunoglobulin Classification Based on Location of Antigenic Determinates]]
+		- [[Antibody Response]]
+	- [[Complement]]
+- [[Antigen-Antibody Interactions]] %% fold %%
+	- [[Zone of Equivalence]]
+	- [[Precipitation vs Agglutination]]
+		- [[Precipitation in a Fluid Medium]]
+		- [[Precipitation by Passive Immunodiffusion]]
+		- [[Precipitation by Electrophoretic Techniques]]
+	- [[Agglutination Reactions]]
+		- [[Types of Agglutination]]
+- [[Diseases of the Immune System]] %% fold %%
+	- [[Hypersensitivity]]
+	- [[Complement Deficiencies]]
+		- [[Diagnosis of Complement Abnormalities]]
+	- [[Immunodeficiency]]
+	- [[Immunoproliferative Disorders]]
+	- [[Autoimmunity]]
+- [[Transplantation]] %% fold %%
+	- [[Categories of Transplant Donors]]
+	- [[Transplant Rejection]]
+- [[Tumor Immunology]] %% fold %%
+	- [[Tumor Markers]]
+- [[Infectious Disease]] %% fold %% 
+	- [[Syphilis]] %% fold %%
+		- [[Non-Treponemal Tests]]
+		- [[Treponemal Tests]]
+		- [[Interpretation of Syphilis Test Results]]
+	- [[Lyme Disease]]
+	- [[Group A Streptococcal Infection]] %% fold %%
+		- [[Anti-Streptolysin O]]
+	- [[Infectious Mononucleosis]] %% fold %%
+		- [[Characteristic Diagnostic Profile of EBV]]
+		- [[EBV Antigen-Specific Serologic Tests]]
+		- [[Serologic Responses of Patients With EBV-Associated Disease]]
+	- [[Hepatitis A|Hepatitis A (Infectious Hepatitis)]]
+	- [[Hepatitis B|Hepatitis B (Serum Hepatitis)]] %% fold %%
+		- [[Markers of HBV Infection]]
+		- [[Interpretation of Hepatitis B Panel]]
+	- [[HIV Infection|Human Immunodeficiency Virus Infection]] %% fold %%
+		- [[Structural Genes of HIV]]
+		- [[Appearance of HIV Markers]]
+		- [[HIV Screening and Diagnosis]]
+			- [[HIV Antibody Detection]]
+			- [[Qualitative Nucleic Acid Tests]]
+		- [[HIV Disease Monitoring]]
+- [[Serologic and Molecular Procedures]] %% fold %% 
+	- [[Labelled Immunoassays]]
+	- [[Flow Cytometry]] %% fold %%
+		- [[Instrumentation (Flow Cytometry)]]
+		- [[Data Acquisition (Flow Cytometry)]]
+		- [[Flow Cytometry Key Points]]
+	- [[Fluorescent Antinuclear Antibody Staining]] %% fold %%
+		- [[Common Nuclear Patterns and Disease Associations]]
+		- [[Anti-DsDNA Quantitation with Crithidia luciliae]]

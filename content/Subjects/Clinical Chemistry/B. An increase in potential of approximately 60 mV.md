@@ -1,0 +1,15 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+- B. An increase in potential of approximately 60 mV
+- B The Nernst equation predicts an increase of approximately 60 mV per 10-fold increase in sodium activity. For sodium:
+- E = E° + RT/nF × 2.3 log10[Na+]
+- RT/nF × 2.3 = 60 mV at 37°C.
+- Therefore:
+- E = E° + 60 mV × log10[Na+].
+- If sodium concentration is 10 mmol/L, then:
+- E = E° + 60 mV × log10[10] = E° + 60 mV.
+- If sodium concentration increases from 10 mmol/L to 100 mmol/L, then:
+- E = E° + 60 mV × log10[100] = E° + 60 mV × 2 = E° + 120 mV.

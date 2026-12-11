@@ -1,0 +1,368 @@
+
+- chief mt → changes the sop
+- HIPA
+	- PROTECT THE SAFETY OF THE INFORMATION
+- MATERIAL SAFETY DATA SHEETS
+	- PHYSICAL AND CHEMICAL CHARAC
+	- FIRE AND EXPLOSION POTENTIAL
+	- REACTIVITY POTENTIAL
+	- HEALTH HAZARDS AND EMERGENCY FIRST AID PROCEDURE
+	- METHODS FOR SAFE HANDLING AND DISPOSAL
+- CHEMICAL HYGIENE PLAN
+	- APPROPRIATE WORK PRACTICES
+	- STANDARD OPERATING PROCDURES
+	- ------------
+- HAZCOM LAW
+- SIGNAGE AND LABELLING → NO IMAGES SHOWN YET, BUT DESCRIBED IN EXAM
+	- ELECTRICAL → 2 LIGHTNING BOLTS WITH THE WORD HIGH VOLTAGE
+	- A SMYBOL CONSIST OF SKULL AND CROSSBONES MEANS? #tips 
+		- TOXIC
+		- FATAL
+		- **==POISON==** 
+			- causes acute toxicity
+		- HAZARD
+	- FLAMMABLE VS OXIDIZING → COMPARE
+- HAZARD IDENTIFICATION SYSTEM
+	- YELLOW → REACTIVITY/STABILITY
+	- WHITE → SPECIFIC/SPECIAL HAZARD
+		- Coward
+- A HAZARD GRADED AS 2+ IS DESCRIBED AS? #tips 
+	- EXTREME HAZARD → 4+
+	- SEVERE HAZARD → 3+
+	- ==**MODERATE HAZ**== → 2+
+	- SLIGHT HAZ → 1+
+	- No SMS Ex  #mnemonic 
+- CORROSIVE → HIGHLY ACIDIC OR HIGHLY ALKALINE
+	- PH IS 2 OR GREATER  THAN 2 USUALLY
+- CYANIDES →CHARACTERISTIC ODOR OF BITTER ALMONDS
+- MUTAGENS & TERATOGENS → BEWARE FOR PREGNANT WOMEN
+- IGNITABLES 
+	- CAN BE COMBUSTIBLE OR FLAMMABLE
+- REACTIVE
+	- ETHER → FORMS EXPLOSIVE PEROXIDES ON EXPOSURE TO AIR OR LIGHT
+		- used in FORMALIN ETHER CONCENTRATION TECHNIQUE
+	- PERCHLORIC ACID → separated from acids for storage
+	- PICRIC ACID → most known explosive when it is DRY
+	- Sodium Azide → form explosive lead or copper azides in drains (NOT THROWN IN DRAIN!!!)
+
+- STORAGE OF CHEMICALS
+	- Acids
+	- Bases
+	- Flammables
+	- Oxidizers
+	- Water-reactive chemicals
+	- polansky reference
+
+- CHEMICAL STORAGE INCOMPATIBILITY
+	- which of the ff is the most effective way of preventing or lessen the hazardous exposure in the lab?
+		- PPE → based on hierarchy of controls → most ineffective way
+
+- LABORATORY HAZARD PREVENTION STRATEGIES 
+	- CHEM, CM, BB
+	- memorize table
+	- work practice control → like administrative controls, usually during orientation or before hiring
+	- engineering controls → are physical barriers
+	- ppe 
+	- emergency equipment
+		- chemical resistant gloves, hearing protection → are ppes but not routinely used unlesss necessary to classified here
+			- chem resistant gloves → used for chem spills
+	- ALL OF THE FF ARE WORK PRACTICE CONTROLS EXCEPT #tips 
+		- **==SPLASH GUARDS==** → an engineering controls (minimizes exposure from hazard, a barrier)
+		- NO EATING OR DRINKING
+		- WARNING SIGNAGE → work practice control
+		- RED BAG WASTE DISPOSAL
+
+- RADIATION SAFETY
+	- what are non ionizing radiations in radiofreq coil in ICP? #tips 
+		- LOW FREQUENCY WAVES (ALSO WITH THE LONGEST WAVELENTH)
+		- Long wavelength → energy low
+		- Short/narrow wavelength → energy high
+		- xray, gamma, cosmic → dangerous bec it causes MUTATIONS
+
+---
+- FIRE SAFETY
+	- HEAT, AIR, FUEL
+		- REPLACED BY FIRE TETRAHEDRON
+			- BEC REACTION SHOULD BE UNINHIBITED
+			- GET 1 ELEMENT TO MINIMIZE FIRE
+	- ABCD
+	- K 
+		- grease, oil, fat
+	- E
+		- detonating agents
+		- explosives
+		- arsenal fire
+	- type of extinguisher used depends on burning material
+		- for example, WATER should not be used with class C fire
+			- not be used in flammables
+	- most common fire extinguisher → ABC
+		- can be used with any type of fire because it contains DRY CHEMICALS
+	- fire extinguisher should be inspected **MONTHLY**
+		- to ensure it is 
+			- visible
+			- accessible
+			- mounted
+			- charged
+- what acronym is used when there is a fire in the laboratory #tips 
+	- HELP
+	- **==RACE==**
+		- Run, rescue
+		- Alarm
+		- Contain
+		- Extinguish/ exit/ evaluate
+		- questioned is specific to arsenal fire, so explosive
+			- mnemonic E changes → instead of extinguish, changed to exit
+	- PASS
+		- → refers to usage of fire extinguisher
+	- WALK
+
+---
+- BSC LVL 1 → NO PATHOGENS
+- BSC LEVEL 2 → COMMON PATHOGENS
+- BSC LVL 3 → PATHOGENS W/ RESPIRATORY
+- BSC LVL 4 → EXOTIC, INDIGENT, EMERGING PATHOS, RESPIRATORY PATHOS W/OUT TREATMENT
+	- COVID → bec lvl 4 should operate in a different building
+
+- BSC CLASS I
+
+---
+- BSC CLASS II
+	- there is recirculation, not found in class I
+
+---
+- BSC CLASS III
+	- for biosafety level 3, 4
+	- phase velocity not applicable
+	- operating under negative pressure
+
+---
+
+- SPILLS
+	- neutralize → provided it is on an inanimate object
+	- household neutralizer → baking soda
+	- if spill is base, neutralizer is → vinegar (because acid)4
+	- a benedicts reagent splashes on the eye of the mt, 
+		- MSDS → wash with water
+		- 1% Boric acid → a bacteriostatic agent
+		- benedict rgt → has sodium hydroxide making it alkaline
+	- common decontaminant in lab → 10% household bleach (sodium hypochlorite)
+		- contact time → at **least 10 minutes**
+			- $ HIV → KILLED IN 2 MINS
+			- $ HepaB → killed in 10 mins
+	- where to disposed lvl 2 biohazard? yellow container
+---
+QUALITY MANAGEMENT
+- quality assurance → covers all 3
+- quality control → only involves the analytical phase
+- preanalytical/ or preexamination
+	- 1st step in preanalytical step → test requisition/ test ordering
+		- included here is patient req/dietary req
+		- identify patient by unique identifiers → bdate, hospital number, 
+			- if px unconscious, best choice → ask the nurse
+				- but can use wrist band
+	- spx transport
+	- specimen processing 
+		- centrifugation → one of the most adulterated step 
+			- 20 mins → ensure complete clotting
+			- 10 mins → spin
+- analytical
+	- qc → analytical component of QA
+	- 
+- post analytical
+	- verification of calculations and reference ranges → part of result reporting
+	- notification of critical values → aka Panic values
+		- values that require immediate 
+		- test interpretation by the physician
+		- if done by medtech, TEST INTERPRETATION could be in analytical → a part of quality control
+			- eg if results are abnormally high potassium, go back to spx, check computer, delta check, etc
+	- 
+
+---
+- most commonly used principle of quality assurance
+	- lean production
+		- minimize WASTE
+	- six sigma
+		- to minimize ERRORS
+	- partnered to streamline the workflow in the laboratory
+		- what are the color of the belts
+		- add BLUE belt → project sponsors
+		- yellow → members
+		- green belt → team leaders
+		- black → coaches
+		- what is the time allocated for GREEN belt in the project
+			- allocating only 20% of their time in the project
+			- why is it called 6 sigma
+				- sigma → stands for standard deviation
+				- 3 sigma → seen in LJ chart, ==99.97% SUCCESS RATE==
+				- if 6 sigma → **==99.9996 %==** success rate
+					- errors is only **==3.4 (4.0) DPMO==** (Defects per million opportunities)
+			- which of the ff is not a step in the 6 sigma
+
+---
+- quality control → target is to release RELIABLE RESULTS
+- INTERNAL → done daily/shift to shift basis
+- EXTERNAL
+- NEQAS (National Extended Quality Assurance Scheme)
+		- in reference laboratories
+		- PERIODICALLY, unknown samplese are sent in the laboratory and analyte is measured and identified using own methods and equipments
+		- proficiency testing
+		- samples sent by reference labs to be sent to laboratories → ==BLIND samples==
+			- ritm → ref lab for mol bio
+		-
+- TEST COMPLEXITIES
+	- waived → quality control is not done
+- TARGET OF QC → ACCURACY AND PRECISION
+- ACCURACY
+- PRECISION
+	- Repeatability → bet results of successive measurements of the same measurand carried out under the same conditions
+		- TEST IS PERFORMED UNDER THE SAME CONDITIONS (SAME RGTS, SAME MACHINES)
+	- Reproducibilty → bet results of measurement of the same  measurand, carried out under changed conditions
+- CALIBRATION → comparison of an instrument measurement or reading to a known physical constant
+- STANDARD/CALIBRATOR → are highly purified substances of a known composition; used to best measure accuracy
+	- if both are in choices, best answer is CALIBRATOR
+	- accdg polansky → calibrator (formerly standard)
+- CALIBRATION VERIFICATION → 
+	- w/in 10% error
+	- quality control → done every 24 hours, depends on the COMPLEXITY 
+- CONTROL BEHAVES THE SAME W/ PX SAMPLE → 
+	- eg distilled water → cannot be used as negative control
+	- $ can come w/ ASSAYED
+		- w/ confidence range (the range needed to be hit when controls are ran)
+		- controls can be used right away
+	- $ if control are UNASSAYRED
+		- u determine the confidence range
+		- you establish the confidence range by → run the control **==at least 20x==**
+			- still need to determine the mean & standard deviation
+- GENERAL CHEMISTRY
+	- ran once every 24 hours
+	- CHEM 1 ANALYTES → ROUTINE CHEMISTRY
+- SPECIAL CHEMISTRY
+	- done in 3 control levels
+- BLANK
+	- important when performing spectrophometric work
+	- purpose → to remove the absorbance reading that is caused by interference substances
+	- if there is an event that cause sample interference for example → lipemic, icteric, hemolyzed
+		- eg bilirubin 450 nm light, hemoglobin 410 → if sample hemolyzed, measuring bilirubin at 450nm
+		- sometimes, HIGHLY COLORED REAGENTS can also add up to absorbance reagents → you also perform reagent blank
+
+---
+- BASIC STATISTICAL CONCEPTS
+	- Dependent 
+		- plotted → VOYD
+		- Vertical axis
+		- Ordinate
+		- Y- axis
+	- Independent
+		- plotted → HAXI
+		- 
+		- variables manipulated 
+		- gender, age (manipulated when grouping results by these ff)
+- MEASURES OF CENTRAL TENDENCIES → representation of ACCURACY bec CENTER
+	- Mean
+		- aka Statistical Average
+	- Median
+	- Mode 
+		- data is bimodal → have 2 values that are most frequent
+	- Midrange
+- MEASURES OF SPREAD/DISPERSION → representation of PRECISION
+	- Range
+	- Standard Deviation
+		- most commonly used
+	- Coefficient of Variation 
+		- percentage
+	- Variance
+	- mean, median, mode is equal, your curve is → bell-shaped
+	- IF NOT STATED, SOLVE FOR SAMPLE SD ALWAYS
+	- RELATIONSHIP WITH PRECISION IS INVERSELY PROPORTIONAL
+- COMPARATIVE STATISTICS
+	- T- test - bet the MEANS of two groups of data
+		- comparing the accuracy 
+	- f - test - bet the SD of two groups of data
+		- more than 2 means are compared → ANOVA
+
+---
+QUALITY CONTROL CHARDS
+GAUSSIAN-CURVE
+most commonly used → shoehart lj chart
+- Control values → plotted on the x-axis (Abscissa)
+- Frequency → plotted on the y-axis (ordinate)
+- 68 → 1SD range
+- 95 → 2SD
+- 99 → 3 SD range
+- 95 is used bec 68 is too strict, 99 is too lenient
+
+SHEWHART LEVEY-JENNINGS CHART
+- Control values → plotted on the Y-axis(ordinate)
+- Time → plotted on the x-axis (abscissa)
+- 2SD range is still used or 95%
+- most commonly used
+- what do you eed to make levey-jennings plot (term used is DOT PLOT)
+	- values you need are MEAN and SD
+
+if the mean value for sodium is 142 mmol/L and the SD is 2.5, what is the **confidence range**?
+- x +- 2(SD)
+- 142 +- 2(2.5)
+- 142 + 5 to 142 - 5
+- ==**147 - 137 mg/dL**==
+
+The confidence range for glucose is 80 - 100 mg/dL, what is the **coefficient of variation**?
+- SD = 2SD
+- 80 - 100, mean is (80 + 100)/2 = 90
+- coefficient of variation = (SD/x) x 100
+- CoV = (5/90) x 100
+- = **==5.6%==**
+
+
+---
+- phase where errors are commonly encountered → PREANALYTICAL phase
+- TREND
+	- CHANGE REAGENTS → for trend
+	- gradual change from the mean
+- SHIFT
+	- 6 or more consecutive values
+	- most common cause of shift → machine calibration
+		- best thing to do → calibrate machine 
+- WESTGARD RULES
+	- 3 → systematic arror
+	- 3 → random error
+	- 1<sub>2s</sub> → just a warning rule
+		- may not be considered a random because only a warning rules
+		- $ high sensitivty to random error → **==13s==** , odd numbers
+		- $ high sensitivity to systematic error → **==22s==** 
+		- r4s → differ by 4 standard deviation, not on the opposite side of the mean
+		- 22s → 2 control values at the same side of the mean
+		- 41s → control values at the same side
+- RANDOM ERROR
+	- 
+- SYSTEMATIC ERROR
+- CONSTANT ERROR
+- PROPORTIONAL ERROR
+- SPiCY
+	- Slope
+	- Y-intercept
+- in performing a transference reference interval, at least how many study individuals do you need? 20 , not 40
+	- only need 2
+	- as low as 40
+- if slope is not equal to 1 →
+- constant error if y-intercept is not equal to 0
+- who should be the study individuals? healthy individuals #tips 
+	- establish inclusion, exclusion criteria
+
+---
+- DIAGNOSTIC SENSITIVITY
+- DIAGNOSTIC SPECIFICITY
+- POSITIVE PREDICTIVE VALUE
+- NEGATIVE PREDICTIVE VALUE
+- SCREENING TEST → SHOULD BE SENSITIVE
+	- target → DECREASE THE FALSE NEGATIVES
+	- IF TEST TOO SENSITIVE → ↑ FALSE POSITIVES
+- CONFIRMATORY → SHOULD BE SPECIFIC
+	- target → decrease the false positives
+	- if too specific → ↑ FALSE NEGATIVES
+- 
+
+
+
+
+
+

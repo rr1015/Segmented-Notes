@@ -1,0 +1,14 @@
+---
+tags:
+  - reagentstrip
+  - ClinMic
+---
+- ### LEUKOCYTES 
+	- Principle:: ==Leukocyte esterase==
+	- Reagents and Results:
+		- Multistix:: **Derivatized pyerole amino acid ester**, **diazonium salt** ==(PURPLE)== 🟣
+		- Chemstrip:: **Indoxylcarbonic acid ester**, **diazonium salt** ==(PURPLE)== 🟣
+	- Correlation:: **Protein**, **nitrite** and **microscopy**
+	- Interferences:
+		- False(+)(fpos:: Strong **oxidizing** agents, **formalin**, highly **pigmented** urine, **nitrofurantoin**)
+		- False(-)(fneg:: High concentrations of **protein**, **glucose**, **oxalic acid**, **ascorbic acid**, **gentamicin**, **cephalosporins**, **tetracyclines**)

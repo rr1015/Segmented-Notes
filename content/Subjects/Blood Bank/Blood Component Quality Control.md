@@ -1,0 +1,29 @@
+---
+tags:
+  - Blood_Bank
+---
+> [!infobox|right wikipedia]+ 
+> # Blood Component Quality Control
+> 
+
+
+| Component                                                                           | Quality Control Metrics                                                                                                                                                                                                                                                                                                                        |
+| ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **RBCs** without additive                                      | - Hematocrit \<=**80%**                                                                                                                                                                                                                                                                                                   |
+| **Deglycerolized RBCs**                                        | - Mean recovery yield: **>=80%** <br>- **Minimal free hemoglobin in supernatant**                                                                                                                                                                                                                                        |
+| **Leukoreduced RBCs** and **Whole Blood** | - **At least 85% of original red cells RETAINED** <br>- RESIDUAL leukocytes per unit: <**5 x 106**/unit<br>- **At least 95% of units** sampled must meet criterion                                                                                                                                                      |
+| **Apheresis RBCs**                                             | - Method ensure a **MEAN collection**: **>60g Hb (180 mL red cell volume)/unit **<br>- **At least 95% of units** sampled shall have:** >50g Hb (150 mL of red cell volume/unit)**                                                                                                                   |
+| **Apheresis RBCs Leukoreduced**                                | - Method ensure a **MEAN collection**: **>51g Hb (153 mL red cell volume) **<br>- RESIDUAL leukocytes per unit: <**5 x 106/unit **<br>- **At least 95% of units** sampled shall have: **>42.5g Hb (128 mL RCV)/unit **<br>- At least 95% of sampled unit must meet criterion |
+
+| Component                                                                                          | Quality Control Metrics                                                                                                                                                                                                                                                                      |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Platelets (WB)**<br><br>RDP                                                 | - **At least 90% of units** sampled contain: **>=5.5 x 1010**/unit <br>- pH at the end of allowable storage: **>=6.2**                                                                                                                            |
+| **Leukoreduced platelets (WB)**                                               | - **At least 75% of units** sampled contain: **>=5.5 x 1010**/unit  <br>- Leukocytes in 95% of units sampled: <**8.3 x 105**/unit  <br>- **pH at the end of allowable storage** in at least 90% of units sampled: **>=6.2** |
+| **Pooled Platelets** & **Leukoreduced Pooled Platelets** | - Counts as defined for platelets and leukoreduced platelets also apply <br>- RESIDUAL leukocytes: <**5 x 106**/unit <br>- **pH at the end of allowable storage**: **>=6.2**                                                                     |
+| **Apheresis Platelets**                                                       | - **At least 90% of sampled units** contain: **>=3.0 x 1011**/unit <br>- **pH at the time of issue or end of allowable storage**: **>=6.2**                                                                                                       |
+| **Apheresis Platelets Leukoreduced**                                          | - Leukocytes in **95% of sampled units**: <**5 x 106**/unit <br>- Platelet count and pH requirement same with apheresis platelets                                                                                                                                      |
+| **Apheresis Granulocytes**                                                    | - Method used yields a minimum of: **1 x 1010**<br>- **At least 75% of units** tested must meet criterion                                                                                                                                                              |
+| **Cryoprecipitated AHF**                                                      | - **Minimum fibrinogen** per unit: **150 mg** <br>- **Minimum Factor VIII** per unit: **80 IU**                                                                                                                                                   |
+
+
+[[BB (ASCPi)#Blood Component Quality Control|*]]

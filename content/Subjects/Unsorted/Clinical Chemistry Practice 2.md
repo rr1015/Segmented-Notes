@@ -1,0 +1,153 @@
+
+- Clinical Chemistry - Practice Set 2
+- Quiz Questions
+- The specificity of the Jaffe reaction can be enhanced by
+	- Adsorption with Lloyd's reagent
+	- Boiling
+	- Prior treatment with urease
+	- Prior treatment with uricase
+- The estrogen whose urine concentration is the greatest is
+	- Estriol
+	- Estradiol
+	- Estrone
+	- Progesterone
+- An increase in indirect-reacting bilirubin is suggestive of
+	- Bile acid build-up
+	- Lipid accumulation
+	- Hemoglobin breakdown
+	- Gamma globulinemia
+- A Conway diffusion cells is used in the determination of
+	- Nitrogen
+	- Bromide
+	- Ammonia
+	- Barbituate
+- 7 Benzoic acid is added to reagents and standards for the purpose of
+	- Acting as a preservative
+	- Intensifying the color
+	- Clarifying the solution
+	- Preventing precipitation
+- 9 The venipuncture site is commonly cleaned with:
+	- 90% alcohol
+	- Betadine
+	- 70%
+	- Quaternary ammounium compounds
+- Svedberg (S) numbers refer to
+	- Protein electrophoresis
+	- Protein flotation
+	- Protein precipitation
+	- Protein ultracentrifugation
+- In myocardial infarction, the clinically significant enzymes are
+	- CK, AST, ALT
+	- CK, AST, LD
+	- Aldolase, AST, ALT
+	- LD, ALT, Aldolase
+- The porter silver reaction employs phenylhydrazone to detect
+	- Estrogen
+	- Corticosteroids
+	- 17-Ketosteroids
+	- Catcholamines
+- All outlets and plugs in the laboratory should be 
+	- Color coded
+	- Not overloaded
+	- Within easy reach of the instruments
+	- Grounded
+- Because ionized calcium can be changed without affecting the total calcium level, what other parameter(s) must be known to properly evaluate calcium?
+	- pH
+	- Phosphorus
+	- Magnesium
+	- pH and Protein
+- 5 A solution in which the molecules of solute in solution are in equilibrium with excess undissolved molecules is referred to as:
+	- Dilute
+	- Concentrated
+	- Saturated
+	- Supersaturated
+- For the ultraviolet range, which of these must be employed in the spectrophotometer?
+	- A diffraction grating
+	- A glass prism
+	- A  quartz cuvette
+	- A tungsten lamp
+- Lipase catalyzes the hydrolysis of
+	- Starch
+	- Gelation
+	- Triglycerides
+	- Sugar
+- p-Dimethylaminobenzaldehyde is a constituent of which reagent?
+	- Ehrlich
+	- Salkowski
+	- Drabkin
+	- Bloor
+- Which reagent is employed in the serum protein determination?
+	- Molybdenum blue
+	- Ferriferoocyanide
+	- Resorcinol-HCL
+	- biuret
+- In the coulometric-amperometric method for chloride, the amount of chloride is measured by the
+	- AgCL produced
+	- Time needed to reach the titration endpoint
+	- Amount of current needed to generate Ag+
+	- Rate of generation current
+- The ratio of velocities of light in two different media refers to the 
+	- Density gradient
+	- Refractive index
+	- Rotation of polarized light
+	- Ultraviolet absorption
+- Which of the following tests measures long-term diabetic control?
+	- 3 hour oral glucose tolerance test
+	- glycohemoglobin
+	- 5 hour oral glucose tolerance test
+	- weekly fasting glucose levels
+- What is the purpose of Lanthanum in the atomic absorption determination of calcium?
+	- it is involved in starting up the instrument
+	- it is part of the hollow cathode discharge tube
+	- it will bind calcium
+	- it will bind phosphate
+- Quenching is a disadvantage encountered in
+	- Fluorometry
+	- Atomic Absorption
+	- Flame Photometry
+	- Nephelometry
+- The normal pH of blood is
+	- 6.5 - 7.5
+	- 7.0 - 7.35
+	- 7.35 - 7.45
+	- 7.45 - 7.65
+- 3 The etched rings on top of a pipette mean
+	- the pipette should be allowed to drain and the last drop remains in the pipette
+	- the last drop is to be blown out after the pipette drains
+	- the pipette is color coded
+	- the pipette is a volumetric one
+- Which of the following applies to cryoglobulins
+	- they are temperature-sensitive proteins
+	- the blood specimen should clot at room temperature
+	- the sample must remain at room temperature so that precipitation can be observed
+	- only quantitative tests are available
+- By the urease method, urea is enzymatically converted to:
+	- ammonia
+	- CO2
+	- nitrogen
+	- amino groups
+- Serum iron should be drawn at the same time on successive days to avoid
+	- Diurnal variation
+	- Chance of consumption of dietary iron
+	- Effect of medication
+	- Gastrointestinal absorption of iron
+- Which of these precautions is necessary to insure validity in the glucose tolerance test?
+	- a 150 gram/day carbohydrate diet for 3 days prior to the test
+	- a fasting state before glucose is given
+	- no undue stress before or during the test
+	- all of the above
+- What is the internal standard when sodium and potassium are measured by flame photometry?
+	- Calcium
+	- Lithium
+	- Magnesium
+	- Cesium
+- Which of the following is true of an isoenzyme?
+	- the substrate is different for each isoenzyme
+	- the rate of reaction is the same for each enzyme with its own substrate
+	- the electrophoretic property is different for each isoenzyme
+	- any of a group of isoenzymes will react the same to heat denaturation
+- What is the optimum pH for acid phosphatase?
+	- 3.0
+	- 5.0
+	- 7.0
+	- 9.0

@@ -1,0 +1,153 @@
+
+- HTMLE - Practice Set 1
+- Quiz Questions
+- Employed as a contrast stain to acid fuchsin, for the demonstration of connective tissue (Van Gieson’s stain), as a cytoplasmic stain in contrast to basic dyes, as a counterstain to crystal violet, as a tissue fixative and as a decalcifying agent:
+	- Mercuric chloride
+	- Picric acid
+	- Potassium dichromate
+	- Safranin O
+- This knife is characterized as having both of its side concave and thus, recommended for cutting paraffin embedded sections on rotary microtome:
+	- Plane-concave knife
+	- Plane-wedge knife
+	- Biconcave knife
+	- None of the above
+- Freezing microtome was invented by:
+	- Trefall
+	- Minot
+	- Queckett
+	- Adams
+- A substance capable of imparting a permanent color to the tissue is known as:
+	- Auxochrome
+	- Chromogen
+	- Chromophore
+	- Dye
+- Process whereby a selected tissue specimen is immersed in a watch glass containing isotonic salt solution, carefully dissected or separated, and examined under the microscope, either unstained by phase contrast or bright field microscopy or stained with differential dyes:
+	- Crushing
+	- Streaking
+	- Spreading
+	- Teasing
+- Natural dye extracted from the heartwood of a Mexican tree:
+	- Orcein
+	- Cochineal
+	- Hematoxylin
+	- Coal tar
+- This stain is a valuable stain for plasma cells and can be employed in cytological examinations of fresh sputum for malignant cells, as bacterial stain, for diagnosis of diphtheria and for vital staining of the nervous tissue:
+	- Polychrome Methylene Blue
+	- Eosin
+	- Methylene Violet
+	- Crystal Violet
+- Plane-wedge knife:
+	- Is usually 25mm in length
+	- Is usually 100mm in length
+	- Is usually 120mm in length
+	- None of the above
+- Characteristics of a good fixative include all of the following, except:
+	- Reduces the risk of infections during tissue handling and processing
+	- Must be cheap
+	- Should harden friable tissues
+	- Should not inhibit bacterial decomposition
+- Fat stain that does not stain phospholipids and gives triglycerides an intense red color:
+	- Sudan Black B
+	- Sudan III
+	- Sudan IV
+	- None of the above
+- Which of the following chemicals should not be disposed in the sink or drain due to the fact that it can explode when it comes in contact with metals?
+	- Picric acid
+	- Potassium dichromate
+	- Sodium azide
+	- Concentrated formalin
+- Angle formed between the cutting edges is known as the:
+	- Clearance angle
+	- Bevel angle
+	- Wedge angle
+	- Microtome angle
+- A weakly basic dye that is used as a contrast stain for staining Ascaris eggs and erythrocytes, and as a bacterial spore stain. It is also used both as a decolorizer and as a counterstain:
+	- Malachite Green
+	- Methyl Green
+	- Methylene Blue
+	- Methylene Violet
+- Dye extracted from female bug
+	- Cochineal dyes
+	- Orcein
+	- Hematoxylin
+	- Coal Tar Dye
+- Plane-concave knife
+	- Is usually 25 mm in length
+	- Is usually 120 mm in length
+	- Is usually 100 mm in length
+	- None of the above
+- Mounted sections are placed in the paraffin oven to dry. The paraffin oven is set at a temperature that is:
+	- 2 to 5 degrees lower than the melting point of the wax
+	- 2 to 5 degrees higher than the melting point of the wax
+	- 6 to 10 degrees lower than the melting point of the wax
+	- 6 to 10 degrees higher than the melting point of the wax
+- Simple benzene compounds containing substances that are capable of producing visible colors, though not permanent are known as:
+	- Chromophores
+	- Chromogens
+	- Auxochromes
+	- Chromophilic
+- A stain used for metallic impregnation, made up of gold chloride and mercuric chloride:
+	- Zenker's Gold Solution
+	- Zamboni's PAF
+	- Gold sublimate
+	- None of the above
+- Example of nuclear stain include all of the following, except:
+	- Neutral red
+	- Hematoxylin
+	- Carmine
+	- Phloxine B
+- Rotary microtome was invented by:
+	- Trefall
+	- Minot
+	- Queckett
+	- Adams
+- Process whereby small pieces of tissue not more than 1mm in diameter is placed in a microscopic slide and forcibly compressed with another slide or with a cover glass:
+	- Squash preparation
+	- Dissociation
+	- Streaking
+	- Spreading
+- Intravital stains include:
+	- Trypan blue
+	- India ink
+	- Neutral red
+	- None of the above
+- Bevel angle:
+	- 5 to 10°C
+	- 27 to 32°C
+	- 35 to 40°C
+	- None of the above
+- A nuclear stain for fixed tissues, used as a substitute for thionine in fresh frozen tissue sections. It is recommended for staining of Nissl granules or chromophilic bodies:
+	- Celestine blue
+	- Toluidine blue
+	- Victoria blue
+	- Night blue
+- Process of removing the burrs formed as well as polishing of the knife’s cutting edge is known as:
+	- Honing
+	- Stropping
+	- Oiling
+	- Trimming
+- This stain prepared in either aqueous or alcoholic solution that can be used for removal of mercuric fixative artifact pigments and as a reagent to alter crystal and methyl violet so that may be retained by certain fungi and bacteria.
+	- Iodine
+	- Malachite Green
+	- Methyl Green
+	- Bismarck Brown
+- First Sudan dye to be introduced into the histochemistry, giving a lighter orange stain to fats:
+	- Sudan Black
+	- Sudan III
+	- Sudan IV
+	- Oil Red O
+- A special method of smear preparation whereby the surface of a freshly cut piece of tissue is brought into contact and pressed on to the surface of a clean glass slide, allowing cells to be transferred directly to the slide for examination:
+	- Touch preparation
+	- Pull-apart
+	- Streaking
+	- Spreading
+- A stain and an indicator dye which may be utilized as a stain for axis cylinders in embryos. It is used as a 4% aqueous solution in Krajian’s method for staining elastic tissues, amyloid and myelin:
+	- Congo Red
+	- Celestine Blue
+	- Methy Red
+	- Neutral Red
+- A method of fresh tissue examination wherein a selected portion of the material is transferred to a clean slide and gently spread into a moderately thick film by teasing the mucus strands apart with an applicator stick:
+	- Spreading
+	- Teasing
+	- Touch preparation
+	- Streaking

@@ -1,0 +1,14 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+- C. Valinomycin gel
+- C **Valinomycin** is an antibiotic with a ==highly selective== ==reversible-binding affinity== for **potassium ions**. 
+- **Sodium** electrodes are 
+	- usually composed of a **glass membrane** with a high content of **aluminum silicate**. 
+- **Calcium** and **lithium** ion-selective electrodes are 
+	- made from ==organic liquid ion exchangers== called **neutral carrier ionophores** 
+- **Calomel** is 
+	- made of **mercury** covered with a paste of **mercurous chloride** (Hg°/Hg2Cl2) and is 
+	- used as a ==reference electrode== for **pH**.

@@ -1,0 +1,15 @@
+> [!infobox|right wikipedia]+ 
+> # Commonly Used Differential Media
+> 
+
+| MEDIUM  #big-col-1                  |                                                                                                                                                                                        | BASIS OF DIFFERENTIATION<br>PURPOSE                                                                        |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| **MAC**                             | - Differentiation between **lactose**-fermenting and **nonlactose** fermenting **enterics**                                                                                            | - LF: **Pink or red** colonies <br>- NLF: Translucent colonies                                            |
+| **EMB**                             | - Differentiation between **lactose**-fermenting and **nonlactose** fermenting enterics                                                                                                | - LF: **Purple-black w/ green metallic sheen **<br>- NLF: Translucent                                     |
+| **HEA**                             | - Differentiation between **lactose** and/or **sucrose**-fermenting and **nonlactose** or **sucrose** nonfermenting enterics, and **H2S** producing and **non-H2S** producing enterics | - LF/SF: **Yellow or orange** colonies<br>- NLF: Translucent <br>- H2S(+): **Black** coloration          |
+| **SSA**                             | - Differentiation between **lactose**-fermenting and **nonlactose** fermenting enterics, and **H2S** producing and **non-H2S** producing enterics                                      | - LF: **Pink or red** colonies <br>- NLF: Translucent <br>- H2S(+): **Black** colonies                   |
+| **TCBS**                            | - Differentiation between **sucrose-fermenting** and **sucrose nonfermenting** **VIBRIOS**                                                                                             | - SF: **Yellow** colonies <br>- SNF: **Translucent/green** colonies                                       |
+| **CIN**                             | - Differentiation between **mannitol**-fermenting and **nonmannitol** fermenting **YERSINIA spp.**                                                                                     | - MF: **Bull's eye colonies (colorless w/ RED center) **<br>- MNF: Translucent colonies                   |
+| **Motility Test Agar** (Semi-Solid) | - Differentiation between **motile** and **nonmotile** bacteria                                                                                                                        | - Motile: **Growth AWAY from the line of inoculation **<br>- Nonmotile: Stay w/in the stab; agar is CLEAR |
+
+[[MP (ASCPi)#Commonly Used DIFFERENTIAL Media|*]]

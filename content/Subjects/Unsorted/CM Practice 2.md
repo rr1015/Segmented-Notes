@@ -1,0 +1,153 @@
+
+- Clinical Microscopy - Practice Set 2
+- Quiz Questions
+- Which of the following may give a false positive reaction on the glucose dipstick?
+	- Galactose
+	- Lactose
+	- Maltose
+	- Oxidizing Agent
+- A positive test for blood in urine can occur in all the following except:
+	- Calculi of the kidney or bladder
+	- Malignancy of the kidney or urinary system
+	- Crush injury
+	- Extravascular hemolytic anemia
+- For fructose detection, which of these reagents is employed?
+	- Ehrlich's
+	- Ferric Chloride
+	- Resorcinol and HCl
+	- Sodium nitroprusside
+- Which cast may appear in urine in the absence of renal disease?
+	- Granular
+	- Hyaline
+	- Red Cell
+	- Waxy
+- “Pseudocasts” are often caused by:
+	- A dirty cover glass or slide
+	- Bacterial contamination
+	- **Amorphous urates**
+	- Mucus in the urine
+- Which of the following tests is affected least by standing or improperly stored urine?
+	- Glucose
+	- Protein
+	- pH
+	- Bilirubin
+- Which crystal is unlikely to appear in an alkaline urine?
+	- Ammonium biurate
+	- Calcium carbonate
+	- Cystine
+	- Triple phosphate
+- Urine sediment characterized by pyuria with bacterial and WBC casts indicates:
+	- Nephrotic syndrome
+	- **Pyelonephritis**
+	- Polycystic kidney disease
+	- Cystitis
+- The reagent strip test for ketones is most likely to be positive in which case?
+	- **carbohydrate restricted diet**
+	- hepatitis
+	- ulcerative colitis
+	- diabetes insipidus
+- When examining urinary sediment, which of the following is considered an abnormal finding?
+	- 0-2 RBCs/ HPF
+	- 0-1 hyaline casts per low power field (LPF)
+	- **0-1 renal cell casts per LPF**
+	- 2-5 WBCs/ HPF
+- Which urinary crystal can assume the greatest variety of forms?
+	- Cystine
+	- Oxalate
+	- Phosphate
+	- Uric acid
+- The enzyme dipstick test for glucose in urine has a sensitivity of
+	- 10 mg/dL
+	- 50 mg/dL
+	- 100 mg/dL
+	- 200 mg/dL
+- Urine of constant low specific gravity ranging from 1.008-1.010 most likely indicates:
+	- Addison's disease
+	- **Renal tubular failure**
+	- Prerenal failure
+	- Diabetes insipidus
+- Oval fat bodies are derived from:
+	- **Renal tubular epithelium**
+	- Transitional epithelium
+	- Degenerated WBCs
+	- Mucoprotein matrix
+- The addition of Fouchet’s reagent to the barium chloride precipitate of urine results in a green color in the presence of:
+	- **Bilirubin**
+	- Ketones
+	- Protein
+	- Urobilinogen
+- What is the highest specific gravity to which the kidney is able to concentration urine?
+	- 1.022
+	- 1.030
+	- 1.040
+	- 1.050
+- Whewellite and weddellite kidney stones are composed of:
+	- Magnesium ammonium phosphate
+	- **Calcium oxlate**
+	- Calcium phosphate
+	- All of the above
+- All of the following crystals are seen in acid or neutral urine except:
+	- Calcium oxalate
+	- Uric acid
+	- Magnesium ammonium phosphate
+	- Cholesterol
+- The ova of which parasite may be found in the urinary sediment?
+	- Trichomonas vaginalis
+	- Entamoeba histolytica
+	- **Schistosoma haematobium**
+	- Trichuris trichuria
+- The finding of six-sided puffy crystals in the acid urine of an infant should arouse a suspicion of
+	- Gout
+	- **Cystinuria**
+	- Oxaluria
+	- Tryrosinuria
+- A urine that turns brown-black upon standing may contain
+	- Homogentistic acid
+	- Myoglobin
+	- Porphyrin
+	- Red Cells
+- The presence of tyrosine and leucine crystals together in a urine sediment usually indicates:
+	- Renal failure
+	- **Chronic liver disease**
+	- Hemolytic anemia
+	- Hartnup's disease
+- A smoky red-brown urine should be suspected of containing
+	- Bilirubin
+	- **Hemoglobin**
+	- Porphyrin
+	- Urobilinogen
+- A sediment with moderate hematuria and RBC casts most likely results from:
+	- Chronic pyelonephritis
+	- Nephrotic syndrome
+	- **Acute glomerulonephritis**
+	- Lower urinary tract obstruction
+- The filtering unit of the kidney is the:
+	- Tubule
+	- Glomerulus
+	- **Nephron**
+	- Ureter
+- Patients who have diabetes mellitus produce urine that has:
+	- Increased volume with a low specific gravity
+	- Decreased volume with a low specific gravity
+	- Decreased volume with a high specific gravity
+	- Increased volume with a high specific gravity
+- Which of these casts is most easily visualized in the unstained urinary sediment?
+	- Fatty
+	- Hyaline
+	- Red Cell
+	- White Cell
+- Nephrotic syndrome is characterized by prononunced:
+	- Glucosuria
+	- Proteinuria
+	- Hematuria
+	- Bilirubinuria
+- Vaginal contamination may be responsible for the appearance of which element in the urine from a female patient?
+	- Glucose
+	- Hyaline casts
+	- Ketones
+	- Squamous epithelium
+- Oval fat bodies are often seen in:
+	- Chronic glomerulunephritis
+	- Nephrotic syndrome
+	- Acute tubular nephrosis
+	- Renal failure of any cause

@@ -1,0 +1,17 @@
+> [!infobox|right wikipedia]+ 
+> # Hemoglobin Variants
+> 
+
+
+> [!NOTE]+
+> Our hemoglobin has different stages during the development of our life.
+
+|                       |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **embryonic variant** | - present in the first three months after conception (still in the yolk sac)<br>- in the first three months are the copulation of the sperm and egg cell, the existing hemoglobin in the embryo are the: (ZAZ EEG)<br>- **Gower I (ζ2ε2)**<br>- **Gower II (α2ε2)**<br>- **Portland (ζ2γ2)**<br><br>the numbers shown indicate where one chain links to another, meaning (for example):<br>- **Portland (ζ2γ2):** the second link of the zeta (ζ) globin chain is connected to the second link of the gamma chain (both second links are holding hands, however, they have different globin chains) |
+| **fetal hemoglobin**  | - 4th month of **embryonic development** until birth (4th until 9th month)<br>- **α2γ2 (hemoglobin's current name during this stage)**<br>- this time, the liver is the one who makes the hemoglobin                                                                                                                                                                                                                                                                                                                                                                                                |
+| **adult hemoglobin**  | 1 year and older<br>- **HbA₁ or HbA (α2β2):** 97% (most common structure)<br>- **HbA₂ (α2δ2):** 2%<br><br>the two hemoglobins (stated above) don't differ in function, the difference in their names are due to the **difference in their structure**                                                                                                                                                                                                                                                                                                                                               |
+
+> [!NOTE]+
+> 
+> Hemoglobin variants (normal or abnormal) are identified by **electrophoresis**.

@@ -1,0 +1,49 @@
+---
+tags:
+  - rcCM
+  - table
+  - Clinical_Microscopy
+---
+> [!infobox|right wikipedia]+ 
+> # Basic Components of a Standard Light Microscope
+> 
+> - ![[Pasted image 20240113215205.png]]
+> - ![[Pasted image 20240113215213.png]]
+
+| #                            | Term                                       | Function                                                                                                                                                                                                                                        |
+| ---------------------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1                            | **Eyepiece (Oculars)** ☺                   | - Form **Secondary (Final) image** of specimen; ☺<br>- **limit area of visibility**.<br>- Equipped with **(10x) lenses**                                                                                                                        |
+| 2                            | **Interpupillary Distance Control**        | Adjust the **lateral separation** of the oculars to visualize **one clear image.** ☺                                                                                                                                                            |
+| 3                            | **Optical Tube**                           | - Connects **oculars** with the **objective lens**. <br>- Length: **160 mm**                                                                                                                                                                    |
+| 4                            | **Neck/Arm**                               | Provides a **site of attachment** for the **revolving nosepiece**.                                                                                                                                                                              |
+| 5                            | **Stand**                                  | - **Main vertical support** of microscope<br>- Supports the **stage**, **condenser**, and **base**                                                                                                                                              |
+| 6                            | **Revolving Nosepiece**                    | Holds the **objectives** and allows for **easy rotation** from one objective to another.                                                                                                                                                        |
+| 7                            | **Objective Lens** ☺                       | Form **Primary (Initial) Image** of Specimen ☺                                                                                                                                                                                                  |
+| 8                            | **Stage**                                  | Holds the **specimen**                                                                                                                                                                                                                          |
+| 9                            | **Focus Controls** (**Adjustments**)       | - **Coarse Adjustment**: brings **slide into view** <br>- **Fine Adjustment**: **sharpens** image                                                                                                                                               |
+| 10                           | **Condenser**                              | - **Aperture diaphragm** that focuses light on the **specimen** and <br>→ **controls** the light for **uniform illumination**                                                                                                                   |
+| 11                           | **Condenser Control Lever/Ring**           | Adjusts **size opening** of **condenser**                                                                                                                                                                                                       |
+| 12                           | **Stage Controls** (**x/y travel knobs**)  | **Move the stage** along an x- or y-axis                                                                                                                                                                                                        |
+| 13                           | **Field Diaphragm**                        | **Aperture diaphragm** which **restricts area of illumination**/controls **diameter of light beam** reaching the slide                                                                                                                          |
+| 14                           | **Light Source**                           | - **Critical Illumination**: <br>→ Light source is **focused on specimen** ☺, **increased** but **Uneven Brightness**. <br>- **Koehler System**: <br>→ light source is **focused at the condenser** ☺ aperture diaphragm – **Even Brightness**. |
+| 15                           | **Condenser Focus Knob**                   | Moves the **condenser up and down** to focus light onto slide.                                                                                                                                                                                  |
+| 16                           | **Condenser Centering Screw**              | **Centers the field of view**                                                                                                                                                                                                                   |
+| 17                           | **Field Diaphragm Control Ring**           | Adjust the **size opening** of **field diaphragm**                                                                                                                                                                                              |
+| 18                           | **Rheostat** (**Brightness Control Dial**) | - Regulate the **intensity of light**; <br>- Microscope **on-off part**                                                                                                                                                                         |
+| PARTS NOT SHOWN IN THE PHOTO | <                                          | <                                                                                                                                                                                                                                               |
+| 19                           | **Diopter Rings**                          | Adjust for **focusing difference** **between eyes**                                                                                                                                                                                             |
+| 20                           | **Rubber Eye Guard**                       | Adjust for **comfort**                                                                                                                                                                                                                          |
+| 21                           | **Eye Piece Tube Clamp Screw**             | Loosen to **rotate head**                                                                                                                                                                                                                       |
+| 22                           | **Reverse facing nosepiece**               | For ease in **specimen manipulation**                                                                                                                                                                                                           |
+| 23                           | **Lamp Socket**                            | Holds **light source**                                                                                                                                                                                                                          |
+| 24                           | **Interpupillary Distance Scale**          | Indicates the **distance between eyes**                                                                                                                                                                                                         |
+| 25                           | **Slide Holder**                           | Holds the **slide in place**                                                                                                                                                                                                                    |
+| 26                           | **Stage Clamp Screw**                      | Loosen to **remove stage**                                                                                                                                                                                                                      |
+
+> [!note]+
+> - Note: All types of microscopes contain oculars, objectives, adjustment knobs, light source, condenser, diaphragms, base, body tube, nosepiece.
+> - **Koehler**
+> 	- most famous than critical because of even brightness
+
+
+[[CM - Handouts#THE MICROSCOPE – BASIC COMPONENTS OF A STANDARD LIGHT MICROSCOPE|*]]

@@ -1,0 +1,5 @@
+- CSF must be collected in sterile tubes. 
+- The **first** tube is generally used for ***chemistry and serology*** studies, the **second** tube is employed for ***bacteriologic examination***, and the **third** tube is used for ***cell counts***. 
+- Tubes used for ==chemistry and bacteriologic studies should be centrifuged before use==. 
+- CSF should remain **uncentrifuged** for cell counts. 
+- Low-volume specimens need to be cultured first (to ensure sterility) before any other test is performed. Because the analysis of CSF should be performed immediately, it is critical that personnel on all shifts be able to perform the necessary testing. 

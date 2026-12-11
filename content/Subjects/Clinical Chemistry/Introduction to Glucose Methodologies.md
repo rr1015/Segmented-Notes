@@ -1,0 +1,31 @@
+---
+tags:
+  - Clinical_Chemistry
+---
+> [!infobox|right wikipedia]+ 
+> # Introduction to Glucose Methodologies
+> 
+
+> [!note]- Study Tips
+> 
+> |       |                                                                                                                                                                                                                                           |
+> | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+> | **1** | use of index cards to take note of the following:<br>- diurnal variation<br>- dx characteristics<br>- superlatives<br>- reference ranges<br>- specimen of choice<br>- conversion factors/formula<br>- reaction names<br>- suffix/prefixes |
+> | **2** | be very careful with:<br>- screening: looking for the possible candidates<br>- diagnostic: confirm the candidates<br>- monitoring: the candidate already has the (e.g.) disease, and you are monitoring his/her performance               |
+> | **3** | RECALLS : those topics which are previously discussed in other subjects                                                                                                                                                                   |
+> | **4** | LECTURE OUTLINE                                                                                                                                                                                                                           |
+> | **5** | requirements to make the statement VALID<br>- always study the requirements/conditions needed for certain reactions to occur (e.g. copper reduction methods)<br>- understand the principle                                                |
+> | **6** | MAKE TABLES (tabulations)                                                                                                                                                                                                                 |
+> | 7     | utilize colors, visuals, drawings, handwritten marks because muscle memories plus creative visuals are better to remember than just pure words                                                                                            |
+> | 8     | USE YOUR BEING "CHIKADORA" OR "CHISMOSA" AS AN ADVANTAGE.                                                                                                                                                                                 |
+> 
+
+# General Considerations
+
+|                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| assessment of the state of carbohydrate production, metabolism, and excretion primarily involves the measurement of glucose in body fluids |                                                                                                                                                                                                                                                                                                                                                                                   |
+| the normal blood glucose level is approximately 70-110 mg/dl depending on the assay method                                                 |                                                                                                                                                                                                                                                                                                                                                                                   |
+| variations in glucose metabolism results in levels                                                                                         | - as low as 20-30 mg/dl in hypoglycemia or<br>- as high as 800 mg/dl in diabetes mellitus<br>therefore, any method used to quantitate glucose in serum or plasma must be able to measure this material accurately throughout a wide range of values                                                                                                                               |
+| LEVELS IN CSF are normally about 40-70 mg/dl                                                                                               | - CSF glucose concentrations are approximately 60-75% of the concentrations in the blood of a specific individual<br>- when the level of blood glucose changes, approximately 2-hour is required to restore the CSF/blood glucose equilibrium<br>- glucose measurement in the CSF is useful in the differential diagnosis of meningitis (bacterial, tubercular, viral, or fungal) |
+| URINE GLUCOSE is rarely quantified because it has less significance                                                                        | - is usually used as a screening process<br>- a random specimen is usually screened in a qualitative fashion<br>- these screening processes should be able to detect urine glucose levels of 30 mg/dl or higher                                                                                                                                                                   |

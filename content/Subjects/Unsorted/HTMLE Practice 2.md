@@ -1,0 +1,161 @@
+
+- HTMLE - Practice Set 2
+- Quiz Questions
+- Example of cytoplasmic stain:
+	- Safranin O
+	- Lissamine green
+	- Methylene blue
+	- Celestine blue
+- This stain is a complex, water soluble phthalocyanin dye that is similar to chlorophyll which stains acid - mucopolysaccharides by forming salt linkages with them. It is an excellent stain because it produces striking blue color and resistant to various counterstaining procedures. It is more specific for connective tissue and epithelial mucin due to - its use as an acid solution.
+	- Alcian blue
+	- Nile blue
+	- Aniline blue
+	- Celestine blue
+- Technique in which the tissue is first overstained to obliterate the cellular details and the excess stain is removed or decolorized from unwanted parts of the tissue, until the desired intensity of color is obtained, is known as:
+	- Progressive staining
+	- Regressive staining
+	- Direct staining
+	- Vital staining
+- A stain resistant to strong acid dyes, and is recommended for routine staining of fixed sections, giving a good nuclear definition when used in conjunction with alum hematoxylin:
+	- Alcian blue
+	- Celestine blue
+	- Aniline blue
+	- Nile blue
+- Not True about PRC Modernization of Act of 1998
+	- Chairperson is the one with the highest position
+	- Results are released within 20 days
+	- RA 8981
+	- December 5, 2000
+	- NOTA
+- This type of knife has both sides straight, making it recommended for frozen sections or for cutting extremely hard and tough specimens embedded in paraffin blocks:
+	- Plane-concave knife
+	- Biconcave knife
+	- Plane-wedge knife
+	- None of the above
+- Which term refers to the process used to stain living cells immediately after removal from the living body?
+	- Intravital staining
+	- Metachromatic staining
+	- Supravital staining
+	- Orthochromatic staining
+- The AIDS Prevention and Control Act of 1998
+	- RA8540
+	- RA 8504
+	- RA 8045
+	- RA 8450
+	- NOTA
+- Biconcave Knife:
+	- Is usually 25 mm in length
+	- Is usually 120 mm in length
+	- Is usually 100 mm in length
+	- None of the above
+- Process whereby small pieces of tissue not more than 1mm in diameter is placed in a microscopic slide and forcibly compressed with another slide or with a cover glass:
+	- Crushing
+	- Streaking
+	- Teasing
+	- Spreading
+- Composed of basic fuchsin dissolved in ethyl alcohol:
+	- Feulgen's reagent
+	- Mallory's fuchsin
+	- Schiff's reagent
+	- Carbol fuchsin
+- The following services are required of all tertiary clinical laboratories EXCEPT:
+	- Routine hematology
+	- Special chemistry
+	- Special hematology
+	- AOTA
+	- NOTA
+- RA 9288
+	- The Philippine Medical Technology Act of 1969
+	- An Act Promulgating A Comprehensive Policy and A National System For Ensuring Newborn Screening
+	- An Act Providing for the Control and Elimination of Human and Animal Rabies, Prescribing Penalties for Violation Thereof and Appropriating Funds Therefore
+	- An Act Instituting the Comprehensive Dangerous Drugs Act of 2002
+	- Accreditation of Clinical Laboratory as Training Laboratory for Medical Technology Interns
+- Sliding microtome was invented by:
+	- Trefall
+	- Minot
+	- Queckett
+	- Adams
+- The oldest of all stains, originally used for microscopic study of starch granules. It stains amyloid, cellulose, starch, carotenes and glycogen.
+	- Iodine
+	- Methyl green
+	- Malachite green
+	- Bismarck brown
+- Celloidin sections are usually cut between:
+	- 2 to 4u in thickness
+	- 6 to 10u in thickness
+	- 4 to 6u in thickness
+	- 10 to 15u in thickness
+- Refers to the selective removal of excess stain from the tissue during regressive staining in order that a specific substance may be stained distinctly from the surrounding tissues:
+	- Counterstaining
+	- Intravital staining
+	- Decolorization
+	- Supravital staining
+- Supravital stains include all of the following, except:
+	- Thionine
+	- Janus green
+	- Toluidine blue
+	- India ink
+- Which of the following chemicals is explosive when dry?
+	- Concentrated formalin
+	- Picric acid
+	- Potassium dichromate
+	- Mercuric chloride
+- When using a compound microscope, what is the magnification of the oil immersion lens?
+	- 4x
+	- 10x
+	- 40x
+	- 100x
+	- 1000x
+- Stains chromatin green in the presence of an acid. It gives false positive reactions with certain secretions such as mucin:
+	- Malachite green
+	- Methylene blue
+	- Methyl green
+	- Pyronine
+- Blood units which have been proved contaminated wiht blood transfusion transmissible disease should be disposed within:
+	- 12 hours
+	- 24 hours
+	- 48 hours
+	- 72 hours
+	- Never
+- Laboratory reports in the clinical chemistry section should be kept for at least:
+	- 1 year
+	- 2 years
+	- 3 years
+	- 4 years
+	- NOTA
+- A method of fresh tissue preparation wherein a drop of secretion or sediment is placed on one slide and is faced to another clean slide. The material is allowed to disperse evenly over the surface of two slides. It is then pulled apart with a single uninterrupted motion.
+	- Touch preparation
+	- Teasing
+	- Spreading
+	- Pull apart
+- A metachromatic dye formed when methylene blue is heated in fixed alkali or alkali carbonate
+	- Methylene violet
+	- Cresyl violet
+	- Crystal violet
+	- Toluidine blue
+- What is another name for the light microscope?
+	- Simple microscope
+	- Compound microscope
+	- Phase contrast microscope
+	- Dissection microscope
+	- Transmission electron microscope
+- Which of the following terms denotes the removal of gross nicks on the knife edge to remove blemishes?
+	- Honing
+	- Oiling
+	- Stropping
+	- Trimming
+- Factors involved in fixation include all of the following, except:
+	- Thickness of the section
+	- Temperature
+	- Hydrogen Ion Concentration
+	- Schedule of Fixation
+- Substances with definite atomic groupings and are capable of producing visible colors:
+	- Chromophores
+	- Auxochrome
+	- Chromogens
+	- Chromophilic
+- It is a nuclear or chromatin stain used for staining amyloid in frozen sections and platelets in blood.
+	- Crystal violet
+	- Celestine blue
+	- Giemsa stain
+	- None of the above

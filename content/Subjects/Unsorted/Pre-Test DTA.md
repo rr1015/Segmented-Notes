@@ -1,0 +1,135 @@
+
+- Pre-test
+- Please select the best answer. You can only take this exam once.
+- The form that will account on any changes, erasures & rejection/cancellation of samples in the document.
+- *
+- 1 point
+- MFR
+- CCF
+- Tracking record
+- Handling and storage form
+- A _________ result indicates the absence of an analyte(s)
+- 1 point
+- Positive
+- Negative
+- Above  average
+- Normal value
+- All drug testing kits shall be validated by what government agency starting January 2004?
+- 1 point
+- DDB
+- NRL
+- DOST
+- BPS
+- As Head of Laboratory (HOL) the physician should be
+- 1 point
+- A clinical pathologist
+- A physician w/ training in lab management
+- Either
+- Both
+- A urine specimen that is collected using only one sample is said to be
+- 1 point
+- Split Collection
+- Double Collection
+- Single Collection
+- None of the above
+- This agency shall be in charge of licensing and accreditation of all drug testing facilities
+- 1 point
+- DDB
+- LTO
+- DOH-HFSRB
+- DOH-BFAD
+- The recommended minimum volume of single urine specimen to be collected is
+- 1 point
+- 30 mL
+- 60 mL
+- 100 mL
+- 50 mL
+- The positive urine for illicit drug was tested at a screening drug testing laboratory. The next recommended procedure is/are
+- 1 point
+- Issue a positive report to donor
+- Submit for confirmatory analysis
+- Re-test specimen
+- All of the above
+- Sample of choice for the detection of drug abuse
+- 1 point
+- Blood
+- Hair
+- Urine
+- Tissue
+- The technique being used for drug screening test
+- 1 point
+- Chromatography
+- Immunoassay
+- Spectroscopy
+- All of the above
+- An issued drug test report shall be valid for a period of
+- 1 point
+- 1 year
+- 6 months
+- 2 weeks
+- 1 month
+- What is the gold standard used for confirmatory drug testing?
+- 1 point
+- HPLC
+- GC-MS
+- GC
+- EMIT
+- The street name for Methamphetamine is/are
+- 1 point
+- Shabu
+- Ice
+- Bato
+- All of the above
+- Current classification of drug testing laboratories are:
+- 1 point
+- Class A, B, C
+- Level A, B, C
+- Screening and Confirmatory DTL
+- Primary, Secondary and Tertiary DTL
+- The following can be an analyst in a screening drug testing laboratory, EXCEPT?
+- 1 point
+- Chemist
+- Pharmacist
+- Medical technologist
+- None, all are qualified
+- An external quality control tool to continually monitor and improve their performance relative to each other
+- 1 point
+- Quality control
+- Bias
+- Proficiency test
+- Which of these is not a technical personnel in a drug testing laboratory
+- 1 point
+- Analyst
+- Secretary
+- Authorized Specimen Collector
+- Laboratory Aid
+- Required clinical work area for a screening drug testing laboratory
+- 1 point
+- 20 sq.m
+- 30 sq.m
+- 10 sq.m
+- 60 sq.m
+- The following are required to undergo Mandatory Drug Testing EXCEPT
+- *
+- 1 point
+- A. Candidates for public office
+- B. Active Officers and members of the Armed Forces of the Philippines
+- C. Active Officers and members of the National Police
+- D. Security guards
+- The recommended storage of urine specimen for drug testing.
+- *
+- 1 point
+- A. Frozen -20.0 C
+- B. Refrigerated at 3 - 6 C
+- C. Room temperature
+- D. Any of the above
+- During remote collection, what should you bring to prevent adulteration of specimen using toilet bowl water?
+- *
+- 1 point
+- A. Bluing agent
+- B. Yellow food color
+- C. Alcohol
+- D. Beer
+- Never submit passwords through Google Forms.
+- This content is neither created nor endorsed by Google. Report Abuse - Terms of Service - Privacy Policy
+- Google Forms

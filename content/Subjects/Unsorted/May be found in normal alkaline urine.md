@@ -1,0 +1,1 @@
+- **Normal alkaline (or neutral) urine** may contain [[triple phosphate crystals]], as seen in [[Color Plate 47]]. These crystals can be identified by the characteristic ***"coffin lid"*** appearance. They usually ==do not indicate any pathology==.

@@ -1,0 +1,153 @@
+	
+	- Microbiology & Parasitology - Practice Set 2
+	- Quiz Questions
+	- Which of the following variables may change the results of an MIC?
+		- Inoculum size
+		- Incubation time
+		- Growth rate of the bacteria
+		- All of the above
+	- Flavobacterium spp. and Pseudmonas cepacia are easily differentiated by which test?
+		- Motility
+		- OF glucose
+		- Oxidase
+		- Cetrimide agar
+	- Deoxycholate agar (DCA) is useful for the isolation of
+		- Enterobacteriaceae
+		- Enterococcus spp
+		- Staphylococcus spp
+		- Neisseria
+	- Haemophilus spp. that require the V factor (NAD) are easily recovered on which agar plate?
+		- Blood agar made with sheep red cells
+		- Blood agar made with horse red cells
+		- Chocolate agar
+		- Xylose agar
+	- Which of the following tests may be used to differentiate Cardiobacterium hominis from Actinobacillus spp?
+		- Gram stain
+		- Oxidase
+		- Anaerobic incubation
+		- Urease
+	- Which Haemophilus sp. is difficult to isolate and recover from genital ulcers and swollen lymph nodes?
+		- H. aphrophilus
+		- H. ducreyi
+		- H. haemolyticus
+		- H. parahemolyticus
+	- Alcaligenes fecalis (odorans) is distinguished from Bordetalla bronchiseptica with which test?
+		- Urea (rapid)
+		- Oxidase
+		- Growth on MacConkey agar
+		- Motility
+	- At which pH does the methyl red (MR) test become positive?
+		- 7.0
+		- 6.5
+		- 6.0
+		- 4.5
+	- Members of the genus Cedecea are best differentiated from Serratia spp. by which test result?
+		- Positive motility
+		- Positive urease
+		- Positive phenylalanine deaminase
+		- Negative DNAse
+	- Which single test best separates Klebsiella oxytoca from Klebsiella pneumoniae?
+		- Urease
+		- Sucrose
+		- Citrate
+		- Indole
+	- Which of the following tests should be used to differentiate Staphylococcus aureus from Staph. intermedius?
+		- Acetoin
+		- Catalase
+		- Slide Coagulase Test
+		- Urease
+	- Specimens for virus culture should be transported in media containing
+		- Antibiotics and 5% sheep blood
+		- Saline and 5% sheep blood
+		- 22% bovine albumin
+		- Antibiotics and nutrient medium
+	- The test(s) used most often to separate the Micrococcaceae family from the Streptococcaceae family is (are) the:
+		- Bacitracin
+		- Catalase
+		- Hemolysis pattern
+		- All of the above
+	- The production of hydrogen sulfide is a characteristic used to differentiate which one of the aerobic gram-positive bacilli?
+		- Corynebacterium
+		- Listeria
+		- Erysipelothrix
+		- Lactobacillus
+	- Staphylococcus saprophyticus is best differentiated from Staph. epidermidis by susceptibility to:
+		- 5 ug of lysotaphin
+		- 5 ug of novobiocin
+		- 10 units of penicillin
+		- 0.04 units of bacitracin
+	- Blood agar plates are prepared with 5% or 10% RBCs obtained from:
+		- Sheep
+		- Horses
+		- Humans
+		- Dogs
+	- Which of the following organisms are generally positive for beta-galactosidase
+		- Salmonella spp
+		- Shigella spp
+		- Proteus spp
+		- E. coli
+	- Which of the following enzymes contribute to the virulence of Staphylococcus aureus?
+		- Urease and lecithinase
+		- Hyaluronidase and beta-lactamase
+		- Lecithinase and catalase
+		- All of the above
+	- Which of the following products is responsible for satellite growth of Haemophilus spp. around colonies of Staphylococcus and Neisseria spp. on sheep blood agar?
+		- NAD
+		- Hemin
+		- Indole
+		- Oxidase
+	- Which of the following amino acids are required for growth of Francisella tularensis?
+		- Leucine and ornithine
+		- Arginine and lysine
+		- Cysteine and cystine
+		- Histidine and tryptophan
+	- Decarboxylation of the amino acids lysine, ornithine, and arginine results in the formation of
+		- Ammonia
+		- Urea
+		- Carbon dioxide
+		- Amines
+	- CNA agar is used primarily for the recovery of
+		- Neisseria species
+		- Enterbacteriacaea
+		- Pseudomonas aeruginosa
+		- Staphylococcus aureus
+	- The Voges-Proskauer (VP) test detects which end product of glucose fermentation?
+		- Acetoin
+		- Nitrite
+		- Acetic acid
+		- Hydrogen sulfide
+	- In the test for urease production, ammonia reacts to form which product?
+		- Ammonium citrate
+		- Ammonium carbonate
+		- Ammonium oxalate
+		- Ammonium nitrate
+	- Care must be taken when identifying biochemical isolates of Shigella because serological cross-reactions occur with
+		- E. coli
+		- Salmonella spp.
+		- Pseudomonas spp
+		- Proteus spp
+	- Putrescine is an alkaline amine product of which bacterial enzyme?
+		- Arginine decarboxylase
+		- Phenylalanine deaminase
+		- Ornithine decarboxylase
+		- Lysine decarboxylase
+	- Which Pseudomonas species is usually associated with a lung infection related to cystic fibrosis?
+		- P. fluorescens
+		- P. aeruginosa
+		- P. putida
+		- P. pseudomallei
+	- The Shiga-like toxin (verotoxin) is produced mainly by which Enterobacteriaceae?
+		- Klebsiella pneumoniae
+		- E. coli
+		- Salmonella typhimurium
+		- Enterobacter cloaecae
+	- Lysostaphin is used to differentiate a Staphylococcus from which other genus?
+		- Streptococcus
+		- Stomatococcus
+		- Micrococcus
+		- Planococcus
+	- Which is the best rapid test to differentiate Plesiomonas shigelloides from a Shigella species on selective enteric agar?
+		- Oxidase
+		- Indole
+		- TSI
+		- Urease

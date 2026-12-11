@@ -1,0 +1,152 @@
+- Immunohematology - Practice Set 2
+- Quiz Questions
+- Antigen and antibody are both free to move towards each other to form a precipitate in:
+	- Two-dimensional difusion
+	- Single radial diffusion
+	- Linear diffusion
+	- Three-dimensional diffusion
+- The rapid plasma reagin test is rotated at what speed for what length of time?
+	- 200 rpms for 10 minutes
+	- 100 rpms for 8 minutes
+	- 180 rpms for 4 minutes
+	- 125 rpms for 2 minutes
+- Acquired immunodeficiency syndrome (AIDS) characteristically shows a deficiency in
+	- Neutrophils
+	- T Lymphocytes
+	- B Lymphocytes
+	- LE cells
+- Patients with syphilis develop an antibody response to a substance known as
+	- Regain
+	- Complement
+	- Hemolysin
+	- Cardiolipin
+- What type of antigen-antibody reaction is usually performed in the detection of the HBs antigen of hepatitis?
+	- Viral Hemagglutination
+	- Capillary Precipitation
+	- Passive Agglutination
+	- Hemagglutination Inhibition
+- Which of the immunoglobulins is present in greatest amount and rises later in infection?
+	- IgA
+	- IgD
+	- IgG
+	- IgM
+- What is the indicator in the complement fixation test?
+	- Sheep Red Blood Cells
+	- Human Red Blood Cells
+	- Latex Antigen Absorbed Particles
+	- Carbon Particles
+- The ability of a clinical test to be positive in the absence of its homologous antigen is referred to as its:
+	- Specificity
+	- Sensitivity
+	- Affinity
+	- Titer
+- The optimal ratio, when the most antibody precipitated by the least amount of antigen, is referred to as
+	- Opsonization
+	- Zone of Equivalence
+	- Zone of Inhibition
+	- Widal Formation
+- Which of the following cells recognize certain substances as "foreign" or non self?
+	- T cells
+	- Macrophages
+	- B Lymphocytes
+	- Basophils
+- If the interval between heating the serum for the VDRL test and testing exceeds 4 hours the serum should be reheated at:
+	- 37C for 15 minutes
+	- 37C for 10 minutes
+	- 56C for 15 minute
+	- 56C for 10 minutes
+- When preparing monoclonal antibodies:
+	- Inject an animal with an antigen
+	- Remove the B lymphocytes
+	- Fuse B cells with a malignant cells
+	- All of the above
+- The Weil Felix test is used for the detection of which type of antibodies?
+	- Salmonella
+	- Mycoplasma
+	- Rickettsia
+	- Viral
+- A positive reaction in a complement fixation test is expressed as:
+	- Agglutination
+	- Hemolysis
+	- Inhibition of Hemolysis
+	- Neutralization
+- In a positive control for complement fixation test, what should occur?
+	- No hemolysis
+	- Hemolysis
+	- Hemagglutination
+	- Fluorescence
+- Which immunoglobulin is able to cross the placenta?
+	- IgA
+	- IgG
+	- IgD
+	- IgE
+- In the enzyme linked immunosorbent assay (ELISA), the antihuman globulin is:
+	- Fluorochrome-conjugated
+	- Auramine-conjugated
+	- Hormone-conjugated
+	- Enzyme-conjugated
+- Needles used to deliver VDRL antigen should be checked:
+	- Once a month
+	- Bimonthly
+	- Daily or everytime tests are performed
+	- Weekly
+- Antigen needles for the qualitative VDRL test should deliver:
+	- 1/100 (100 drops per mL)
+	- 1/60 (60 drops per mL)
+	- 1/20 (120 drops per mL
+	- 1/75 (75 drops per mL)
+- The antigen used  in precipitation tests is
+	- Soluble
+	- Insoluble
+	- Particulate
+	- Cellular
+- Which of the following represents the reported titer in a quantitative VDRL test is
+	- Lowest dilution giving weakly reactive results
+	- Lowest dilution giving a reactive result
+	- Highest dilution giving a weakly reactive result
+	- Highest dilution giving a reactive result
+- Which of the following fluorochrome gives off a red emission at 580 nm?
+	- Auramine-rhodamine
+	- Fluorescein isothiocyanate
+	- Truant fluorochrome
+	- Tetramethylrhodamine isothiocyanate
+- The basic immunoglobulin structure consists of 
+	- 1 light chain and 2 heavy chains
+	- 2 light and 2 heavy chains
+	- 2 light and 1  heavy chain
+	- 1 light and 1 heavy chain
+- Rapid plasma reagin (RPR) antigen contains cardiolipin with
+	- 10% saline
+	- Lipoteichoic acid
+	- Charcoal particles
+	- Fluorescein isothiocyanat
+- Which of the following cells are Thymus-dependent?
+	- B cells
+	- T cells
+	- Macrophages
+	- Plasma cells
+- Serological tests employed to identify antigens or antibodies are referred to as what type of test?
+	- Non specific
+	- In vitro
+	- In vivo
+	- Cross Reaction
+- A hemolysin is a substance that
+	- Causes lysis of red blood cells
+	- Causes agglutination of red blood cells
+	- Lyses T cells
+	- Sensitizes white blood cells
+- The antigen that reacts with the antibody substance in the patient's serum in the rapid plasma reagin (RPR) test is
+	- Sheep Red Blood Cells
+	- Cardiolipin with added charcoal particles
+	- Cardiolipin
+	- Lecithin
+- Where does differentiation of T cells occur
+	- Heart
+	- Brain
+	- Thymus
+	- Bone Marrow
+- Which of the following serves as the absorbent in the Fluorescent Treponemal Antibody-Absorbed (FTA-Abs) test?
+	- Reiter's treponeme
+	- Treponema microdentium
+	- Treponema pallidum, Nichols strains
+	- Treponema pertenue

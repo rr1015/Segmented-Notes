@@ -1,0 +1,16 @@
+---
+tags:
+  - Clinical_Microscopy
+---
+> [!infobox|right wikipedia]+ 
+> #  Abnormal Semen Analysis
+> 
+
+
+| Abnormal Result                                                                                                                 | Possible Abnormality                                                                                                                  | Test                                                                                                                                                                                                                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Decreased **count**                                                                                        | - lack of seminal vesicle support medium (majority 60% of sf come from seminal vesicle → **fructose** substance) | **Fructose testing** (Resorcinol test)<br>- if not performed w/in 2 hours, spx is FROZEN                                                                                                                                                                                                      |
+| Decreased **motility** with NORMAL count<br><br>NV (>50% is moving with a grade of at least 2.0 w/in 1 hr) | **Viability (Necrospermia)**                                                                                     | **Eosin-Nigrosin staining** (Bloom's Technique)<br>- dead sperm cells = stained; Eosin: RED<br>- viable = UNstained; bluish white, white<br>- bg = Purple (Nigrosin)                                                                                                                          |
+| Decreased **motility with clumping**                                                                       | **Male antisperm Abs**                                                                                           | sperm cells + serum (M) = (+) agglutination (**Mixed Agglutination Rx**)<br>- detect IgG ONLY<br><br>**Immunobead test** (CONFIRM) <br>- detect sp. location towards the antibody is detected (if Ab is against the head, neck, or tail of sperm; detect IgG, IgM, IgA ) |
+| Normal analysis with **continued infertility**                                                             | **Female antisperm Abs**                                                                                         | sperm cells + serum (F) =(+) agglutination<br><br>**Immunobead test**                                                                                                                                                                                                                         |
+

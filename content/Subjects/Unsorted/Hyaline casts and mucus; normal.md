@@ -1,0 +1,1 @@
+- The major formed elements in [[Color Plate 50]] are hyaline casts and mucus fibers, which are normal in the numbers shown in this field. Waxy casts will appear yellowish with characteristic serrated edges. There are no obvious granules in the casts shown, and red blood cells are not present.

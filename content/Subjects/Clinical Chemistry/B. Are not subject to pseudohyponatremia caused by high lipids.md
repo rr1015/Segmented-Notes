@@ -1,0 +1,12 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+- B. Are not subject to pseudohyponatremia caused by high lipids
+- B **Ion-selective analyzers** ==measure the electrolyte dissolved in the fluid phase== of the sample in millimoles per liter of plasma water. 
+	- When undiluted blood is assayed, 
+		- the measurement is independent of colloids such as protein and lipid. 
+	- **Hyperlipemic samples** cause ==falsely low sodium measurements== when assayed by **flame photometry** and **ion-selective analyzers requiring dilution** 
+		- because lipids displace plasma water containing the electrolytes. 
+	- One drawback to **undiluted** or **direct measuring systems** is that the ==electrodes require more frequent deproteinization== and usually have a ==shorter duty cycle.==

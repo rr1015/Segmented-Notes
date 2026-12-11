@@ -1,0 +1,387 @@
+- Robin Coombs, Arthur Mourant
+- RBC Preservation
+- RBC Viability → functionality
+- 24 hrs → successful
+- RBC units
+	- packed RBCs
+	- leukocyte- reduced RBCs
+	- washed RBs
+	- irradiated RBCs
+	- RBC aliquots
+- Temperature requirement
+	- manual checking of temperature done every 4 hours
+	- If no RBC content, temp is
+		- 20-24 °C
+			- PLT conc
+			- Granulocyte conc
+		- -18 °C
+			- FFP, FP24
+			- Cryoprecipitatie
+- RBC storage lesion: biochemical changes observed in stored whole blood
+	- ↑ plasma potassium
+	- ↑ plasma hemoglobin
+	- ↑ laccticce acid
+		- byproduct of glycolysis
+	- ↓ ATP levels and gluose consumptions
+	- ↓ 2,3-DPG
+		- causes a decreased rate of o2 delivery to tissues
+		- causes a shift to the left in Hb O2 dissociation curve 
+	- ↓ pH 
+		- acidic blood
+	- As storage time increases = red cell viability decreases
+		- Dehydrated/ rigid rbcs ↓ ATP levels → leads to lysis, K and Hgb leaks out to plasma → ↑ plasma potassium ↑ plasma hb
+- approved perservative solns
+	- citrate
+		- chelates calcium ions
+	- phosphate 
+		- maintains ph during storage
+	- dextrose
+		- substrate for atp production
+	- adenine
+		- maintains levels of atp
+		- why CPDA-1 has longer shelf life → 35 days
+	- $ Additive Solutions (SAGM Soln) → added to RBC units 
+		- prolongs red ell survival for up to 42 days
+		- Generally, contains
+			- S - isotonic
+			- A - maintains ATP levels
+			- G - source of energy
+			- M - prevents storage-related hemolysis
+		- Examples, 
+			- Adsol
+			- Nutricel
+			- Optisol
+			- SOLX
+	- $ Rejuvenation Solns
+		- Shelf-life; extension of 24 hours
+		- generally, contains;
+		- p 
+			- serves as buffer
+			- maintains the pH
+		- I - 
+			- maintains 23 DPG levels
+		- P - 
+			- maintains 2,3-DPG levels
+		- A - 
+			- maintains ATP levels 
+		- advantage: can be added even on expired RBC units 
+		- example: rejuvesol
+		- which of the ff preservation techniques can restore both atp and 2,3-DPG? Rejuvenation Solutions #tips 
+		- disadvantage → only 1 day extension of shelf life   
+		- 
+	- $ Red Cell Freezing 
+		- primarily used for autologous units and storage of rare blood types 
+			- autologous units → provide the longest shelf
+		- shelf-life: 10 years @ -65 °C
+			- uses mechanical freezer to maintain -65
+			- before freezing, cryoprotective agent is used
+		- most common cryoprotective agent → Glycerol ( most common → 40% w/v)
+			- cryoprotective agent → prevents intracellular degradation of RBCs 
+		- Deglycerolization is done prior transfusion
+		- last wash is should be NSS
+		- advantage → longer-term storage 
+		- disadvantage → an expensive way of preserving the RBCs   
+	- $ Red cell substitutes
+		- carry and transfer oxygen in the absence of intat TBCs
+		- ex perfluorochemicals and hemoglobin-based oxygen carriers
+			- advantages 
+			- abundant supply 
+			- long shelf life (1-3 yrs)
+			- no blood typing/ crossmatching required = no antigens present
+		- if no blood, **blood pharming** is done 
+			- productions of rbcs from stel cells grown in the lab
+	- $ Platelet Preservation 
+		- storage: 20-24 C with continuous gentle agitation up to 5 days 
+			- room temp used because if refrigerator used, it causes **cold induced platelet aggregation** 
+			- loss of viability of platelets occurs → loss of functionality 
+			- gentle agitation done to facilitate oxygen transfer to the platelet bag → Harmening
+				- if oxygen is transferred, it maintains the pH of the platelets 
+				- if pH becomes acidic, platelets dies ☠️
+				- gentle agitation → maintains normal pH of plaetlets
+		- platelets shelf life → 5 days only, if it exceeds, considered to be contamiinated
+			- what is the most common blood componenet that is most common to contamination? PLATELET #tips 
+		- pH should be maintained at 6.2 or higher 
+		- Visual inspection includes assessment of "platelet swirl" (no visible aggregation)
+		- 
+	- Platelet storage lesion 
+		- ↑ lactate 
+		- ↑ degranulation 
+		- ↑ platelet activation markers 
+		- ↓ ATP levels 
+		- ↓ ph levels → loss of viability 
+		- ↓ response to platelet aggregation agonists
+		- change of shape from discoid to sphericacl (loss of swirling effect)
+- GENETICS IN BLOOD BANKING
+	- Father of Modern Genetics → Gregor Mendel
+		- formulated the loss of inheritance
+	- total of 23 pairs 
+		- 22 → autosomes
+		- 1 → sex chromosomes 
+	- most common type of inheritance pattern in most of the blood group system? Codominant type of inheritance 
+	- Blood Group Antigens 
+		- what is the isbt no assigned for ABO? 001 #tips 
+		- international society of blood transfusion 
+		- rh → 004
+	- Blood group antibodies
+		- naturally occurring
+			- IgM, <22 °C → so known as cold-reacting antibodies
+			- best reaction is between 4-22 °C
+			- Type O have antibodies 
+				- anti-a 
+				- anti-b 
+				- anti-ab 
+			- can also react w/ other temperatures but best is 37 °C
+		- immune antibodies
+			- IgG. 37°C
+				- so also called as warm-reactive antibody 
+			- can also react w/ other temperatures but best is 37 °C
+	- Clinically reactive antibodies 
+		- considered reactive when it results to 
+			- agglutination or 
+			- hemolysis 
+		- what is the reason why incubation is done at 37 deg celcius in crossmatching? to be able to detect clinically significant antibodies
+	- what is the laboratory animal that is used in hybridoma tech? lab mice 
+	- what is the 2 ccells being fused in hybridoma? plasma cell from lab mice & myeloma cell      
+	- what is the reactions pattern for both tube method and gel method?
+		- hemagglutination 
+- weak abo subgroups and px w/ recent transfusion → mixed field reactions 
+- what is the major advantage of get lmethod? standardization?
+	- second advantage? stability of results 
+- Factors that influence agglutination reactions 
+	- high speed centrifugation
+	- effect of antigen-antibody ratio 
+	- dosage 
+	- effect of pH 
+		- igM → aicidic pH < 6.5 
+	- effect of temperature 
+	- effect of immunoglobulin type 
+		- igM 
+			- efficient in agglutination 
+			- pentamer 
+		- igG 
+			- poor in agglutination 
+				- since poor, deteccted by use of enhancement media and potentiators 
+			- no lattice formation 
+			- monomer
+	- effect of enhancement media and potentiators
+		- help detect igG antibodies 
+		- igM no need enhancement media 
+		- reduce zeta potential of rba → reduce the distancce between rbcs 
+- ENHANCCEMENT MEDIA OR POTENTIATORS 
+	- protein media 
+	- liss 
+	- enzymes 
+		- enhances reactivity to Rh, Kidd, Lewis, I, P1 antigens 
+		- destroys reacctivity to MNS, Duffy, Chido-Rodergs, Xga antigens  
+	- AAHF
+		- dyrs present 
+			- patent blue 
+			- tratrazine yellow         
+- Antiglobulin Phase 
+	- detects [[IgG]] 
+	- contains antibodies that binds the Fc portion of IgG 
+	- visible result → hemagglutination 
+- Antiglobulin Test 
+	- Coomb's test 
+	- primarily detect IgG and/or complement-sensitized   
+	- RBC sensitized w/ IgG 
+	- RBC sensitized w/ Complement 
+	- what AHG reagent contains both anti-IgG and anti-C3D? Polyspecific
+	- AHG reagents 
+		- polyspecific AHG → contains both anti-IgG & anti-C3D
+			- anti-IgG detects RB sensitized by IgG 
+			- anti-C3d detects RBC sensitized by C3d
+		- monospecific
+			- contains aither anti-IgG and anti-C3d 
+		- Polycloncal AHG
+			- contains heterogenous antibodies 
+			- uses laboratory rabbits
+		- Monocloncal AHG
+			- homogenous antibodies 
+			- uses laboratory mice [[Monoclonal Antibodies]] 
+			- Hybridoma Technology 
+			- ↑ speccificty compared to polyclonal antibodies  
+	- Types of Antiglobulin Test 
+		- DAT 
+			- detects bound antiboodies to RBCs (in vivo sensitization of RBCs)
+			- specimenL patient's washed RBcs (EDTA WB)
+				- 2 - 5% red cell suspension 
+			- not require incubation bec rbcs are already  sensitized 
+		- IAT 
+			- detects serum antibodies (in vitro sensitization of RBCs)
+			- specimen: patient's serum + reagent red cells
+			- require incubation 
+	- Notes: 
+		- HTR → px antibodies coating the donor rbcs 
+		- HDN → maternal antibodies coating fetal rbcs 
+		- AIHA → px antibodies coating his own rbcs 
+		- DIIHA → presence of drug causes binding of Ab or production of Abs
+		- all demonstrate in vivo sensitization 
+		- why incubate at 37? IgG reacts at this temp (sensitization of red cells), also the temp where red cells react 
+	- Mechanisms of DIIHA 
+		- Drug adsorption
+		- Membrane modification 
+		- Immune Complexes 
+		- What is the mechanism of cephalosporin in DIIHA? #tips 
+		- Autoantibody formation
+	- DAT panel reactions 
+		- when do you perform DAT panel? if px tested positive in DAT 
+		- purpose is to determine what specific type of protein is sensitizing the RBCs 
+			- 2 possible, IgG or complement 
+				- differentiated by using DAT panel test
+		- majority of cases of WAIHA due to binding of anti-IgG and anti-C3d 
+		- anti-IgG positive 
+			- waiha (20%)
+		- anti-C3D pos 
+			- cold agglutinin syndrome 
+			- paroxysmal cold hemoglobinuria
+			- c3d is positive because it provides evidence that complement is already activated
+		- saline control 
+			- acts as negative control to detect spontaneous agglutination of rbcs 
+		- Factors that affect antiglobulin Test 
+			- ratio of serum to cells 
+				- 40:1 
+			- reactions medium 
+				- added just before incubation @ 37 deg Celsius 
+			- temperature 
+				- 37 deg Celsius 
+			- incubation time 
+				- Liss → max of 15 minutes 
+			- washing of cell 
+				- wash rbcs 3 times
+					- excessive washing (4x or 5x or more) → no effect
+				- purpose → to remove free or unbound globulins 
+				- inadequate washing will result to FALSE-NEGATIVE reactions  
+					- also post zone
+				- applicable only in tube method, noo longer in gel method 
+			- saline for washing 
+				- expited acidic becomes acidic leading to → hemolysis 
+			- addition of ahg
+				- add immediately after washing 
+				- tube method → 1 — 2 drops only
+			- centrifugation for reading 
+				- 1000 RCF 
+				- 20 seconds 
+			- false results in AHG
+				- false positive 
+				- false neg 
+					- old serum samples 
+						- serum can be stored only up to 48 hrs @ ref temp 
+					- undercentrifugation 
+- ABO Blood Group (001) 
+	- also called "Histoblood Group"
+	- first blood group discovered 
+	- genes involved for expression: 
+		- chromosome 9 → encodes for the production of ENZYME that adds sugar to the precursor of substance 
+	- which of the ff is correct of the ABO genes? the gene encodes for production, the enzyme adds 
+	- H antigen → "biosynthetic precursor" needed for the formation of A and B antigens
+		- under a separate blood group → H blood group system 
+		- antigens of ABO blood group system 
+			- A antigen 
+			- B antigen 
+			- AB antigen 
+			- A1 antigen 
+		- >99.99% incidence → H antigen 
+	- secretor gene → expression of ABH antigens on body fluids or body secretions 
+	- Rh ag is only of RBCs 
+		- ABO in RBCs, fluids, body secretions      
+	- what is the nature of ABO antibodies? IgG, IgM, IgA #tips 
+		- but if there is word predominant, IgG #tips 
+	- antibodies 
+		- major ABO ab → IgM 
+		- efficient in activating complement @ 37 °C 
+		- ABO abs 
+			- causes the most severe type of HTR 
+			- clinically sig bec cause hemolysis in 37 deg celsius 
+		- reverse/serum typing 
+			- unique for ABO blood group system 
+	- Antigens 
+		- reagents 
+			- anti-a 
+				- blue 
+				- trypan blue dye 
+			- anti-b 
+				- yellow 
+				- acriflavine dye 
+			- qc of reagents, once a day 
+	- ABO TYPING REACTIONS 
+		- the only homozygous → Type O 
+		- O gene 
+			- considered amorpho/silent gene (inactive gene)
+			- does not code for production of antigen
+	- Determination of Secretor Property 
+		- Note: if wrord has inhibition, results are always opposite 
+			- eg Positive = No agglutination, No hemolysis 
+		- Reeagents
+			- [[asd]] 
+			- asdasd
+		- sample 
+			- anti-a + a cells 
+				- no agg 
+			- anti b + b cells 
+				- agg 
+			- anti-h + d cells 
+				- no agg 
+			- antigens detected: AH
+			- individual is secretor 
+		- sample 2 
+			- no h, a, b antigens detected 
+				- individual is non secretor 
+	- ABO Matings 
+		- Genotype 
+			- sample 
+				- Mother: AA 
+					- Father BO
+		- Which of the ff eliminates chances of paternity? 
+			- Mother : O
+			- Child: A 
+			- Father: Type B 
+				- BB 
+				- BO
+			- a, A → not eliminated
+			- b. AB → not eliminated
+			- c. B → eliminated 
+			- d. all of the choices 
+			- if picked bet A or AB, not possible with ABO matings
+				- abo matings can only exclude 
+	- A Subgroups 
+		- produce same results in forward and reverse typing 
+			- A1
+			- A2
+			- to differentiate, use rgt anti-A1 lectin
+		- Anti-A1 Lectin source - Dolichus biflorus 
+		- Anti-H lectin source → Ulex europaeus 
+		- Anti-M Lectin → Iberis amara or Maclura auriantiaca 
+		- Anti-N Lectin → Vicia graminea
+	- Weak A Subgroups 
+		- causes mixed-field or weak reactions in Blood Typing 
+	- Bombay Phenotype 
+		- hh → amorph 
+		- Note: Type O → has high concentrations of H antigen 
+		- Types 
+			- Classical Bombay  → secretor Sese 
+			- Parabombay → nonsecretor sese 
+		- use Ulex europeaus to differentiate Bombay and Type O
+			- alternative if no anti-H, use type O RBCs 
+				- Type O red cells 
+					- rich in H antigens 
+					- spx → px serum/plasma 
+						- serum of bombay → possess anti-H 
+						- anti-H reacts with Type O H antigen → results to Agglutination 
+	- ABO Typing Disecrepancies 
+		- if discrepancies, do not report immediately 
+		- Group I → problem in reverse typing 
+			- 
+		- Group II  → problem in forward typing 
+			- Excessive amount of BGSS  (Blood Group Specific Substances)
+				- stomach/ pancreatic cancer
+				- neutralize antisera
+			- Acquired B Phenomenon 
+				- GI Diseases
+		- Group III → reverse typing (rouleaux)???????????
+			- Multiple Myeloma 
+			- Waldenstrom's 
+			- ↑ fibrinogen levels 
+			- Wharton's Jelly
+		- Group IV → forward and reverse
+			- Cold

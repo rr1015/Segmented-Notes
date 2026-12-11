@@ -1,0 +1,2 @@
+- The ==**distal convoluted tubule** and **collecting duct** provide water reabsorption== through the action of antidiuretic hormone ([[vasopressin]]). The [[renin-angiotensin- aldosterone system]] is responsible for ***sodium reabsorption*** by the distal and collecting tubules. 
+- Decreased plasma volume leads to pressure alterations detected by receptors located in the kidney's juxtaglomerular apparatus and the right atrium of the heart. These changes trigger the production of renin and antidiuretic hormone, respectively. 

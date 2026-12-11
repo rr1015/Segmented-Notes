@@ -1,0 +1,153 @@
+
+- Immunohematology - Practice Set 1
+- Quiz Questions
+- Reactive sites on an antigen are known as:
+	- determinants
+	- valence
+	- haptens
+	- immunoglobulins
+- What is the purpose of the hemolytic system in a complement fixation test?
+	- to test the patient’s serum for the presence of antibodies
+	- to act as indicator and provide a visible reaction
+	- to test the red blood cells
+	- to make certain that the serum is not anti-complementary
+- The random movement of antigen or antibody to form antigen-antibody complexes in semi-solid medium occurs in:
+	- agglutination
+	- immunofluorescence
+	- complement fixation
+	- gel diffusion
+- Effective phagocytosis occurs in the presence of
+	- reagin
+	- anti-drug antibodies
+	- sensitivity
+	- opsonins
+- In a negative complement fixation test, sensitized red blood cells will:
+	- clump
+	- not clump
+	- be hemolyzed
+	- not be hemolyzed
+- Interferon can be produced by which of the following?
+	- Macrophages
+	- T Lymphocytes
+	- Virus infected cells
+	- All of the above
+- Complement fixation tests contain which two systems?
+	- antigen and antibody system
+	- ELISA and latex system
+	- test and indicator system
+	- hemolysin and titration system
+- A combination of electrophoresis and double immunodiffusion is referred to as:
+	- double radial diffusion
+	- immunoelectrophoresis
+	- immunofluorescence
+	- crossed electrophoresis
+- Hybridomas are formed from:
+	- antibodies
+	- B lymphocytes
+	- T lymphocytes
+	- Phagocytes
+- A heterologous antigen reacts with:
+	- an antibody whose production it induced
+	- an antibody whose production it did not induced
+	- non-specific substances
+	- specific substances
+- After an antibody has been fragmented, which term denoted the antigen-binding fragment?
+	- Fc
+	- disulfide bond
+	- Fab
+	- carboxyl terminal
+- A post zonal reaction is caused by:
+	- too little antigen
+	- too much antigen
+	- too much antibody
+	- not be differing amount of antigen and antibody
+- The production of antibodies by B cells is turned off by:
+	- suppressor T cells
+	- B lymphocytes
+	- helper T cells
+	- cytotoxic T cells
+- Immunofixation electrophoresis is used to identify:
+	- lipids
+	- cholesterol
+	- Bence-Jones protein
+	- chrorionic gonadotrophin
+- Acquired immunodeficiency syndrome (AIDS) show a change in the ratio of:
+	- T/B cells
+	- B1/B2 cells
+	- A/G
+	- T4/T8 cells
+- Humoral immune response is due to:
+	- macrophage activity
+	- suppressor T lymphocytes
+	- lymphokines
+	- B lymphocytes that transform into plasma cells
+- Which immunoglobulin is predominant in body secretions?
+	- IgA
+	- IgG
+	- IgM
+	- IgE
+- Fc is which fragment of antibody molecule?
+	- heavy chain
+	- hinge
+	- crystallizable
+	- antigen binding
+- In the structure of immunoglobulins, where is the antigen-binding site located?
+	- carboxy-terminal or constant region
+	- disulfide bridge
+	- amino terminal or variable region
+	- all of the above
+- When a precipitation reaction is converted to agglutination by increasing the size of the antigen particles, the test is then - referred to as:
+	- direct agglutination
+	- optimal agglutination
+	- indirect (passive) agglutination
+	- prozone reaction
+- Which of the following is the energy source of fluorescence microscopes?
+	- Wood’s lamp
+	- Brightfield microscope
+	- Mercury vapor lamp
+	- Black light
+- Complement proteins are designated by all of the following terms, except:
+	- numbers (e.g. C1, C2)
+	- symbols (e.g. factor B)
+	- abbreviations (e.g. Fc)
+	- initial names (e.g. properdin)
+- Which of the following is a diagnostic laboratory test for acquired immunodeficiency syndrome (AIDS)?
+	- Skin Test
+	- Parasite found in stool
+	- <200 CD4+ T cells / uL
+	- Differential Blood Count
+- The binding strength of an antibody for an antigen is referred to as:
+	- Specificity
+	- Affinity
+	- Avidity
+	- Titer
+- An IgG antibody is a good:
+	- indicator of early infection
+	- precipitating antibody
+	- indicator of allergy
+	- agglutinating antibody
+- The first detectable antibodies in primary infections are usually:
+	- IgA
+	- IgD
+	- IgG
+	- IgM
+- Which of the following cells ingest and destroy bacteria, damaged host cells or tumors?
+	- Macrophages
+	- T cell
+	- B cells
+	- Basophils
+- Which of the following fluorochromes give minimal false reading?
+	- auramine-rhodamine
+	- Fluorescein isothiocyanate
+	- truant fluorochrome
+	- tetramethylrhodamine isothiocyanate
+- Which organs or systems are capable of responding to circulating antigens with the production of specific lymphocytes and plasma cells?
+	- lymph nodes and spleen
+	- pancreas and liver
+	- reticuloendothelial system and biliary tract
+	- bacteria and granulocytic cells
+- What is the purpose of anti-sheep hemolysin in a complement fixation test?
+	- sensitizes sheep red blood cells
+	- hemolyzes sheep red blood cells
+	- agglutinates sheep red blood cells
+	- neutralizes patient antibody

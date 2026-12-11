@@ -1,0 +1,25 @@
+---
+tags:
+  - mocks
+---
+- ![[Pasted image 20240303193538.png]]::![[CM Mocks Ratio#01 BENEDICT’S TEST COPPER REDUCTION TEST]]
+- ![[Pasted image 20240303193556.png]]:: ![[CM Mocks Ratio#02 URINE CLARITY]]
+- ![[Pasted image 20240303193607.png]]::![[CM Mocks Ratio#04 MODIFICATIONS TO BRIGHT-FIELD MICROSCOPE]]
+- ![[Pasted image 20240303193632.png]]::![[CM Mocks Ratio#08 SPECIFIC GRAVITY]]
+- ![[Pasted image 20240303193704.png]]:: ![[CM Mocks Ratio#09]]
+- ![[Pasted image 20240303193740.png]]:: ![[CM Mocks Ratio#12]]
+- ![[Pasted image 20240303193755.png]]:: ![[CM Mocks Ratio#15]]
+- ![[Pasted image 20240303193814.png]]:: ![[CM Mocks Ratio#21 FOAM SHAKE TEST]]
+- ![[Pasted image 20240303193849.png]]:: ![[CM Mocks Ratio#31 ROPES or MUCIN CLOT TEST]]
+- ![[Pasted image 20240303193857.png]]:: ![[CM Mocks Ratio#32 NORMAL SYNOVIAL FLUID VALUES]]
+- ![[Pasted image 20240303193908.png]]:: ![[CM Mocks Ratio#34]]
+- ![[Pasted image 20240303193922.png]]:: ![[CM Mocks Ratio#35]]
+- ![[Pasted image 20240303193940.png]]:: ![[CM Mocks Ratio#38]]
+- ![[Pasted image 20240303193954.png]]:: ![[CM Mocks Ratio#39]]
+- ![[Pasted image 20240303194003.png]]:: ![[CM Mocks Ratio#43 Table 11-3 Sperm Motility Grading]]
+- ![[Pasted image 20240303194019.png]]:: ![[CM Mocks Ratio#50]]
+- ![[Pasted image 20240303194027.png]]:: ![[CM Mocks Ratio#51]]
+- ![[Pasted image 20240303194035.png]]:: ![[CM Mocks Ratio#53]]
+- ![[Pasted image 20240303194042.png]]:: ![[CM Mocks Ratio#54]]
+- ![[Pasted image 20240303194049.png]]:: ![[CM Mocks Ratio#58 MICROBIOLOGY TEST]]
+- ![[Pasted image 20240303194113.png]]:: ![[CM Mocks Ratio#64]]

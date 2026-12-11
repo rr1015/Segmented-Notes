@@ -1,0 +1,4 @@
+- [[Trichloroacetic Acid]] is a ***turbidimetric method*** used to quantify small amounts of protein, ***less than 100 mg/dL***, in CSF and urine specimens. 
+- [[Coomassie brilliant blue]] is a ***colorimetric dye binding method*** in which protein complexes with the dye, forming a soluble <mark style="background: #ADCCFFA6;">blue</mark> complex. This method also exhibits the necessary sensitivity for detecting small quantities of protein. 
+- [[Bromcresol green]] is ==selective for albumin== and is used to quantify albumin in serum. 
+- [[Ponceau S]] is used in serum protein electrophoresis methods to stain both ***albumin and globulins.***

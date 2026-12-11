@@ -1,0 +1,5 @@
+- B Cell (plasma Cell)/ Antibody
+- Defense against Bacterial Infection (Extracellular Organisms)
+- Hypersensitivity Type I (Immediate)
+- Hypersensitivity Type II (ADCC)
+- Hypersensitivity Type III (Immune Complex)

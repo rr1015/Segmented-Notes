@@ -1,0 +1,11 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+- C. 143 mm Hg
+- C Convert barometric pressure in inches to mm Hg by multiplying by 25.4 (mm/in.). Next, subtract the vapor pressure of H2O at 37°C, 47 mm Hg, to give dry gas pressure. Multiply dry gas pressure by the %O2:
+- 25.4 mm/in. × 30 in. = 762 mm Hg
+- 762 mm Hg - 47 mm Hg (vapor pressure) =
+- 715 mm Hg (dry gas pressure)
+- 0.20 × 715 mm Hg = 143 mm Hg PO2

@@ -1,0 +1,445 @@
+---
+tags:
+  - rcIS
+  - Immunoserology
+---
+- In which one of the following blood chemistry determinations is it most necessary to have serum separated from blood samples within 15-30 minutes?
+	- Potassium
+	- Calcium
+	- Sodium
+	- Bilirubin
+- To store a sample for a lipoprotein electrophoresis, one should
+	- freeze the sample
+	- cap and refrigerate
+	- Store at room temperature
+	- None of the above
+	- Lipids are unstable and must be assayed immediately
+- Which of the proteins is soluble in water?
+	- albumin
+	- gamma globulins
+	- beta globulins
+	- haptoglobins
+- Which amino acid cannot rotate polarized light?
+	- cystine
+	- histidine
+	- glycine
+	- thionine
+- According to Beer’s law, optical density is:
+	- inversely proportional to the concentration
+	- directly proportional to the concentration
+	- proportional to the square root of the concentration
+	- proportional to the square root of the concentration
+- The pipette with a bulb close to the delivery tip is used for viscous fluids and is called a:
+	- Mohr pipette
+	- Volumetric pipette
+	- Lewis-Dahn pipette
+	- Ostwald-Folin pipette
+- QC should be used with all procedures to determine:
+	- Accuracy
+	- Precision
+	- Reliability
+	- Variation
+- Two control sera are desirable for each general chemistry procedure. Which of these combinations would be appropriate?
+	- mean of normal range and abnormal (high)
+	- high normal range and abnormal (high)
+	- low normal range and abnormal (low)
+	- abnormal (low) and abnormal (high)
+- Which of these substances cannot be preserved by freezing?
+	- BUN
+	- LD
+	- CK
+	- ACP
+- The classic creatinine reaction is that of:
+	- Jaffe
+	- Lloyd
+	- Kjeldahl
+	- Folin Wu
+- The most precise method for amino acid determination is
+	- isothermal distillation
+	- alkaline oxidation
+	- gasometric ninhydrin reaction
+	- color development with Berthelot reagent
+- The usual determination of osmolality involves measurement of:
+	- pCO2 and pO2
+	- sodium and potassium
+	- electrolytes
+	- freezing point depression
+- What test gives a 2-3 month picture of a diabetic’s glucose levels?
+	- Hemoglobin A1
+	- Glycosylated hemoglobin
+	- 2-hour postprandial sugar
+	- 3-hour glucose tolerance test
+- Direct-reacting bilirubin is:
+	- free bilirubin
+	- bilirubin bound to albumin
+	- bilirubin diglucuronide
+	- bilirubin bound to RBC
+- In a zero order reaction, there will be no further increase in velocity because:
+	- there is no excess substrate
+	- all enzyme is bound to substrate
+	- the temperature is 35C
+	- there is excess enzyme
+- A metal ion is sometimes necessary in an enzymatic reaction:
+	- to act as an activator of the enzyme
+	- to permit the colorimetric reaction to occur
+	- to regulate the pH
+	- to inhibit competing enzymes
+- In kinetic or rate enzymatic methodologies, optical density decreases as:
+	- TPN is changed to TPNH
+	- NAD is changed to NADH
+	- NADH is changed to NAD
+	- ceric ion is changed to cerous ion
+- During a suspected myocardial infarction, you should perform CPK and LD isoenzymes assay to demonstrate:
+	- the MB fraction of CK and LD 5
+	- the LDS and LD3
+	- the MB fraction of CK and the LD1-LD2 flip
+	- the BB fraction of CK and LD1
+- In muscular dystrophy, the clinically significant enzymes are:
+	- CK, aldolase, AST
+	- ALT, aldolase, LD
+	- CK, AST, ALT
+	- aldolase, AST, ALT
+- Possibly the most sensitive enzyme indicator of obstructive liver problems is:
+	- ALT
+	- alkaline phosphatase
+	- acid phosphatase
+	- LD
+- What is the light source in atomic absorption instrumentation?
+	- HCL
+	- flame
+	- grating
+	- prism
+- The Rf value in chromatography is defined as:
+	- The ratio of the distance the compound moves to the distance moved by the solvent
+	- The distance in cm the compound moves
+	- The distance in inches the compound moves
+	- The time in minutes required for the compound to move pass the solvent
+- T3 uptake is actually a measurement of:
+	- T3
+	- T4
+	- TBG
+	- free T4
+- Which of the following is true of the steroids?
+	- they are excreted as hormones rather than as metabolites
+	- there is no differential value for male and female
+	- they are lipids
+	- they all contain the 21 carbon atoms
+- Which of the following is a metabolite of epinephrine?
+	- 17-ketosteroids
+	- FSH
+	- vanillylmandelic acid
+	- TSH
+- Which of the statements applies to Bloor’s reagent?
+	- it provides for color development in the cholesterol methods
+	- it is composed of ethanol and ether in a ratio of 3:1
+	- it compensates for the otherwise unequal color measurement resulting from free and esterified cholesterol
+	- it compensates for possible water contamination of the reagents
+- The purpose of digitonin in cholesterol methodology is the
+	- precipitation of free cholesterol
+	- color developer
+	- precipitation of esterified cholesterol
+	- reagent for extraction
+- When evaluating a coronary risk index for a patient you should know the total cholesterol and:
+	- total lipid
+	- triglyceride
+	- LDL
+	- HDL
+- The point of equilibrium between drug dosage intake and drug elimination is referred to as:
+	- peak concentration
+	- trough concentration
+	- steady state
+	- drug half-life
+- Strong alkaline solutions should not be stored in glass-stoppered bottles because:
+	- Pressure may build up causing an explosion
+	- The solution is too heavy and will break the glass
+	- The glass conducts heat too readily
+	- The alkali reacts with glass and may freeze the stopper shut
+- Which of the following hypodermic needles sizes has a bore with the widest diameter:
+	- 18 g
+	- 20 g
+	- 21 g
+- If a blood sample is left uncapped but refrigerated, the pH will:
+	- Increase: due to CO2 loss
+	- Decrease due to CO2 loss
+	- Increase due to metabolism of glucose
+	- Decrease due to metabolism of glucose
+- An AST of 1000 mu/mL and a LDH of 650 mu/mL would most likely indicate what?
+	- viral hepatitis
+	- myocardial infarction
+	- obstructive jaundice
+	- megaloblastic anemia
+- All of the following anticoagulants may be used for enzyme determinations, except:
+	- Heparin
+	- Oxalate
+	- EDTA
+	- Fluoride
+- Many analyzers incorporate a reagent blank reading while measuring certain analytes in order to:
+	- correct for endogenous sample color
+	- allow time for temperature equilibration
+	- detect sample with high initial absorbance readings
+	- correct for color imparted by the reagent
+- The condition known as diabetes insipidus is caused by:
+	- deficiency of insulin
+	- excessive secretion of cortisol
+	- excessive secretion of ADH
+	- deficiency of ADH
+- Renal disease would be most likely to be detected by:
+	- an increased BUN
+	- an elevated glucose
+	- an elevated creatine
+	- an increased uric acid
+- In hemolytic jaundice, the elevated bilirubin is one that:
+	- reacts immediately with diazo reagent
+	- is water soluble
+	- is unconjugated
+	- is not light sensitive
+- A severe loss of albumin could bring about:
+	- a reduction of osmotic pressure resulting edema
+	- an increase in osmotic pressure resulting in an abnormal loss of water
+	- a decrease in serum globulins
+	- the formation of Bence-Jones protein
+- An organ important in cholesterol metabolism is the:
+	- Liver
+	- Heart
+	- Thyroid
+	- Spleen
+- Turbidity produced when trichloroacetic acid is added to cerebrospinal fluid is a measure of:
+	- Chloride
+	- Glucose
+	- Protein
+	- Urea
+- Liberated glycerol is measured in procedure for:
+	- cholesterol esters
+	- total cholesterol
+	- free fatty acids
+	- triglycerides
+- The best way to evaluate several methodologies for the same constituent is by looking at the:
+	- standard deviation
+	- coefficient of variation
+	- controls for one month
+	- reference limits
+- The lipoprotein composed of the largest amount of lipid and smallest amount of protein is:
+	- VLDL
+	- LDL
+	- chylomicrons
+	- HDL
+- A loss of bicarbonate ions from the blood will probably cause:
+	- an increase pH
+	- no changes in Cl or Na
+	- an increase in Na
+	- an increase in Cl
+- Diabetes mellitus, abnormal carbohydrate metabolism eventually results in:
+	- a decreased urinary output
+	- osmotic diuresis, dehydration, and acidosis
+	- decrease in blood lipids
+	- increased glycogenesis
+- In the chemical procedure for the measurement of creatinine, the picrate must be at what pH?
+	- acidic
+	- neutral
+	- alkaline
+	- pH unrelated
+- Uricase catalyzes the conversion of uric acid to:
+	- ammonium carbonate
+	- allantoin
+	- oxaloacetate
+	- glucuronic acid
+- In an adult, a blood glucose level of 35 mg/dL is:
+	- Normal
+	- Dangerously low
+	- Dangerously high
+	- Physiologically impossible
+- Measurements of urinary human chorionic gonadotropin (HCG) in men can be used to:
+	- Diagnose hypogonadism
+	- Detect testicular tumors
+	- Assess pituitary function
+	- Detect excess estrogen
+- A creatinine clearance result below the normal reference range most likely indicates a decrease in:
+	- hepatic blood flow
+	- hepatic creatinine synthesis
+	- renal blood flow
+	- renal glomerular filtration
+- A physician suspects that a patient has Cushing’s syndrome. Based on this information, which of the following tests would best assist in this diagnosis?
+	- Cortisol
+	- ACTH
+	- VMA
+	- Aldosterone
+- Which of the following devices is used in a spectrophotometer to determine the wavelengths of light that pass through the sample cuvette?
+	- Photodetector
+	- Signal Processor
+	- Light source
+	- Monochromator
+- When performing a thin layer chromatography procedure, the solvent front moved 10.0 centimeters. The substance of interest moved 2.5 centimeters. What is the Rf for the substance of interest?
+	- 0.25
+	- 0.40
+	- 2.5
+	- 4.0
+- Which of the following enzymes catalyzes the conversion of glucose to hydrogen peroxide and gluconic acid?
+	- Peroxidase
+	- Hexokinase
+	- Glucose oxidase
+	- G6PD
+- Which of the following constituents has the greatest effect on serum osmolality?
+	- Glucose
+	- Sodium
+	- Protein
+	- Urea
+- If a moderately hemolyzed serum specimen is used for protein electrophoresis, which of the following protein fractions will be elevated?
+	- Albumin
+	- Alpha1-globulin
+	- Beta-globulin
+	- Gamma-globulin
+- What is the normal ratio of bicarbonate ion to carbonic acid?
+	- 0.03:1
+	- 1:1.8
+	- 20:1
+	- 6.1:7.4
+- Increase serum uric acid is found in each of the following conditions, except:
+	- Gout
+	- Lesch-Nyhan syndrome
+	- Hypothyroidism
+	- Renal failure
+- The conversion factor for BUN to urea is:
+	- 0.357
+	- 1.10
+	- 2.14
+	- 6.25
+- Standard solutions from which 99.95% of the chemical can be retrieved are referred to as:
+	- secondary standards
+	- primary standards
+	- lyophilized standards
+	- preset standards
+- What is the pH of pure water?
+	- 6.8
+	- 7.0
+	- 7.4
+	- 9.0
+- EDTA works as an anticoagulant by:
+	- chelating calcium
+	- preventing conversion of prothrombin to thrombin
+	- forming an insoluble complex with calcium
+	- binding magnesium
+- As urine is heated, a precipitate appears at 60°C and disappears at 100°C. The substance present is:
+	- Macroglobulin
+	- Bence Jones protein
+	- Cryoglobulin
+	- Mucopolysaccharide
+- Which of these statements is not applicable to mucoproteins?
+	- they are proteins complexed with carbohydrates
+	- they are related to glycoproteins
+	- they contain more than 4% hexosamine
+	- hormones and coagulation proteins are included in this class
+- A normal serum protein electrophoresis has approximately 60% albumin and 5-10% each of the other 4 fractions. If an electrophoretic pattern showed 30% albumin, 4-10% of other fractions except gamma which was 45%, you would expect what condition to exist in the patient?
+	- cirrhosis
+	- conditions
+	- inflammation
+	- nephrotic syndrome
+- The substrate for the Cherry Crandal method is:
+	- glycine
+	- glucose
+	- galactose
+	- starch
+- The classic Clark-Collip method for calcium is based on the assumption that calcium will be:
+	- precipitated as calcium carbonate
+	- precipitated as an oxalate and converted to an oxide
+	- chelated with EDTA
+	- precipitated as an oxalate and converted to oxalic acid
+- What will happen if blood is exposed to air during collection for pH and blood gas studies?
+	- CO2 content increases
+	- pH decreases
+	- pO2 decreases
+	- pCO2 decreases
+- Measurement by flame photometry involves:
+	- absorption of energy when an element is ionized
+	- electrometric titration
+	- colorimetric analysis
+	- emission of a color when an element is burned
+- Diseases of which system are associated with elevated beta lipoprotein values?
+	- pulmonary
+	- gastrointestinal
+	- cardiovascular
+	- connective tissue
+- A major disadvantage of drug detection by immunoassay is:
+	- speed of performance
+	- stability of reagents
+	- technical difficulty of procedure
+	- simultaneous assay of multiple drugs in one specimen is not feasible
+- You need to prepare a 1 to 4 (1:4 or ¼) dilution of a serum specimen using saline before analysis. Which of the following pipetting steps would result in this dilution?
+	- Pipet 0.5 mL serum, then add 1.0 mL saline
+	- Pipet 1.0 mL serum, then add 2.0 mL saline
+	- Pipet 1.5 mL serum, then add 4.5 mL saline
+	- Pipet 2.0 mL serum, then add 5.0 mL saline
+- A pH of 8.6 is used for serum protein electrophoresis so that:
+	- all serum proteins will have a net negative charge
+	- all serum proteins will have a net positive charge
+	- electreonodmosis is avoided
+	- heat production is minimized
+- Which one of the following protein fractions, when separated in serum by electrophoresis on cellulose acetate, contains a single protein?
+	- Albumin
+	- Alpha2-globulin
+	- Alpha1-globulin
+	- Beta-globulin
+- The formula for calculating the coefficient of variation is:
+	- mean/standard deviation = CV
+	- standard deviation/mean x 100 = CV
+	- CV = 100/mean
+	- CV = standard deviation/mean x 10
+- Measuring the decrease in substrate, measuring the amount of product formed, and following the utilization of substrate are methods of determining:
+	- Carbohydrate conversion
+	- Protein breakdown
+	- Enzyme activity
+	- Substrate strength
+- Immunoelectrophoresis is a method for separation of serum:
+	- proteins
+	- beta-globulins
+	- gamma globulins
+	- albumin
+- How many grams of NaOH would be required to prepare 500 ml of a 0.4 N solution of NaOH (atomic weight = Na=23, O=16, H=1):
+	- 6
+	- 4
+	- 8
+	- 12
+- Purine metabolism produces the by-product of:
+	- creatinine
+	- uric acid
+	- allpurinol
+	- calcium oxalate
+- The glucose returns to normal in a glucose tolerance curve at:
+	- 30 mins
+	- 120 minutes
+	- 1 hour
+	- 4 hours
+- A trough blood sample for routine therapeutic drug monitoring is usually obtained:
+	- just after a dose is administered
+	- just before the next scheduled dose
+	- at the calculated peak time after a dose
+	- one half-life after a dose is administered
+- A patient’s weight is 165 pounds. Express his weight in kilograms.
+	- 33
+	- 75
+	- 82
+	- 52
+- In a coupled enzymatic method for measuring serum cholesterol, the color change observed during the indicator reaction is dependent upon the generation of:
+	- ATP
+	- oxygen
+	- NAD
+	- hydrogen peroxide
+- The Kober reaction refers to the pink color resulting from the combination of hot concentrated sulfuric acid and extracted:
+	- estrogens
+	- corticosteroids
+	- androgens
+	- 17 ketosteroids
+- The first step in the serum iron method involves:
+	- break-up of the iron-protein complex
+	- reaction of iron with a chromogen
+	- addition of excess iron for protein to absorb
+	- measurement of amount of free serum iron
+- What is the major intracellular cation?
+	- chloride
+	- potassium
+	- manganese
+	- sodium
+- In gasometric analysis of CO2, the liberated gas is absorbed with:
+	- lactic acid
+	- H2SO4
+	- HCl
+	- NaOH

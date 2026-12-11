@@ -1,0 +1,2 @@
+- To be found in urine, a solute must be water soluble. Solutes can be inorganic (e.g., sodium) or organic (e.g., urea). 
+- Excreted waste products, meaning end products of metabolism, are creatinine, urea, and uric acid. Some excreted solutes, however, are not present as waste but as overload, such as glucose or sodium. 

@@ -1,0 +1,152 @@
+
+- Quiz Questions
+- What is the average life span of a normal red blood cell?
+	- 1 day
+	- 10 days
+	- 60 days
+	- 120 days
+- Howell-Jolly bodies are composed of 
+	- DNA
+	- Iron
+	- Reticulum
+	- RNA
+- Programmed cell death is called
+	- Necrosis
+	- Apoptosis
+	- Cellular senescence
+	- Terminal differentiation
+- The morphologic abnormality characteristically found in hemoglobinopathies is
+	- Elliptocytes
+	- Dacryocytes
+	- Codocytes
+	- Discocytes
+- The largest hematopoietic cells in normal bone marrow are:
+	- Osteoblasts
+	- Osteoclasts
+	- Megakaryoctyes
+	- Plasma cells
+- The majority of iron found in an adult is constituent of
+	- Ferritin
+	- Myoglobin
+	- Hemoglobin
+	- Peroxidase
+- What is the first type of cell produced by the developing embryo?
+	- Erythrocyte
+	- Granulocyte
+	- Lymphocyte
+	- Thrombocyte
+- In the third month of gestation, what is the primary site of hematopoiesis?
+	- Liver
+	- Marrow of Long Bones
+	- Spleen
+	- Yolk Sac
+- When spherocytes are reported, what is observed on the peripheral blood smear?
+	- red cells without a central pallor
+	- red cells with blunt projections
+	- red cells with sharp projections
+	- red cells with intracellular rod shaped crystals
+- Hemoglobin forms that are incapable of oxygen transport include:
+	- deoxyhemoglobin and oxyhemoglobin
+	- oxyhemoglobin and carboxyhemoglobin
+	- carboxyhemoglobin and methemoglobin
+	- methemoglobin and deoxyhemoglobin
+- What is the most common cause of iron deficiency?
+	- Bleeding
+	- Inadequate diet
+	- Gastrectomy
+	- Intestinal malabsorption.
+- Fetal hemoglobin differs from adult hemoglobin in that hemoglobin F:
+	- Has a lower oxygen affinity
+	- Resists elution from red cells with acid solutions
+	- Is no longer synthesized at birth in a normal individual
+	- Has four-gamma globin chains
+- When acanthocytes are found on the blood smear, it is usually the result of:
+	- abnormal membrane permeability
+	- altered membrane lipids
+	- mechanical trauma
+	- polymerization of hemoglobin molecules
+- Serum ferritin is a good indicator of the amount of 
+	- Cytochrome iron
+	- Hemoglobin iron
+	- Storage iron
+	- Transferrin saturation
+- What is the approximate total blood volume in an adult?
+	- 1L
+	- 2L
+	- 6L
+	- 12L
+- Abetalipoproteinemia is characterized by mild anemia and numerous ___ on the peripheral blood smear.
+	- Acanthocytes
+	- Elliptocytes
+	- Echinocytes
+	- Stomatocytes
+- Which of the following inclusions is only visible with supravital staining?
+	- Basophilic stippling
+	- Heinz bodies
+	- Cabot rings
+	- Pappenheimer bodies
+- Impaired DNA metabolism is characteristic of
+	- Hemoglobin C
+	- Sideroblastic anemia
+	- Iron deficiency anemia
+	- Megaloblastic anemia
+- What is the normal ratio of myeloid to erythroid precursors in the bone marrow (M:E ratio)?
+	- 1:1
+	- 1:3
+	- 4:1
+	- 8:1
+- The major storage form of iron is:
+	- Ferritin
+	- Transferrin
+	- Hemosiderin
+	- Hemachromatin
+- Of the following, the leading cause of folate deficiency is:
+	- Increased requirements
+	- Drug inhibition
+	- Dietary insufficiency
+	- Malabsorption
+- Microcytic, hypochromic red cells are most often associated with impaired:
+	- DNA synthesis
+	- RNA metabolism
+	- Hemoglobin synthesis
+	- Enzyme metabolism
+- Defective nuclear maturation commonly results in the production of red cells that are:
+	- Normocytic
+	- Hypochromic
+	- Macrocytic
+	- Microcytic
+- Where do the early and late stages of heme synthesis occur?
+	- On ribosomes
+	- In mitochondria
+	- In cytoplasm
+	- In nucleoli
+- Excessive extravascular red cell destruction is associated with
+	- Hemoglobinemia
+	- Bilirubinemia
+	- Hemoglobinuria
+	- Hemosiderinuria
+- An excessive accumulation of iron in the body tissue is called:
+	- Hemochromatosis
+	- Erythroblastosis
+	- Megaloblastosis
+	- Acrocyanosis
+- Which erythrocyte metabolic pathway generates adenosine triphosphate (ATP) via glycolysis?
+	- Embden-Meyerhof
+	- Rapport-Leubering
+	- Hexose monophosphate
+	- Methemoglobin reductase
+- The red cells found in lead poisoning characteristically exhibits coarse granules composed of _________ that are reported as _________ .
+	- precipitated hemoglobin; Pappenheimer bodies
+	- aggregated ribosomes; basophilic stippling
+	- nuclear fragments; Pappenheimer bodes
+	- excess iron deposits; basophilic stippling
+- Which of the following depicts the structure of the hemoglobin molecule?
+	- two heme groups, two globin chains
+	- four heme groups, two globin chains
+	- two heme groups, four globin chains
+	- four heme groups, four globin chains
+- Which protein is primarily responsible for transport of hemoglobin dimers resulting from intravascular hemolysis?
+	- Hemopexin
+	- Albumin
+	- Hemosiderin
+	- Haptoglobin

@@ -1,0 +1,11 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+- C. Nernst equation
+- C The **van Deemter equation** describes the relation between the ==velocity of mobile phase to column efficiency in gas chromatography==. 
+- The **Henderson-Hasselbalch equation** is
+	- used to ==determine the pH== of a solution containing a **weak acid** and its **salt**. 
+- **van Slyke** developed an
+	- ==apparatus to measure== **CO2** and **O2** content using a **manometer**.

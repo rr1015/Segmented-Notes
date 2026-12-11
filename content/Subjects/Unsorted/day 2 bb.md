@@ -1,0 +1,580 @@
+---
+cssclasses:
+  - callouts-outlined
+---
+- Rh Blood Group (004)
+	- Inheritance: Codominant alleles → most common type of inheritance for most blood group system 
+	- Rh genes 
+		- RHD gene - chr 1 
+			- responsible for the expression of D antigen 
+		- RHCE gene - chr 1 
+			- responsible for the expression of C,c,E,e antigens 
+		- RHAG - chr 6 
+			- responsible for the expression of RH associated glycoprotein
+			- considered as the "co-expressor" of Rh antigens 
+			- 
+	- Rh genotype 
+		- chr 1 
+		- ~ eg 1 → D + ce , d + Ce
+			- = Dce/ dCe
+			- combination of genes present on a single chromosome 
+				- $ **Haplotype** 
+				- eg. 1 → Dce 
+				- eg. → dCe
+	- Rh phenotype 
+		- antigens that will be expressed 
+		- eg 1 → D + c + C + e + 
+		- small d in example is not expressed because it is an amorph gene
+	- Rh matings example 
+		- Mother: *(1st haplotype)* **Dce/ dcE** *(2nd haplotype)*
+			- Rh D positive 
+		- Father: **DCe/ dCE**
+			- Rh D positive 
+
+> [!info]+ Rh Matings Example
+> 
+> |      | Dce             | dcE             |
+> | ---- | --------------- | --------------- |
+> | DCe  | **==Dce/DCe==** | **==DCe/dcE==** |
+> | dCE  | **==Dce/dCE==** | **==dcE/dCE==** |
+> 
+> - 25% chance = Rh D negative 
+> - 75% chance = Rh D positive 
+
+- 5 antigens according tto Fisher-Race 
+	- aka DCE Terminology 
+	- D, C, c, E, e
+	- capital
+
+| Gene       | Frequency |
+| ---------- | --------- |
+| D          | **85%**   |
+| d (amorph) | **15%**   |
+| C          | **70%**   |
+| E          | **30%**   |
+| c          | **80%**   |
+| e          | **98%**   |
+- D genes 
+	- codes for production of D antigen (Rh D positive) 
+	- → Asia = 95% 
+- d gene (inactive) 
+	- does not code for production of D antigen (Rh negative) 
+	- → Asia = 5%
+- Alex Wiener (Rh Hr Terminology)
+	- only 1 Rh gene which encodes for the production of agglutinogen
+		- agglutinogen is composed of diff blood factors 
+		- blood factors are expressed on the surface of the red cells 
+	- ~ Guide for Conversion
+		- R = D antigen 
+		- r = absence of D antigen 
+			- symbol to indicate absence → d (not an antigen, just a symbol)
+		- 1 or ' → Ce
+		- 2 or '' → cE 
+		- z or y → CE 
+		- o or no prime → ce 
+		- $ eg. R1r'' → DCe/dcE
+
+| Wiener agglutinogen | Fisher-Race                                           |
+| ------------------- | ----------------------------------------------------- |
+| R0                  | **Dce**                                               |
+| R1                  | **DCe**<br>→ most common Rh haplotype in Asia (70%) |
+| R2                  | **DcE**                                               |
+| Rz                  | **DCE**                                               |
+| r                   | **dce**                                               |
+| r'                  | **dCe**                                               |
+| r''                 | **dcE**                                               |
+| ry                  | **dCE**                                               |
+
+- ~ Guide for conversion to Blood Factors  
+	- D = Rho
+	- c or e (small antigens) = hr
+	- C or E (big antigens) = rh
+	- always add ' to the C/c position 
+	- add '' to the E/e position 
+- Anti-c will agglutinatie with which red cells?
+	- R1Rz → DCe/DCE → no reaction, no small c
+	- r'ry → dCe/ dCE → no reaction, no small c
+	- Rzr' → DCE/ dCe → no reaction, no small c
+	- R0r'' → Dce/ dcE → agglutination 
+		- if there is 2 small c's, called "double-dose" of c antigen 
+			- mns, duffy, kn???, rh, lutheran
+		- expect strong agglutination 
+			- if only single dose, expect weak rx 
+	- ~ convert to Fisher Race to identify  
+- Anti-hr'' will react with which red cells? 
+	- converted to fisher-race→ Anti-e 
+	- R2ry → DcE/ dCE → no reaction, no small e
+	- R2r'' → DcE/ dcE → no reaction 
+	- RzRz → DCE/ DCE → no reaction
+	- R1r' → DCe/ dCe → agglutination (double dose)
+- Alpha Numeric Terminology 
+	- Example: Dce/ Dce 
+		- convert to rosenfield → Rh: 1, -2, -3, 4, 5
+- ISBT (Numeric Terminology)
+	- adopted a six-digit number for each authenticated blood group specificity 
+- Weak D phenotype 
+	- symbol: Dy
+	- principle of weak D testing:
+		-  **IAT** (requires incubation at 37°C)
+	- Mandatory weak D testing: 
+		- $ **Blood Donors** 
+		- $ **Babies from Rh D-negative mothers** 
+			- possibility of Rh HDN 
+	- safest blood type for emergencies→ Type O- RBC, not give plasma 
+	- Weak D test procedure 
+		- both test and control positive, 
+			- possible reason: px RBCs are already sensitized w/ IgG Ab 
+			- (+) DAT 
+- Nature of Rh antigens and antibodies 
+	- Rh antigens 
+		- non-glycosylated proteins 
+		- D is the major Rh antigen and the most immunogenic 
+		- D > c > E > C > e 
+	- Rh antibodies 
+		- IgG immune antibodies 
+		- reactive at 37°C and AHG phase 
+		- clinically significant → may cause HTR and HDN 
+			- HTR → extravascular hemolysis 
+		- Do not activate complement 
+- Unusual phenotypes of Rh 
+	- Rh null syndrome (---/---)
+		- RBC shape → mouth-like central pallor 
+	- Rhmod
+		- 2 types 
+			- Regulator type → mutation of genes (RhAG)
+			- Amorphic type → 2 genetic abnormalities 
+				- mutation in RhCE gene 
+				- deleted in RhD gene
+	- Exalted D (D--/D--)
+		- no CcEe antigens
+	- Cw
+	- f
+		- appears when c and e genes are together in the cis position
+	- rhi 
+		- appears when C and e genes are together in the cis position
+	- G
+- Rh typing reagents 
+	- Saline-based 
+	- High-protein based 
+	- Chemically modified 
+	- Monoclonal Antibody 
+	- Include a **Saline control** 
+		- $ Rh Blood Typing 
+		- $ Weak D test 
+		- $ DAT Panel 
+		- If initial BT result is **AB RhD pos** 
+			- eg. tube Anti-A =4+, tube Anti-B = 4+, tube Anti-D = 4+ 
+				- so run saline control to detect if valid (should be negative result) 
+				- if positive, not valid (spontaneous agglutination)
+				- what will you do next if the initial blood typign result is AB+? #tips 
+					- report immediately
+					- replace antisera 
+					- ==run saline control==
+- MNS (002) Blood Group System 
+	- Antigen
+		- MN antigens 
+			- found on Glycophorin A 
+		- Ss antigens 
+			- found on Glycophorin B 
+		- U antigen 
+			- found on Glycophorin B
+	- Antibodies 
+		- IgM associated 
+			- $ Anti-M 
+				- cold-reactive
+				- pH dependent = <6.5 pH
+			- $ Anti-N
+				- cold reactive/
+		- IgG associated
+			- $ **Anti-S** 
+				- warm-reactive 
+			- $ **Anti-U** 
+				- warm-reactive 
+				- common in **S-s-U-** individuals 
+	- ~ Mk 
+		- null phenotype 
+		- all antigens are absent
+- P (003) 
+	- Phenotype 
+		- "p" null phenotype (absence of all P antigens)
+	- Antigens 
+		- P1 Ag 
+			- deteriorates rapidly on storage of blood 
+			- Other sources of p1 soluble antigen 
+				- & Hydatid cyst fluid [[Echinococcus granulosus]]
+				- & Pigeon eggs 
+				- & Common earthworm 
+				- source of reagent to neutralize anti-P1 antibodies in serum 
+	- Antibodies 
+		- Anti-P1 
+			- most are cold-reactive 
+		- Anti-P P1 Pk/ Anti-Tja 
+			- produced by "p" individuals 
+			- wide thermal range (IgG/IgM) 
+		- Alloanti-P 
+			- found on all Pk indiviudals (wide thermal range) 
+		- Auto Anti-P 
+			- found in cases of [[Paroxysmal Nocturnal Hemoglobinuria]] 
+			- biphasic IgG (reacting at 30C and 37C)
+				- 30C - binds to RBCs 
+				- 37C - activates C' causing hemolysis 
+			- aka Donath Landsteiner Ab
+- I 
+	- Antigens 
+		- i antigen 
+		- I antigen 
+	- Antibodies 
+		- Anti-i 
+			- IgM/ cold-reactive 
+			- enhanced production in cases of [[Mycoplasma pneumoniae]] 
+		- Anti-I 
+			- associated with [[Infectious Mononucleosis (Epstein-Barr Virus)]] , myeloid leukemia, cirrhosis 
+- Kell Blood Group System 
+	- Antigens 
+		- K (Kell) Ag 
+			- 9% incidence
+		- K (Cellano) Antigen 
+			- 99.8% incidence
+		- ~ no effect from enzymes
+		- Minor Antigens : Kp and Js
+		- Kell antigen is rated second to D in imminogenicity 
+			- A, B, AB, A1
+			- Rh D
+			- K
+		- McLeod phenotype 
+			- weakened expression of Kell antigens 
+			- associated with 
+				-  [[Chronic Granulomatous Disease]] 
+					- oxidative burst problem
+				- muscular dystrophy
+				- acanthocytosis 
+					- have irregularly spaced projections
+					- aka Thorn Cell/Spur Cell
+	- Antibodies 
+		- Anti-K 
+			- IgG/ warm-reactive 
+			- most common Ab after ABO and Rh 
+		- Anti-k 
+			- rarely encountered
+		- Anti-ku 
+			- produced by Ko individuals & recognizes all Kell Ag 
+				- ~ Ko → null phenotype
+			- can cause HTR, HDN 
+			- IgG 
+- Duffy (008)
+	- Phenotypes 
+	- Antigens 
+	- Antibodies 
+		- Anti-Fya
+			- commonly encountered 
+			- warm-reactive/ IgG 
+		- Anti-Fyb  
+	- Other info 
+		- Fy (a-b-)
+			- common in African-American black population (68%)
+			- resistant to malarial invasion 
+		- Fy (a+b-)
+			- common in Chinese (91% incidence)
+- Kidd (009)
+	- Antibodies 
+		- Anti-Jka 
+			- warm-reactive notorious reputation in bloodbank 
+			- weakly reacting, titer quickly drops, causes Delayed HTR (24 hrs - 28 days after blood transfusion)
+				- Acute HTR → manifests w/in 24 hrs
+	- Other info 
+		- Jk (a-b-)
+			- RBCs resist lysis in 2M urea 
+			- common in Polynesians, Filipinos, .............
+- Lutheran (005)
+	- Phenotypes 
+	- Antigens 
+	- Antibodies 
+		- Anti-Lub → clinically significant 
+	- Other info 
+		- In (Lu) gene 
+			- inhibitor of Lutheran 
+			- suppresses expression of Lutheran Ag
+- Diego (010) 
+	- what is the symbol of deigo blood group? 
+	- w → means wright antigens
+	- Antigens are located on RBC anion exchange protein 
+	- Dia is usefull tool in athropologic studies of Mongolian, Asian and South American Indians ancestry 
+- Cartwright (011)
+	- Yta, Ytb
+	- antigens are located on acetylcholinesterase (AchE) enzyme 
+- XG (012)
+	- Xga 
+		- only Ag
+	- Xg allele 
+		- located on the short arm of the X chromosome 
+			- meaning located in the X-linked dominant
+			- most of blood groups are codominant, this is one of the exceptions 
+- Scianna (013) 
+	- Antigens are located on RBC protein 
+- Dombrock 
+	- antigens located on GPI-linked glycoprotein (glycosylphosphatidyl-inositol)
+- Colton (015)
+	- locaed on Aquaporin-1 or Channel-forming integral protein (CHIP)
+- Landsteiner Weiner 
+	- ~ has phenotypic similarities with Rh antigens 
+- Chido/Rodgers
+	- Ags are located on Complement C<sub>4</sub>, 
+		- What ag is located on complement c4? #tips 
+		- mechanism with Lewis Ag, asorbed from plasma, adsorbed to RBC membrane 
+- Gerbich (020)
+	- Ags are located on RBC membrane Glycophorin C or Glycophorin D 
+	- Note: GPA = MN, GPB = SS & U???????
+	- Leach type 
+		- the null phenotype of Gerbich BGS
+		- associated w/ formation of elliptocytes
+- Cromer (021) 
+	- Ags are located on Decay accelerating factor (DAF or CD55) → [[Paroxysmal Nocturnal Hemoglobinuria]]
+		- DAF → complement regulatory protein 
+- Knops (022)
+	- Ags are located on Complement receptor 1 (CR1) or CD35 (also in RBC membrane)
+	- know locations and symbols of antigens #tips 
+- Indian (023) 
+	- located on CD44 glycoprotein (found in RBCs also)
+- Rh-associated glycoprotein 
+	- coexpressor of Rh antigens 
+- HLA antigens on RBCs 
+	- what are examples of HLA antigens found on red blood cells? Bennet-Goodspeed antigens 
+- ISBT Blood Group Collections (200)
+	- no associated genes controlling their expression 
+- ISBT Low Prevalence Ag (700 series)
+- ISBT High (901 Series)
+	- Emm
+	- AnWj 
+	- Sd<sup>a</sup> 
+		- soluble antigen can be found in urine ([[Tamm-Horsfall]] )
+		- produced refractile and shiny agglutinates
+		- 96% of population 
+	- 
+- Compatibility Testing/ Pre-Transfusion testing 
+	- Testing should be performed on samples **less than 72 hours**
+	- After testing, pre-transfusion samples must be stored **for at least 7 days at 1-6°C**
+- Serologic Crossmatch 
+	- PS + DR 
+	- Types
+		- Immediate spin crossmatch 
+			- centrifuge only (room temp → detect IgM only)
+			- 20 - 30 seconds 
+		- Antiglobulin Crossmatch 
+			- IAT
+			- IgG 
+				- cause agglutination w/ help of AHG
+- Computer/ Electronic Crossmatch 
+- INSERT TABLE 
+- Antibody screening 
+	- principle: IAT 
+	- 3 tubes prepared, 
+		- Tube 1: Px serum + SC 
+		- Tube 2: Px serum 
+		- Tube 3: Px serum 
+	- check cells 
+		- added to negative AHG results 
+		- should be pos → valid 
+- Antibody ID 
+	- autocontrol/AC 
+		- Px serum + px own rbcs 
+		- detect autoantibodies 
+	- saline control = px serum + NSs 
+		- detect patient agglutination  
+	- 12 tubes 
+- BLOOD GROUP ANTIBOEDIES DETECTED 
+	- Immediate Spin → IgM 
+		- ABO antibodies (efficient in C' activation causing hemolysis @37C → so clinically significant)
+		- anti-Lea, Anti-Leb 
+		- Anti-I, Anti-i 
+		- Anti-M, Anti-N 
+		- Anti-P1 
+	- 37C/ AHG → IgG (Clinically significant)
+		- Rh antibodies 
+		- Anti-K 
+		- Anti-Fya Anti-Fyb 
+		- Anti-Jka Anti-Jkb 
+		- Anti-S/ anti-s/ Anti-U 
+		- Anti-Lub
+- OTHER Antibody Identification Techniques - Serum procedure 
+	- Hemagglutination inhibition 
+	- Sulfhydryl reagents 
+	- Prewarming 
+	- Serum adsorption
+		- can adsorb cold reactive antibodies by using REST (Rapid Erythrocyte Stroma)
+		- eg anti-I, anti-i 
+- Other Antibody Identification Techniques - Rded Cell procedures 
+	- Enzyme 
+	- Elution 
+	  (Partial)
+	  (Total)
+		- recovered antibodies known as 
+			- Eluate 
+			- once retrieved, can be used for antibody screening to determine antibodies 
+			- 
+	- ZZAP (Activated Papain)
+	- Lectins 
+- BLOOD DONATION 
+	- size of blood bags 
+	- note: Equivalent weight of blood 
+		- factor: 1.06
+		- eg what is the equivalent weight of 450 mL? 450 x 1.06 = 477grams
+	- Anticoagulatnt required per mL of blood: 0.14 mL 
+	- maximum allowable amount of blood that can be extracted 10.5 mL/kg of donor's wt 
+		- eg. 50 kg donor x 10.5 ml/kg = 525 mL (maximum limit)
+	- Needle size and length: 16g/ 1-1.5 inch 
+	- Blood bag material: plasticized PVC (polyvinyl chloride) 
+	- Antiseptic: 70% isopropyl alcohol and povidone-iodine (cutie eufhey dont delete 
+		- should be in contact with skin for at least 30 seconds 
+- Donor Deferrals - Medical Conditions (source: DOH guidelines)
+	- Permanent Deferral 
+		- Chagas disease 
+		- CJD 
+	- Indefinite Deferral 
+		- no specific timeline
+	- 5 years 
+	- 3 years 
+		- malaria
+	- 2 years
+	- 1 year 
+		- D & C 
+		- recipient of blood products 
+		- incarceration 
+	- 9 months 
+		- after childbirth 
+	- 6 months 
+	- 4 months 
+	- 3 months 
+		- interval between WB donation (Harmening: 2 months)
+	- 6 weeks 
+	- 4 weeks 
+	- 1 week 
+	- 3 days 
+	- 1 day
+- Donor Deferrals - Drug Intake 
+	- 1 day 
+		- NSAIDS for plt donation (non-steroidal anti-inflammatory drugs → eg ibuprofen, naproxen)
+	- 3 days 
+		- single dose of aspirin 
+	- 1 week 
+		- chronic intake of aspirin 
+	- 2 weeks 
+		- mass drug administration for filiarasis and schistosomiasis 
+	- 4 weeks 
+		- acne medication (retinoids, isotretinoin), antibiotics, fungal medication, ... 
+	- 1 year 
+		- IV glutathione (cosmetic use) 
+	- Permanent deferral 
+		- anticonvulsant, beta-blockers, digitalis, tegison, psychosis drugs 
+			- ~ tegison → teratogenic = caused development defcets on babies
+- Donor Deferrals - Vaccine/ Ig 
+	- 1 week 
+		- Hepatitis B 
+	- 3 weeks 
+		- Japanese encephalitis
+	- 4 weeks 
+	- 6 weeks 
+		- Hepatitis A immune globulin 
+	- 2 months 
+		- MMr (measles, mumps, rubella)
+	- 1 year 
+		- Rabies (post-animal bite), Hepatitis B immune globulin, Tetanus immune globulin 
+	- COVID 
+		- precaution only if there is fever → not allowed to donate 
+- Informed Consent 
+- Donor Records 
+- QUALIFICATIONS OF A POTENTIAL BLOOD DONOR 
+	- minimum age = at least 18 years old
+	- body weight = at least 50 kg/ 110 lbs
+	- temperature 
+		- should not exceed 37.5C/ 99.5F 
+	- pulse rate: 50 - 100 bpm 
+		- lower PR is accepted for athletes 
+	- blood pressure 
+		- systolic 90 - 160 mmHg 
+		- diastolic 60 - 100 mmHg 
+	- Hgb >= 12.5 g/dL
+	- Hct >= 38%
+	- Allogenic blood donation - donate blood for other people
+- AUTOLOGOUS BLOOD DONATION 
+	- Required Hgb and Hct: 
+		- >= 11 Hgb/dL
+		- >= 33% Hct
+- Blood Component Preparation 
+	- Heavy Spin 
+	- Light Spin 
+	- 
+- Platelet Concentrates 
+	- INSERT TABLE
+	- WB (Light spin) → Plt-rich plasma (Heavy spin) → Plt concentrate
+	- Random-donor plt conc 
+	- Single donor plt concentrate 
+		- Plt content 3.0 x 10^11→ has a therapeutic equivalence of 4 - 6 random donor conc
+- FFP
+- Cryoprecipitate
+	- FFP → Thawed → Liquid Plasma (HEavy spin) → White ppt. cryosupernate
+		- all factors not found in cryoppt are found in cryosupernate 
+		- white ppt at bottom is the cryoppt 
+- Granulocyte concentratie 
+- Labelling of Blood Components 
+	- Type A - Blue
+	  Type B - yellow
+	  Type O - White 
+	  Type AB - pink/red 
+- General Blood Transfusion Practices 
+	- Clot screen → 150 to 260 um filter
+- Transfusion Reaction 
+	- postreaction sample → obtain blood sample after the event of transfusion rxn 
+	- DAT specimen → Px RBCs (EDTA tube) 
+	- Acute HTR 
+		- usually due to ABO IgM Abs 
+			- causes [[Intravascular Hemolysis]] 
+	- Delayed HTR 
+		- IgG Abs (Kidd & Duffy)
+			- causes [[EXTRAVASCULAR HEMOLYSIS]] 
+	- TRALI 
+		- anti-HLA & anti-HNA (Human Neutrophil Antigen)
+	- TACO 
+		- rapid infusion of blood 
+		- lab test usefull for diagnosisng TACO? measurement of BNP levels 
+	- Hypotensive Transfusion Reaction 
+	- Febrile Nonhemolytic Transfusion Reaction 
+		- implicated Ab: antileukocytes 
+		- recommended → leukocyte reduced RBCs 
+	- Allergic Transfusion Reactions 
+		- most common transfusion reaction in Px w/ IgA deficiencies 
+		- recommended: washed red blood cells 
+	- TA-GVHD 
+		- donor lymphocytes attack the MHC antigens of recipients 
+		- recommended: irradiated blood components 
+	- Post-Transfusion Purpura 
+		- ↓ platelet count due to plt antibodies 
+	- Transfusion-Transmitted Bacterial Infections 
+		- platelet concentrate commonly associated with bacterial infections 
+	- Iron overlaod 
+		- multiple blood transfusions or chronic blood transfusionsx
+		- doctors administer iron chelating agents to px 
+- Hemolytic Disease of the Newborn
+	- Rh HDN 
+		- ↑ ilirubin levels 
+	- ABO HDN 
+		- normal bil levels (can be slightly)
+	- Fetomaternal hemorrhage (FMH)  → blood of baby that enters the maternal circulation which triggers the immune system of the mother 
+		- seepage of fetal RBCs going to maternal circulation
+	- Erythroblastosis fetalis 
+	- Hydrops fetalis → causes death 
+	- Hyperbilirubinemia → ↑B1 increases 
+		- case when baby survives when delivered successfully 
+		- kernicterus → deposition of bilirubin in the brain leading to brain damage 
+- Tests done for evaluation 
+	- Mother
+		- MCA-PSV 
+			- ultrasound technique to detect fetal anemia 
+	- Newborn 
+		- DAT 
+		- antibody titer (levels of anti-D)
+- RhIg/ RhoGAM 
+	- prevents the production of anti-D 
+	- given twiece, before giving before and after (Antenatal, Postpartum)
+	- what is the next step if px is positive in rosette test? flow cytometry #tips or kleihauer
+
+

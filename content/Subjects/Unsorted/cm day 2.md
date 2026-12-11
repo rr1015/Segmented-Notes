@@ -1,0 +1,12 @@
+- Fluid Deprivation Tests ^tpnbdz
+	- to differentiate the 2 types of diabetes insipidus
+		- Neurogenic & Nephrogenic
+- 24 hr timed collection
+	- do not void 1st day urine eg Day 2, 7 am
+	- day 2 collect 1st voided eg Day 2, 7 am
+- 12 hr timed collection
+-  Nitrate 
+	- come from leafy vegetables
+		- bacteria breaks down nitrate to nitrite for at least 4 hours
+		- if not enough time for breakdown, results to false negative nitrite
+- best for diagnosis -  pink top with white ring?

@@ -1,0 +1,1 @@
+![[Elaine M. Keohane PhD  MLS(ASCP)SHCM, Catherine N. Otto PhD  MBA  MLS(ASCP)CM  SH  DLM, Jeanine M. Walenga PhD  MLS(ASCP)HCM - Rodak's Hematology_ Clinical Principles and Applications-Saunders (2019).pdf#height=400]]

@@ -1,0 +1,1 @@
+![[ISBB PART V#Guide in converting Fisher-Race Terminology to Wiener Terminology]] 

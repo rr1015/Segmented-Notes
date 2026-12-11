@@ -1,0 +1,1 @@
+- Refer to [[Color Plate 48]]. The ==fringed appearance at the one end== of the major formed element strongly suggests that this is a fiber artifact, most likely placed in the sample at the time of collection. Casts, taking the shape of the tubule within which they are formed, will not have such a fringed end.

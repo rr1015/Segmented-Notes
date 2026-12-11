@@ -1,0 +1,16 @@
+> [!infobox|right wikipedia]+ 
+> # Chemical Tests for Pleural Fluid
+> 
+
+
+> [!NOTE]+
+> - most common tests performed (aside from those used to differentiate transudates and exudates)
+
+|                             |                                                                                                                                                                                                                                                                                                                                   |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ↓ glucose                   | - TB<br>- rheumatoid inflammation<br>- purulent infections<br>- PF glucose parallels plasma levels with values less than 60mg/dl considered decreased                                                                                                                                                                             |
+| pH                          | - PF pH lower than 7.0 may indicate the need for chest-tube drainage, in addition to administration of antibiotics in cases of pneumonia<br>- PF pH at least 0.30 degrees lower than the blood pH is considered significant<br>- PF pH as low as 6.0 indicates an esophageal rupture that is allowing the influx of gastric fluid |
+| ↑ amylase                   | - pancreatitis<br>- often elevated first in the pleural fluid<br>- PF amylase, including salivary amylase may also be elevated in esophageal rupture & malignancy                                                                                                                                                                 |
+| ↑ adenosine deaminase (ADA) | - levels over 40 U/L are highly indicative of TB<br>- recommended for TB diagnosis since you can have a faster result, compared to a TB (AFB) culture in which results can be given after three weeks to one month<br>- this test is considered 98% sensitive and 96% specific<br>- also frequently elevated with malignancy      |
+| triglyceride levels         | to confirm the presence of a chylous effusion                                                                                                                                                                                                                                                                                     |
+| ↑ PF lactate                | bacterial infection                                                                                                                                                                                                                                                                                                               |

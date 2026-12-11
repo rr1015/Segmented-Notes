@@ -1,0 +1,17 @@
+---
+tags:
+  - rcCC
+  - Clinical_Chemistry
+---
+> [!infobox|right wikipedia]+ 
+> # Commonly Used Anticoagulants
+> 
+
+| ANTICOAGULANT/ADDITIVE #big-col-1 | STOPPER COLOR  | MODE OF ACTION                                 | EXAMPLES OF USE                                                                             | COMMENTS                                                                                                                                                                                                                                                                                                                                                      |
+| --------------------------------- | -------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **EDTA**                          | **Lavender**   | Prevents clotting by chelating **Ca2+**        | - **CBC**<br>- **diff**<br>- **sed rate**                                                   | - Prevents platelets from clumping. <br>- Minimal morphologic changes to **WBCs**. <br>- Tube should be at least **½ full.**                                                                                                                                                                                                                                  |
+| **Heparin**                       | **Green**      | Prevents clotting by **neutralizing thrombin** | - Many **chemistries**<br>- **osmotic fragility**<br>- **plasma hgb**<br>-  **blood gases** | - Best anticoagulant for **prevention of hemolysis**. <br>- Don’t use for diffs (**blue** background).& & ------------ - ---                                                                                                                                                                                                                                  |
+| **Sodium citrate**                | **Light blue** | Prevents clotting by **binding Ca2+**          | - Most **coagulation tests**                                                                | - **Preserves** labile dotting factors. <br>- Tube must be **full** for **9:1** blood-to-anticoagulant ratio or coag results falsely ↑ <br>- To ensure proper ratio when drawing with **butterfly**, <br>→ use **discard tube** to clear air from tubing.<br>-  Discard tube not required in other situa-tions. <br>- Reduce anticoagulant when **HCT >55%.** |
+| **Sodium fluoride**               | **Gray**       | **Inhibits glycolysis** (not an anticoagulant) | - **Glucose**<br>- **lactic acid**<br>- **blood alcohol**                                   | - **Preserves glucose** for 24 hr. <br>- Combined with **K oxalate** if anticoagulation needed. <br>- Oxalate **binds Ca2+.**                                                                                                                                                                                                                                 |
+
+[[CC Part II#^5z7txj|*]]

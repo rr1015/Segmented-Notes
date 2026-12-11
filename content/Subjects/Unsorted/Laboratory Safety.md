@@ -1,0 +1,25 @@
+> [!infobox|right wikipedia]+ 
+> # Laboratory Safety
+> 
+> 
+> - [[Safety]]
+> - [[Biological Hazards]]
+> - [[Standard Precautions]]
+> - [[Biological Waste Disposal]]
+> - [[Decontamination]]
+> - [[Sharp Hazards]]
+> - [[Chemical Hazards]]
+> - [[National Fire Protection Association (NFPA) 704-M Hazard Identification System]]
+> - [[Safety Data Sheets]]
+> - [[Globally Harmonized System (GHS) of Classification and Labeling of Chemicals]]
+> - [[Standard Label Elements of the HCS]]
+> - [[Globally Harmonized System (GHS) and Safety Data Sheet (SDS) Format]]
+> - [[OSHA Hazard Communication Standard Pictograms]]
+> - [[Radioactive Hazards]]
+> - [[Electrical Hazards]]
+> - [[Fire or Explosive Hazards]]
+> - [[Physical Hazards]]
+> - [[Miscellaneous Hazard]]
+> - [[Other Common Hazard Symbols]]
+> - [[Hierarchy of Controls]]
+> - [[Color Coding Scheme for Health Care Wastes]]

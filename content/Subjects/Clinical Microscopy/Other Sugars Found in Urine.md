@@ -1,0 +1,19 @@
+---
+tags:
+  - rcCM
+  - Clinical_Microscopy
+cssclasses:
+---
+> [!infobox|right wikipedia]+ 
+> # Other Sugars Found in Urine
+> 
+
+| #big-col-1         #table-not-center-1      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Fructose** (**Levulose**)                 | - **Fruits**<br>- **Honey**<br>- **Syrup**<br>- **Fructose Intolerance**<br>- **Semen**                                                                                                                                                                                                                                                                                                                                                                        |
+| **Lactose** (**Glucose** + **Galactose**)   | - **Lactose Intolerance**<br>- **Pregnancy**<br>- **Lactation**<br>- **strict milk diet**                                                                                                                                                                                                                                                                                                                                                                      |
+| **Pentose**  ↑                              | - **Fruits**<br>- **benign essential pentosuria** (**Xylulose**, **Arabinose**)                                                                                                                                                                                                                                                                                                                                                                                |
+| **Sucrose** (**Glucose** + **Fructose**)  ☺ | - **Intestinal Disorders** (**sucrose intolerance**)<br>- a **nonreducing sugar** ☺                                                                                                                                                                                                                                                                                                                                                                            |
+| **Galactose** ↑ ☺                           | - **Infants w/ galactosemia**, ☺<br>- can lead to **infant death**<br>- the most clinically significant sugar besides glucose<br>- Represents an **Inborn Error of metabolism**  - lack the enzyme **galactose-1-phosphate uridyl transferase (GALT)** ☺<br>- One of the major applications of the [[Clinitest Tablet Procedure]] ☺<br>- However, since screening for galactosemia is now **part of newborn screening**, Clinitest is no longer recommended. ø |
+
+[[CM - Handouts#Other Sugars found in Urine Thin Layer Chromatography TLC|*]]

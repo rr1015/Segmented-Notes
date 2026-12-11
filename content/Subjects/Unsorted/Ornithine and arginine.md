@@ -1,0 +1,4 @@
+- The presence of [[Cystine Crystals]] in a patient sample is always a ==cause for immediate notification of the physician.== [[Cystinuria]] is an autosomal recessive disorder characterized by the ==inability to reabsorb the amino acids ***cystine, lysine, arginine, and ornithine==*** in either the renal tubules or the intestine. 
+- ==[[Cystine]] will crystallize in acid pH more readily== than the other amino acids. [[Tyrosine]] forms ***needle-shaped crystals*** whereas [[leucine]] will appear round and oily with ***concentric rings***. 
+- ==[[Isoleucine]] and [[phenylalanine]] will not form crystals== in the urine. 
+- [[Acetoacetate]] and [[²-hydroxybutyric acid]] are two ketone bodies that will be ***soluble*** in the sample and give a positive reaction with [[nitroprusside]]. 

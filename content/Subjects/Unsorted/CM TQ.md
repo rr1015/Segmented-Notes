@@ -1,0 +1,513 @@
+- In a person with abnormal creatinine clearance, other than creatinine, which of the following serum analytes is expected to be increased?
+	- Uric acid
+	- BUN
+	- Protein
+	- Ammonia
+- Which of the following will highly contribute to the specific gravity reading using the urine strip?
+	- packed field WBC
+	- 1+ protein
+	- presence of radiographic contrast media
+	- 2+ glucose
+- A urine pH of 4.5 can be caused by which of the following?
+	- High protein diet
+	- Vomiting
+	- Renal Tubular Acidosis
+	- Hyperventilation
+- In a three-glass collection, what is true regarding the second specimen?
+	- MSCC
+	- Serves as control for prostate infection
+	- (+) culture in prostate infection
+	- Not cultured
+- Nomarski microscope is an example of what type of microscope?
+	- Phase-contrast microscope
+	- Darkfield microscope
+	- Brightfield microscope
+	- Fluorescence microscope
+- Which of the following is not true regarding nocturia?
+	- >500 ml night urine output
+	- Experienced by pregnant women
+	- <1.018 urine night urine specific gravity
+	- Night urine output is greater than day urine output
+- All of the following are normal urine pigments, except:
+	- I. Urochrome
+	- II. Urobilin
+	- III. Uroerythrin
+	- IV. Melanin
+	- V. Urobilinogen
+	- I, III, and IV
+	- II only
+	- I and V
+	- II, III, IV, and V
+- A high amount of measured alpha fetoprotein in the amniotic fluid calls for the determination of what analyte from the same specimen?
+	- Lecithin
+	- Acetylcholinesterase
+	- Phosphatidylglycerol
+	- beta - hCG
+- Request for a 4-hr urine specimen is most likely for the purpose of which test?
+	- Urobilinogen
+	- Bilirubin
+	- Nitrite
+	- None of the above
+- Which of the following drugs would result to excretion of cola-colored urine?
+	- Riboflavin
+	- Mepacrine
+	- Metronidazole
+	- Levodopa
+- Pseudohyponatremia is associated with which of the following?
+	- Filariasis
+	- Use of vaginal creams for the treatment of candidiasis
+	- Nephrotic syndrome
+	- Candida infection
+- All of the following are soluble to dilute acetic acid, except:
+	- WBCs
+	- RBC
+	- Amorphous phosphates
+	- Carbonates
+- A urine specific gravity of 7.0, 1 g/dl of protein and 1 g/dl of glucose gave a specific gravity reading of 1.010 using the urine strip. What should be the reported urine specific gravity?
+	- 1.010
+	- 1.005
+	- 1.015
+	- 1.003
+- Caramelized sugar BLANK curry odor of urine:
+	- Trimethylaminuria
+	- Methionine malabsorption
+	- MSUD
+	- DM
+- One of the following is the indicator use for the Chemstrip for protein:
+	- Bromthymol blue
+	- Tetrachlorophenol tetrabromosulfonphthalein
+	- Tetra bromophenol blue
+	- Tetramethylbenzidine
+- One of the following is not normally found in the CSF?
+	- Albumin
+	- Transferrin
+	- Mononuclears
+	- Fibrinogen
+- Reaction time for all of the following is 60 minutes, except:
+	- I. Glucose
+	- II. Specific gravity
+	- III. Leukocyte esterase
+	- IV. Bilirubin
+	- I and IV
+	- II and III
+	- I, III, and IV
+	- I, II, III, and IV
+
+- Acetic acid is commonly employed as a diluting fluid for cell counts performed in all of the following, except?
+	- Synovial fluid
+	- CSF
+	- Blood
+	- None of the above
+- Majority of sodium is reabsorbed in what part of the nephron?
+	- Glomerulus
+	- PCT
+	- DCT
+	- Ascending loop of Henle
+- The required volume capacity of the urine specimen container for routine urinalysis is:
+	- 15 ml
+	- 100 ml
+	- 50 ml
+	- 10-15 ml
+- A Medtech performing CSF electrophoresis noticed a dark band migrating ahead of albumin. What must be done?
+	- Report the result
+	- Change the buffer
+	- Filter the stain before using
+	- Run the test again
+- Changes occurring in an unpreserved urine, except?
+	- Increased nitrite
+	- Decreased pH
+	- Decreased glucose
+	- Increased odor
+- Blood enters the nephron for filtration through which of the following vessels?
+	- Vasa recta
+	- Peritubular capillaries
+	- Afferent arteriole
+	- Efferent arteriole
+- The port wine color of urine is associated with which of the following?
+	- Hemoglobinuria
+	- Porphyria
+	- Beets consumption
+	- Menstrual cycle
+- Renal glycosuria is seen in all of the following conditions, except?
+	- DM
+	- Cystinosis
+	- Fanconi syndrome
+	- End-stage renal disease
+- Which of the following explanations is most likely regarding a 1+ glucose oxidase reading and negative Clinitest result?
+	- Presence of oxidizing agents
+	- A little amount of glucose is present
+	- Other reducing sugars are present
+	- Presence of Vitamin C
+- Questionable results for urinary bilirubin using the reagent strip may be resolved using which of the following?
+	- Acetest
+	- Ictotest
+	- Clinitest
+	- Diazo reaction
+- In Watson-Schwartz Technique, a substance that is extracted by both chloroform and butanol is:
+	- Porphobilinogen
+	- Urobilinogen
+	- Ehrlich reactive substances
+	- Bilirubin
+- Pathologic urine crystals are seen in what urine pH?
+	- Acidic
+	- Alkaline
+	- Neutral
+	- Acidic and Alkaline
+- Which of the following urinary casts may resemble fiber strands during microscopy?
+	- Fatty casts
+	- Hyaline casts
+	- Epithelial casts
+	- Waxy casts
+- The finding of oval fat bodies, fatty casts and lipid droplets in a urinary sediment is mostly associated with:
+	- Glomerulonephritis
+	- Cystinosis
+	- Nephrotic syndrome
+	- Glomerular bleeding
+- Which of the following is the most common cause of xanthochromia?
+	- Marked increased in protein
+	- Presence of carotene
+	- Melanoma pigment
+	- RBC degradation products
+- What sperm morphology is associated with the most common cause of male infertility?
+	- Tapered head
+	- Amorphous head
+	- Double head
+	- Pin head
+- Rope’s test is performed in which of the following body fluids?
+	- Seminal fluid
+	- Synovial fluid
+	- Pleural fluid
+	- Cerebrospinal fluid
+- Amniostat FLM is a procedure used to measure which of the following?
+	- Phosphatidylglycerol
+	- Phosphatidylinositol
+	- Lecithin
+	- All of the above
+- The protein content of CSF is:
+	- 60% to 70% that of plasma
+	- Less than 1% that of plasma
+	- 45% that of plasma
+	- The same with that of plasma
+- Which statement regarding CSF is true?
+	- Normal values for mononuclear cells are higher for infants than adults
+	- The first aliquot of CSF should be sent to the microbiology laboratory
+	- Neutrophils compose the majority of WBCs in normal CSF
+	- None of the above
+- When collecting CSF, a difference between opening and closing fluid pressure greater than 100 mmH2O indicates:
+	- Low CSF volume
+	- Subarachnoid hemorrhage
+	- Meningitis
+	- Hydrocephalus
+- Which of the following findings is consistent with a subarachnoid hemorrhage rather than a traumatic tap?
+	- Clearing of the fluid as it is aspirated
+	- Xanthochromia
+	- A clear supernatant after centrifugation
+	- Presence of clot in the sample
+- What is the most likely cause of the following CSF results?
+	CSF Glucose = 20 mg/dl
+	CSF Protein = 200 mg/dl
+	CSF Lactate = 50 mg/dl
+	- Viral meningitis
+	- Viral encephalitis
+	- Cryptococcal meningitis
+	- Acute bacterial meningitis
+- The diagnosis of multiple sclerosis is often based upon which finding?
+	- The presence of elevated protein and low glucose
+	- Presence of oligoclonal bands by electrophoresis
+	- A decreased IgG index
+	- An increased level of CSF β-microglobulin
+- In what suspected condition should a wet prep using a warm slide be examined?
+	- Cryptococcal meningitis
+	- Mycobacterium tuberculosis infection
+	- Amoebic meningoencephalitis
+	- Neurosyphilis
+- Which cells is present in the CSF in greater numbers in newborns than in older children or adults?
+	- Eosinophils
+	- Lymphocytes
+	- Monocytes
+	- Neutrophils
+- Neutrophilic pleocytosis is usually associated with all of the following, except:
+	- Cerebral infarction
+	- Malignancy
+	- Myelography
+	- Neurosyphilis
+- Which organism is the most common cause of bacterial meningitis in neonates?
+	- Neisseria meningitides
+	- Group B Streptococcus
+	- Streptococcus pneumoniae
+	- Klebsiella pneumoniae
+- The term effusion refers to:
+	- A chest fluid that is purulent
+	- An increased volume of serous fluid
+	- A serous fluid that is chylous
+	- Inflammatory process affecting the appearance of serous fluid
+- Which of the following laboratory results is characteristic of a transudative fluid?
+	SG = 1.018
+	LD fluid/serum ratio = 0.25
+	Total protein = 3.2 g/dl
+	Total protein fluid/serum ratio = 0.65
+- Which of the following laboratory on a serous fluid is most likely to be caused by a traumatic tap?
+	- An RBC count of 8,000/µL
+	- A WBC count of 6,000/µL
+	- A hematocrit of 35%
+	- A neutrophil count of 55%
+- Which of the following conditions is commonly associated with an exudative effusion?
+	- Congestive heart failure
+	- Malignancy
+	- Nephrotic syndrome
+	- Cirrhosis
+- Which of the following conditions is associated with a chylous effusion?
+	- Necrosis
+	- SLE or Rheumatoid arthritis
+	- Pulmonary infarction or infection
+	- Lymphatic obstruction
+- Which of the following conditions is most often associated with a pleural fluid glucose below 30 mg/dl?
+	- Diabetes mellitus
+	- Pancreatitis
+	- RA
+	- Bacterial pneumonia
+- In which condition is the pleural fluid pH likely to be above 7.3?
+	- Bacterial pneumonia with parapneumonic exudate
+	- Esophageal rupture
+	- Rheumatoid pleuritic
+	- Pneumothorax
+- Which of the following characteristics is higher for synovial fluid than for the serous fluids?
+	- SG
+	- Glucose
+	- Total protein
+	- Viscosity
+- In which type of arthritis is the synovial WBC count likely to be greater than 50,000/µL?
+	- Septic arthritis
+	- Osteoarthritis
+	- RA
+	- Hemorrhagic arthritis
+- What type of cell is a ragocyte?
+	- Cartilage cell seen in inflammatory arthritis
+	- A PMN with inclusions formed by immune complexes
+	- A plasma cell seen in RA
+	- A macrophage containing large inclusions
+- Which test best correlated with the severity of HDN?
+	- Rh antibody titer of the mother
+	- Amniotic fluid bilirubin
+	- LS ratio
+	- Urinary estriol
+- Which of the following values is the lower limit of normal sperm concentration?
+	- 15 million per mL
+	- 40 million per mL
+	- 60 million per mL
+	- 100 million per mL
+- Which of the following stains is used to determine sperm viability?
+	- Eosin Y
+	- Hematoxylin
+	- Papanicolaou
+	- Methylene blue
+- Which of the following semen analysis results is abnormal?
+	- Volume of 1.0 mL
+	- pH 7.6
+	- Liquefaction 40 minutes at room temperature
+	- Motility 50% progressive movement
+- Which of the following sample collection and processing conditions will lead to inaccurate seminal fluid analysis results?
+	- Sample stored at room temperature for 1 hour before testing
+	- Sample collected following coitus
+	- Sample collected without an anticoagulant
+	- Sample collected without use of a condom
+- Which condition is most often associated with gastric ulcers?
+	- Cancer of the stomach
+	- Pernicious anemia
+	- Zollinger-Ellison syndrome
+	- C. E Syndrome
+- In which condition is the highest level of serum gastrin usually seen?
+	- Atrophic gastritis
+	- Pernicious anemia
+	- Cancer of the stomach
+	- C. E Syndrome
+- In determining free HCl, the gastric fluid is titrates to what pH?
+	- 6.5
+	- 3.5
+	- 4.5
+	- 2.0
+- Which of the following is commonly associated with occult blood?
+	- Colon cancer
+	- Atrophic gastritis
+	- Pernicious anemia
+	- Pancreatitis
+- A pleural fluid submitted to the laboratory is milky in appearance. Which test would be most useful in differentiating between chylous and pseudochylous effusion?
+	- Fluid to serum TAG ratio
+	- Fluid WBC count
+	- Fluid total protein
+	- Fluid to serum LD ratio
+- What is the usual amount of amniotic fluid collected during amniocentesis?
+	- 1L
+	- 100 mL
+	- 35 mL
+	- 30 mL
+- Which of the following fluids is not an ultrafiltrate of plasma?
+	- Cerebrospinal fluid
+	- Peritoneal fluid
+	- Pleural fluid
+	- Synovial fluid
+- A lower-than-normal CSF glucose level in relation to blood glucose is most characteristic of which of the following?
+	- Bacterial meningitis
+	- Brain tumor
+	- Diabetic coma
+	- Viral meningitis
+- Which of the following anticoagulants is preferred for microscopic examination of the synovial fluid?
+	- Liquid EDTA
+	- Lithium heparin
+	- Oxalate
+	- Plain serum separator tube
+- The viscosity of synovial fluid may be assessed by which of the following?
+	- Mucin clot test
+	- String test
+	- Specific gravity
+	- More than one of the above
+- The presence of monosodium urate crystals in the synovial fluid is characteristic of which of the following?
+	- Gout
+	- Osteoarthritis
+	- Pseudogout
+	- Rheumatoid arthritis
+- The final identification of crystals in the crystal-induced arthritis is best accomplished with which of the following?
+	- Brightfield microscopy
+	- Phase-contrast microscopy
+	- Compensated polarized light microscopy
+	- Polarized light microscopy
+- Which of the following is the major contributor to the volume of normal seminal fluid?
+	- Cowper’s gland
+	- Seminal vesicle
+	- Prostate gland
+	- Testes
+- BAL is what type of specimen?
+	- Gynecologic
+	- Respiratory
+	- Hematologic
+	- None of the above
+- Ground pepper-like granules in a synovial fluid:
+	- Are free floating aggregates of tissue due to rheumatoid arthritis
+	- Are debris from joint prosthesis / ochronotic shards
+	- Are clots composed of blood cells
+	- None of the above
+- A value of 85% fat retention would indicate:
+	- Dumping syndrome
+	- Osmotic diarrhea
+	- Secretory diarrhea
+	- Steatorrhea
+- In what part of the digestive tract do pancreatic enzymes and bile salts contribute to digestion?
+	- Large intestine
+	- Liver
+	- Small intestine
+	- Stomach
+- Large orange-red droplets seen on direct microscopic examination of stools mixed with Sudan III represent:
+	- Cholesterol
+	- Fatty acids
+	- Neutral fats
+	- Soaps
+- Stool specimens that appear ribbon-like are indicative of which condition?
+	- Bile duct obstruction
+	- Colitis
+	- Intestinal constriction
+	- Malignancy
+- Which of the following pairings of stool appearance and cause does not match?
+	- Black, tarry: blood
+	- Yellow-gray: bile duct obstruction
+	- Pale, frothy: steatorrhea
+	- Yellow-green: barium sulfate
+- The presence of fetal neural tube defect may be detected by:
+	- Increased amniotic fluid bilirubin
+	- Decreased amniotic fluid phosphatidyl glycerol
+	- Increased maternal serum alpha fetoprotein
+	- Decreased maternal serum acetylcholinesterase
+- A value plotted on the Zone II of the Liley graph indicates what condition of the fetus?
+	- No hemolysis
+	- Mildly affected fetus
+	- Moderately affected fetus
+	- Severely affected fetus
+- What is the primary cause of normal increase in amniotic fluid as a pregnancy progresses?
+	- Fetal cell metabolism
+	- Increased fetal swallowing
+	- Membrane leakage
+	- Urinary tract defects
+- These are nonrefractile calcified concretions containing concentric laminations of collagen-like material that are associated with ovarian and thyroid malignancies?
+	- Psammoma bodies
+	- Leucine crystals
+	- Ditttrich’s plugs
+	- Charcot-Leyden crystals
+- The presence of CA-125 antigen with a negative CEA suggests that the possible source of ascites-producing tumor are the following, except:
+	- Ovaries
+	- Colon
+	- Fallopian tubes
+	- Endometrium
+- Increased in ADA levels of pleural fluid, should practically be backed up with what test?
+	- Serum amylase
+	- Acid-fast staining
+	- Triglyceride determination
+	- Gram stain and culture
+- If crystals shaped like needles are aligned perpendicular to the slow vibration of compensated polarized light, what color are they?
+	- White
+	- Yellow
+	- Blue
+	- Red
+- Following an abnormal sperm motility test with a normal sperm count, what additional test might be ordered?
+	- Fructose level
+	- Zinc level
+	- MAR test
+	- Eosin-nigrosin stain
+- The immunobead test for sperm antibodies:
+	- Detects the presence of male antibodies
+	- Determines the presence of IgG, IgM and IgA antibodies
+	- Determines the location of antisperm antibodies
+	- All of the above
+- Proteolytic enzymes may be added to semen specimens to:
+	- Increase the viscosity
+	- Dilute the specimen
+	- Decrease the viscosity
+	- Neutralize the specimen
+- Given the following information, calculate the sperm concentration: dilution=1:20, sperm counted in 5 RBC squares on each side of the hemacytometer=80 and 86, volume=3mL.
+	- 80 million per mL
+	- 83 million per mL
+	- 86 million per mL
+	- 169 million per mL
+- Using the above information, calculate the sperm concentration when 80 sperm are counted in 1 WBC square and 86 sperm are counted in another WBC square.
+	- 83 million per mL
+	- 166 million per ejaculate
+	- 16.6 million per mL
+	- 50 million per ejaculate
+- The morphologic shape of normal sperm head is:
+	- Round
+	- Oval
+	- Tapered
+	- Amorphous
+- A patient with a blood glucose of 120 mg/dl would have a normal CSF glucose of:
+	- 20 mg/dl
+	- 60 mg/dl
+	- 80 mg/dl
+	- 120 mg/dl
+- The test of choice to detect neurosyphilis is the:
+	- RPR
+	- VDRL
+	- FTA
+	- FTA-ABS
+- Prior to performing a Gram stain on CSF, the specimen must be:
+	- Filtered
+	- Warmed to 37°C
+	- Centrifuged
+	- Mixed
+- The foam or shake test is a screening test for which amniotic fluid substance?
+	- Bilirubin
+	- Lecithin
+	- Alpha fetoprotein
+	- Creatinine
+- Detection of CYFRA 21-1 in an effusion is indicative of:
+	- Lung
+	- Colon
+	- Ovarian
+	- Prostate
+- Chemical tests primarily performed on peritoneal fluid include all of the following, except?
+	- Lactose dehydrogenase
+	- Glucose
+	- Alkaline phosphatase
+	- Amylase
+- A total cell count on a clear fluid should be:
+	- reported as normal
+	- not reported
+	- diluted with normal saline
+	- counted undiluted

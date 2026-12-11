@@ -1,0 +1,2 @@
+- [[Synovial Fluid]] is a form of ==plasma ultrafiltrate with added hyaluronic acid==. 
+- Decreased viscosity and poor mucin clot formation are indications of the decreased hyaluronate concentration of synovial fluid. Either of these findings is usually an indication of inflammation. Because the ==viscosity of synovial fluid is normally very high==, it can be estimated by the length of string formed when the fluid drops from a syringe. The term "[[mucin]]" in the mucin clot is a misnomer, because mucin is not present in synovial fluid. 

@@ -1,0 +1,194 @@
+
+- Hematology - Practice Set 1
+- Quiz Questions
+- Which test would be abnormal in a patient with Stuart-Prower factor deficiency
+	- PT
+	- APTT
+	- Thrombin time
+	- **Two of the above**
+- Which of the following may interfere with heparin therapy?
+	- normal platelet count
+	- thrombocytosis
+	- **recent thrombosis or surgery**
+	- normal aPTT baseline
+- To establish a standard curve for reading hemoglobin concentration,
+	- a commercial control material is used
+	- a wavelength of 640nm is employed
+	- **certified standards are used**
+	- a patient blood sample of known hemoglobin concentration is used
+- In an individual with factor V Leiden, activated protein C cannot bind to factor V, and the individual would be at risk for:
+	- Exsanguinations
+	- **Thrombosis**
+	- Anticoagulation
+	- Hemarthrosis
+- Which of the following leukemias is most often associated with an autoimmune hemolytic anemia?
+	- acute lymphoblastic leukemia
+	- acute myeloblastic leukemia
+	- **chronic lymphocytic leukemia**
+	- chronic myelocytic leukemia
+- Which of the following may interfere with the activated protein C resistance (APCR) screening test?
+	- heparin-induced thrombocytopenia
+	- factor deficiencies
+	- acute thrombocytopenic purpura
+	- post transfusion purpura
+- Which of the following is not a source of error when measuring hemoglobin by the cyanmethemoglobin method?
+	- **excessive anticoagulant**
+	- white blood cell count that exceeds linearity limits
+	- lipemic plasma
+	- scratched or dirty hemoglobin measuring cell
+- Which results would be expected for the prothrombin time (PT) and activated partial thromboplastin time (APTT) in a patient with polycythemia?
+	- **Both prolonged**
+	- Both shortened
+	- Normal PT, prolonged APTT
+	- Both normal
+- All of the following are characteristics of vitamin K except;
+	- Required for biological activity of some coagulation factors.
+	- Activity is enhanced by heparin therapy.
+	- Required for carboxylation of glutamate residues of some coagulation factors
+	- Prolonged antibiotic treatment causes vitamin K deficiency
+- Which laboratory method can best differentiate protein C deficiency from type I from type II?
+	- Clot sensing
+	- Chromogenic substrate
+	- Immunoassay
+	- Electrophoresis
+- A leukocyte count and differential on a 40-year-old white man revealed the following:
+- WBC: 5.4 x 103/μL (5.4 x 109/L)
+- Differential: neutrophils 20%; lymphocytes 58%; monocytes 20%; eosinophils 2%
+- Normal absolute values:
+	- Neutrophils = 2,400 to 7,560/μL
+	- Lymphocytes = 960 to 4,752/μL 
+- This represents:
+	- relative and absolute lymphocytosis
+	- absolute lymphocytosis
+	- relative and absolute granulocytosis
+	- relative and absolute granulocytopenia
+- When are automated cell counters required to have a calibration check performed?
+	- at least every 3 months
+	- **after replacement of any major part**
+	- after performing monthly maintenance
+	- when the control values are greater than 2 standard deviations from the mean
+- All of the following are characteristic of chronic myelogenous leukemia, except:
+	- marked leukocytosis
+	- splenomegaly
+	- increased leukocyte alkaline phosphatase score
+	- mature granulocytes
+- A patient with a prolonged PT is given intravenous vitamin K. The PT corrects to normal after 24 hours. What clinical condition most likely caused these results?
+	- Liver disease
+	- Factor X deficiency
+	- Fibrinogen deficiency
+	- Obstructive jaundice
+- What reagents are used in the PT test?
+	- Thromboplastin and sodium chloride
+	- Thromboplastin and potassium chloride
+	- **Thromboplastin and calcium chloride**
+	- Actin and calcium chloride
+- Which of the following tests could be performed on a hemolyzed blood sample?
+	- **Hemoglobin only**
+	- Hemoglobin and platelet count
+	- RBC count and hematocrit
+	- No results would be reportable
+- Iron deficiency anemia is characterized by:
+	- decreased plasma iron, increased TIBC, and microcytic, hypochromic indices
+	- decreased bone marrow iron, decreased plasma ferritin and normocytic normochromic indices
+	- decreased plasma iron, increased TIBC and normocytic, normochromic indices
+	- decreased plasma iron, decreased TIBC and microcytic, hypochromic indices
+- A newborn infant has a WBC count of 37,000/μL with the differential count revealing the presence of 50 nRBCs per 100 WBCs. What is the corrected WBC count?
+	- 12,500/μL
+	- 15,000/μL
+	- **24,700/μL**
+	- 27,300/μL
+- A prolonged APTT is corrected with factor VIII-deficient plasma but not with factor IX-deficiency plasma. What factor is deficient?
+	- **IX**
+	- VIII
+	- V
+	- X
+- The following results were reported on a 30-year-old white woman:
+- WBC count: 3.5 x 109/L 
+- RBC count: 2.5 x 1012/L
+- Hemoglobin: 10g/dL 
+- Hematocrit: 31%
+- MCV: 124fL 
+- MCH: 40pg
+- MCHC: 32% 
+- Platelet count: 130 x 109/L
+- WBC differential: 
+	- PMNs 56% with occasional hypersegmented neutrophils; lymphocytes 38%, monocytes 5%,
+	- eosinophils 1%
+	- RBC morphology: 2+ macrocytes, moderate macro-ovalocytes
+- These results are consistent with:
+	- Liver disease
+	- Folic Acid Deficiency
+	- Alcoholism
+	- Erythroid Leukemia
+- Which test result will be normal in patient with dysfibrinogenemia 
+	- Thrombin time
+	- APTT
+	- PT
+	- **Immunologic fibrinogen level**
+- A 40-year old woman is admitted to the hospital for menorrhagia and epistaxis. The patient’s past history revealed several moderate to severe bleeding episodes. The coagulation results are as follows:
+- PT: 12 seconds 
+- APTT: 50 seconds 
+- Bleeding time: 4 minutes
+- Mixing studies corrected the APTT to 30 seconds. What is the most probable diagnosis?
+	- Factor V Deficiency
+	- Factor IX Deficiency
+	- **Factor X Deficiency**
+	- Factor XII Deficiency
+- A blood sample was run through an automated cell counter and the following results were obtained:
+- WBC count: 6.9 x 109/L (6.9 x 103/μL)
+- RBC count: 3.52 x 1012/L (5.32 x 106/μL)
+- Hemoglobin: 120g/L (12.0g/dL)
+- Hematocrit 0.32L/L (32%)
+- MCH: 34.1pg
+- MCHC: 37.5g/dL
+- Which of the troubleshooting steps that follows should be performed to obtain reportable results?
+	- perform a saline replacement procedure
+	- warm the specimen to 37°C and rerun
+	- perform a microhematocrit
+	- none, the results are reportable
+- Which of the following statements about the manual reticulocyte counts is false?
+	- the blood/stain mixture is incubated for 5 to 10 minutes
+	- new methylene blue, a supravital stain is used
+	- RBC inclusions can result in falsely elevated counts
+	- **An erythrocyte must have at least 4 blue particles to be counted as a reticulocyte**
+- Which of the following does not occur during the first stage (stage I) of iron deficiency anemia?
+	- iron stores are mobilized and become depleted
+	- hemosiderin in the bone marrow aspirates is decreased or absent
+	- serum ferritin levels are decreased
+	- microcytic hypochromic anemia is present
+- Which of the following statements about microhematocrit is false?
+	- excessive centrifugation causes falsely low results
+	- a tube less than half full causes falsely low results
+	- hemolysis causes falsely low results
+	- trapped plasma causes falsely high results
+- A patient’s CBC result show the following:
+- RBC count = 5.6 x 1012/L
+- Hematocrit =39%
+- Hemoglobin = 13 g/dL 
+- MCV = 69.9 fL
+- MCH = 23.2 pg 
+- MCHC = 33.3%
+	- Iron deficiency anemia
+	- Beta thalassemia major
+	- Beta thalassemia minor
+	- Lead poisoning
+- Refer to the following results obtained from a patient with a severe bacterial infection:
+- PT: 30 seconds
+- APTT: 60 seconds
+- Platelet count: 50 x 109/L
+- Fibrinopeptides A and B: Increased
+- Which of the following is the most probable cause?
+	- factor IX deficiency
+	- factor X deficiency
+	- lupus anticoagulant
+	- disseminated intravascular coagulation
+- The prothrombinase complex consists of which factors?
+	- I, Va, VIII:C, XIII
+	- Xa, Va, PF3, Ca2+
+	- **IIa, VII, IX, X**
+	- IXa, VIII:C, PF3, Ca2+
+- Situation: The PT and APTT are corrected with aged serum, but not with adsorbed plasma. What factor is deficient?
+	- **V**
+	- VII
+	- X
+	- XI

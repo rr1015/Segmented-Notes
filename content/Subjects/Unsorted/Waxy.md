@@ -1,0 +1,2 @@
+- [[Waxy casts]] represent the ==final phase of granular cast degeneration==. As the fine granules of the granular casts lyse, highly refractive, smooth, blunt-ended waxy casts are formed. 
+- When waxy casts are found in the urine sediment, the implication is that there is ==***nephron obstruction*** caused by tubular inflammation and degeneration. ==

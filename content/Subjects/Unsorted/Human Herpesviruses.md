@@ -1,0 +1,19 @@
+> [!infobox|right wikipedia]+ 
+> # Human Herpesviruses
+> 
+
+| Herpes virus    #big-col-1 #big-row-1 | Latency (where virus reactivates when immune system drops) | Clinical Disease                                                                                          | <                                                                                                                   |
+| ------------------------------------- | ---------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+|                                       |                                                            | Acute                                                                                                     | Reactivation                                                                                                        |
+| **HSV1**                              | **Dorsal root ganglia**                                    | **Acute gingivostomatitis**<br>**Pharyngitis**<br>**Skin infection of hand/finger**<br>**Genital herpes** | Herpes **labialis**<br>Herpes **encephalitis**<br>**LESS LIKELY to cause recurrent genital herpes lesions** |
+| **HSV2**                              | **Dorsal root ganglia**                                    | **Genital herpes**<br>**Skin infection**<br>**Acute gingivostomatitis**                                   | **Genital herpes**<br>Herpes **meningitis**                                                                     |
+| **CMV**                               | **Histiocytes**, **endothelial cells**, **T lymphocytes**  | **Mononucleosis-like syndrome**<br>**Disseminated infection**                                             | **Disseminated infection**                                                                                          |
+| **VZV**                               | **Dorsal root ganglia**                                    | **Varicella** (chicken pox)                                                                               | **Zoster** (Shingles)                                                                                               |
+| **EBV**                               | B cells, Burkitts lymphoma, NP carcinoma                   | Burkitts lymphoma, NP carcinoma                                                                           | Refer to next table                                                                                                 |
+| **HHV6**                              | **T cells**                                                | **Roseola**                                                                                               | Reactivation in immunocompromised hosts                                                                             |
+| **HHV7**                              | **Lymphocytes**                                            | **Roseola**                                                                                               | Reactivation in immunocompromised hosts                                                                             |
+| **HHV8**                              | **B lymphocytes**, **endothelial cells**                   | Unknown                                                                                                   | **Kaposi sarcoma**, **Primary body cavity lymphoma**                                                                |
+
+^pnkw7m
+
+[[Virology (ASCPi)#Human Herpesviruses|*]]

@@ -1,0 +1,172 @@
+---
+tags:
+  - rcCM
+  - Clinical_Microscopy
+---
+- Mycobacteria stained with the Ziehl-Neelsen or Kinyoun methods using a methylene blue counterstain, are seen - microscopically as:
+	- **Bright red rods against a blue background**
+	- Bright yellow rods against a yellow background
+	- Orange-red rods against a black background
+	- Bright blue rods against a pink background
+- The use of the bronchoalveolar lavage (BAL) specimen has become much more widely used in:
+	- Any suspect patient with both toxoplasmosis and cryptosporidiosis
+	- Pediatric patients with pulmonary paragonimiasis
+	- **AIDS patients with suspected Pneumocystis pneumonia**
+	- Immunocompromised patients with disseminated strongyloidiasis
+- A 12-year-old female is brought to the emergency room with meningitis and a history of swimming in a warm-water spring. Motile amoebae that measure 10 Pm in size are seen in the CSF and are most likely:
+	- Iodameoeba butschlii trophozoites
+	- Endolimax nana trophozoites
+	- Dientamoeba fragilis trophozoites
+	- **Naegleria fowleri trophozoites**
+- A hyaline mold recovered from a patient with AIDS produced rose-colored colonies with lavender centers on Sabouraud's dextrose agar. Microscopic examination showed multiseptate macroconidia appearing as sickles or canoes. What is the most likely identification?
+	- **Fusarium spp.**
+	- Wangiella spp.
+	- Exophiala spp.
+	- Phialophora spp.
+- Which Bacteroides sp. is noted for "pitting" of the agar and is sensitive to penicillin (2-unit disks)?
+	- B. vulgatus
+	- B. ovatus
+	- B. thetaiotaomicron
+	- **B. urealyticus**
+- Which dematiaceous mold forms flask-shaped phialides each with a flask-shaped collarette?
+	- **Phialophora spp.**
+	- Exophila spp.
+	- Wangiella spp.
+	- All of the above
+- Arthrospore (arthroconidia) production is used to differentiate which two yeast isolates?
+	- Candida albicans and Candida stellatoidea
+	- **Trichosporon pullulants and Cryptococcus neoformans**
+	- Candida albicans and Candida tropicalis
+	- Saccharomyces cerevisiae and Candida (Torulopsis) glabrata
+- When staining Isospora belli oocysts with modified acid-fast stains, the important difference between these methods and the acid-fast stains used for acid-fast bacilli (AFB) is:
+	- The staining time is much longer with regular AFB acid-fast stains
+	- **The decolorizer is weaker than acid alcohol used for AFB decolorizing**
+	- A counterstain must be used for the modified methods
+	- The stain is more concentrated when staining for AFB
+- A culture of a skin (hand) wound from a manager of a tropical fish store grew on Lowenstein-Jensen agar slants at 30qC in 10 days, but did not grow on the same medium at 37qC in 20 days. Given the results below, what is the most likely identification?
+- Photochromogen = + 
+- Niacin = 0
+- Urease = + 
+- Heat stable catalase (68qC) = 0
+- Nitrate reduction = 0 
+- Tween 80 hydrolysis = +
+	- **Mycobacterium marinum**
+	- Mycobacterium kansasii
+	- Mycobacterium avium complex
+	- Mycobacterium tuberculosis
+- Which of the following Mycobacterium spp. are used as controls for rapid growers and slow growers?
+	- **M. fortuitum and M. tuberculosis**
+	- M. avium and M. tuberculosis
+	- M. chelonei and M. foruitum
+	- M. kansasii and M. tuberculosis
+- A very small, single-stranded DNA virus that causes a febrile illness with a rash and is called the fifth childhood disease after rubeola, rubella, varicella, and roseola is:
+	- Rotavirus
+	- Adenovirus type 40
+	- Coxsackie A virus
+	- **Parvovirus B19**
+- Visceral larva migrans is associated with which of the following organisms and test for identification?
+	- **Toxocara - serology**
+	- Onchocerca - skin snips
+	- Dracunculus - skin biopsy
+	- Angiostrogylus - CSF examination
+- All of the following mycobacteria are associated with skin infections except:"
+	- M. marinum
+	- M. haemophilum
+	- M. ulcerans
+	- **M. kansasii**
+- In a patient with diarrhea, occassionally Entamoeba histolytica (four nucleated cysts, no chromatoidal bars) are identified as being present; however, these cells, which are misdiagnosed as protozoa, are really:
+	- Macrophages
+	- **Polymorphornuclear leukocytes**
+	- Epithelial cells
+	- Eosinophils
+- Which Microsporum sp. causes an epidemic form of tinea capitis in children?
+	- M. canis
+	- **M. audouinii**
+	- M. gypseum
+	- All of the above
+- The catalase test for mycobacteria differs from that used for other types of bacteria by using:
+	- 1% hydrogen peroxide and 10% Tween 80
+	- 3% hydrogen peroxide and phosphate buffer, pH 6.8
+	- 10% hydrogen peroxide and 0.85% saline
+	- **30% hydrogen peroxide and 10% Tween 80**
+- A blood agar plate inoculated with sputum from a patient with diabetes mellitus grew very few bacterial flora and a predominance of yeast. Given the following results, what is the most likely identification of the yeast isolate?
+- Cornmeal Tween 80 agar
+- Germ tube = 0 
+- Blastoconidia = +
+- Pseudohyphae = + 
+- Arthrospores = 0
+- Chlamydospores = 0
+- Arranged along pseudohyphae
+	- **Candida tropicalis**
+	- Candida pseudotropicalis
+	- Trichosporon beigelii
+	- Geotrichum condidum
+- Which of the following Mycobacterium spp. is best differentiated by the rapid hydrolysis of Tween 80?
+	- M. fortuitum
+	- M. chelonae
+	- **M. kansasii**
+	- None of these
+- Chlamydospore production is demonstrated by which Candida sp.?
+	- C. glabrata
+	- C. krusei
+	- **C. albicans**
+	- C. tropicalis
+- Cornmeal agar with Tween 80 is used to indentify which characteristic of an unknown yeast isolate?
+	- Hyphae (true and pseudo)
+	- Chlamydospores
+	- Blastospores and arthrospores
+	- **All of the above**
+- A mold that produces colonies with a dark-brown, green-black, or black appearance of both the surface and reverse side is classified as a:
+	- **Dematiaceous mold**
+	- Dermatophyte
+	- Hyaline mold
+	- Dimorphic fungus
+- Antimicrobial susceptibility testing of anaerobes is done by which of the following methods?
+	- Broth disk elution
+	- Disk agar diffusion
+	- Microtube broth dilution
+	- **Beta lactamase testing**
+- Which technique is most widely used for the confirmation of infection with human immunodeficiency virus?
+	- **Western blot (immunoblot) assay**
+	- Enzyme-linked immunosorbent assay (ELISA)
+	- Complement fixation
+	- Polymerase chain reaction
+- A lab provides the following services for identification of mycobacteria
+- Acid-fast staining of clinical specimens
+- Inoculation of cultures
+- Shipment of positive cultures to a reference laboratory for identification
+- According to the American Thoracic Society's definition for levels of service this laboratory is:
+	- **Level I**
+	- Level II
+	- Level III
+	- Level IV
+- Organisms that should be considered in a nursery school outbreak of diarrhea include:
+	- Endolimax nana, Giardia lamblia, and Entamoeba coli
+	- **Giardia lamblia, Dientamoeba fragilis, and Cryptosporidium parvum**
+	- Cryptosporidium parvum, Trichomonas vaginalis, and Entamoeba coli
+	- Trichomonas hominis, Dientamoeba fragilis, and Endolimax nana
+- Ascospores are formed by which yeast isolate?
+	- **Saccharomyces cerevisiae**
+	- Candida albicans
+	- Cryptococcus neoformans
+	- All of the above
+- In infectious with Taenia solium, humans can serve as the:
+	- Definitive host
+	- Intermediate host
+	- **Either the definitive or the intermediate host**
+	- None of the above
+- Which mechanism is responsible for botulism in infants caused by Clostridium botulinum?
+	- **Ingestion of preformed toxin in food**
+	- Ingestion of spores in food or liquid
+	- Lipase activity of the organism
+	- Virulence of the organism
+- Rapid method for identifying classic infection with Mycobacterium tuberculosis include:
+	- **Gas-liquid chromatography**
+	- Nucleic acid probes
+	- Acid-fast smears
+	- All of the above
+- A 65-year-old female was admitted to the hospital with acute respiratory distress, fever, myalgia, and headache. Influenza A or B was suspected after ruling out bacterial pneumonia. Which of the following methods could be used to confirm influenza infection?
+	- **Influenza virus culture in Madin-Darby canine kidney**
+	- Heamgglutination inhibition test for antibodies in the patient’s serum
+	- Direct examination of nasal epithelium for virus using fluorescent antibody stain
+	- All of the above

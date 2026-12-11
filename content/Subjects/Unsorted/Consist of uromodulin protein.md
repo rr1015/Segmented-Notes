@@ -1,0 +1,2 @@
+- As seen in color plate 53, hyaline casts are the most commonly observed cast, and they consist completely of uromodulin ([[Tamm-Horsfall]]) protein. A reference urine may contain 0-2 hyaline casts per low-power field. 
+- Hyaline casts appear translucent using brightfield microscopy because they have a refractive index similar to urine. Phase-contrast microscopy may be used to visualize the casts better. 

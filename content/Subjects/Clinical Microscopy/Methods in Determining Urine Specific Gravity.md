@@ -1,0 +1,22 @@
+---
+tags:
+  - Clinical_Microscopy
+---
+> [!infobox|right wikipedia]+ 
+> # Methods in Determining Urine Specific Gravity
+> 
+> - [[Urinometry]]
+> - [[Harmonic Oscillation Densitometry]]
+> - [[Refractometry]]
+> - [[Osmolality]]
+
+
+| #big-col-1                            | Remarks                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Urinometer/ Hydrometer**            | OBSOLETE<br>DIRECT                  | - Less accurate, NOT CLSI recommended<br>- Requires **large volume** of specimen (10-15 mL)<br>- Calibrated at **20 degrees Celsius**<br>- Scale reading is taken at the **lower urine meniscus**<br><br>Corrections<br>- **Temperature** (+0.001 = 3C↑; -0.001 = 3C↓' 20C)<br>- **Glucose** (-0.004 = 1g glucose)<br>- **Protein** (-0.003 - 1g protein)                                                                                                                                                                                                                                                                                         |
+| **Harmonic Oscillation Densitometry** | automated urine analyzers<br>DIRECT | - The frequency of a soundwave entering a solution changes in proportion to its density<br>- Results are valid **up to 1.080**<br><br>- initially used in **Yellow IRIS** (semiautomated analyzers)                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| **Refractometry**                     | INDIRECT                            | - Measures the **refractive index** (comparison of the **velocity of light in air and in the solution**)<br>- Deviation in the path of light is seen when it enters the solution. This degree of deviation is **proportional to the solution's density**<br>- **Small specimen volume** requirement (1-2 drops)<br>- **Temperature compensated**<br><br>Corrections<br>- **Glucose** (-0.004 = 1g glucose)<br>- **Protein** (-0.003 - 1g protein)<br><br>Calibration<br>- **Distilled water** (1.000)<br>- **5% NaCl** (1.023 +- 0.001)<br>- **9% Sucrose** (1.034 +- 0.001)<br><br>- **3% NaCl** (1.015+-0.001)<br>- **7% NaCl** (1.035 +-0.001) |
+| **Urine Strip**                       | routine                             | - Change in **pKa of a polyelectrolyte** (Principle)<br>- The **higher the urine concentration, the more H+ ions dissociate** from the polyelectrolyte<br>- **Indicators: *bromthymol blue***<br><br>Correction<br>- **pH** (pH of spx **>=6.5** = **+ 0.005** to the SG reading)<br>- **NOT affected by presence of ==radiographic contrast media==**                                                                                                                                                                                                                                                                                          |
+
+
+[[CM (ASCPi)#METHODS IN DETERMINING URINE SPECIFIC GRAVITY|*]]

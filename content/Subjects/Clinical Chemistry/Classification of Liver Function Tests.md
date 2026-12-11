@@ -1,0 +1,20 @@
+---
+tags:
+  - Clinical_Chemistry
+---
+> [!infobox|right wikipedia]+ 
+> # Classification of Liver Function Tests
+> 
+
+
+|                                                                                                 |                                                                                                                                                                                                                                                 |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **tests based on abnormalities of pigment metabolism** resulting to the production of bilirubin | - serum bilirubin and VD Bergh reaction<br>- icteric index<br>- urine bilirubin<br>- urine and fecal urobilinogen<br>- serum and urinary bile acids                                                                                             |
+| **tests based on carbohydrate metabolism**                                                      | - galactose tolerance test<br>- fructose tolerance test                                                                                                                                                                                         |
+| **tests based on changes in plasma proteins**                                                   | - estimation of total plasma proteins, albumin, globulin, A/G ratio<br>- plasma fibrinogen<br>- various flocculation tests: determines the ability of the tests to precipitate the presence of proteins in the sample<br>- amino acids in urine |
+| **tests based on abnormalities in lipids**                                                      | - cholesterol and cholesterol ester, and ratio<br>- determination of faecal fats                                                                                                                                                                |
+| **tests based on detoxicating function of the liver**                                           | - hippuric acid synthesis test<br>- amino anti-pyrine breath test                                                                                                                                                                               |
+| **tests based on excretory function of the liver**                                              | - bromsulphthalein test<br>- 131I Rose Bengal test                                                                                                                                                                                              |
+| **formation of prothrombin by the liver**                                                       | prothrombin time                                                                                                                                                                                                                                |
+| **tests based on amino acids catabolism (metabolism)**                                          | - blood NH3<br>- CSF glutamine (indirect LFT)                                                                                                                                                                                                   |
+| **determination of serum enzyme activities**                                                    | produced in certain conditions that affect the liver                                                                                                                                                                                            |

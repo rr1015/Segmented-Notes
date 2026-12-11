@@ -1,0 +1,4 @@
+- Because of increased lipid metabolism in long-term, intensive dieting, ketone body formation will increase. ==Blood glucose levels in such patients will be normal or decreased.== 
+- In nephrotic syndrome, the large amounts of albumin excreted will be detectable by both reagent strip and SSA methods. 
+- In multiple myeloma, however, the increased globulin light chains (Bence Jones proteins) excreted will only be detectable by SSA because the reagent strip is more sensitive to albumin. 
+- Cystitis is a lower UTI affecting the bladder but not the kidney itself. This infection will not exhibit increased protein, whereas an upper UTI will. 

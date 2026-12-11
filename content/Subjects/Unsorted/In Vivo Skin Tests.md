@@ -1,0 +1,5 @@
+- ![[ISBB PART II#^3x4vvk]]
+- ![[ISBB PART II#^oepqfu]]
+- 2 Types
+	- [[Percutaneous Test]]
+	- [[Intradermal Test]]

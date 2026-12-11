@@ -1,0 +1,153 @@
+
+- Clinical Microscopy - Practice Set 1
+- Quiz Questions
+- Which of the following statements is true regarding the test for heme pigments in urine?
+	- Color in the inorganic phase identifies urobilinogen
+	- Color in the organic phase identifies porphobilinogen
+	- Prior removal of bilirubin is necessary
+	- Ehrlich’s reagent contains resorcinol and HCl
+- All of the statements below regarding urine bilirubin tests are true except:
+	- The test detects only conjugated bilirubin
+	- A positive test indicates either liver or hepatobiliary disease
+	- Standing urine may become falsely negative due to bacterial hydrolysis
+	- High levels of ascorbate usually do not interfere
+- The urine stick tests for occult blood depend on the fact that
+	- hemoglobin in urine combines with oxygen on the strip to produce a blue color
+	- hemoglobin can release an enzyme from the strip
+	- hemoglobin can act as a peroxidase
+	- red cells in urine are lysed by peroxide from the strip
+- An unpreserved urine specimen was at room temperature for 4 hours in an unsterile container. Which one of the following sets of actions can occur?
+	- Bacteria increase, ketones increase, glucose decreases, pH decreases
+	- Bacteria decrease, ketones increase, glucose decreases, pH increases
+	- Bacteria increase, ketones decrease, glucose decreases, pH increases
+	- Bacteria decrease, ketones decrease, glucose decrease, pH decrease
+- Which one of the following groups of crystals is normally found in the alkaline urine?
+	- Cholesterol, bilirubin, calcium carbonate
+	- Calcium oxalate, triple phosphate, leucine
+	- Triple phosphate, ammonium biurate and calcium carbonate
+	- Uric acid, calcium oxalate, cystine
+- A urine sample is found to have an abnormally high level of urobilinogen and normal bilirubin. This most likely indicates:
+	- Hemolytic anemia
+	- Obstructive jaundice
+	- Chemical interference causing a false negative bilirubin
+	- Drug interference with the urobilinogen test
+- Gerhardt's Test for acetocetic acid is based upon
+	- Reaction of AAA with nitroferricyanide
+	- Oxidation of AAA to acetone by peroxide
+	- Boiling urine to convert AAA to acetone
+	- Reduction of AAA to beta hydroxybutyric acid using ascrobic acid
+- Three separate tubes of cerebrospinal fluid (CSF) are routinely collected in a lumbar puncture procedure. What type of testing is performed on tube 3?
+	- Immunology
+	- Microbiology
+	- Hematology
+	- Chemistry
+- Which of the following is the most definitive test for PKU?
+	- Blood level of phenylalanine
+	- Phenistix test on a freshly voided urine
+	- Guthrie tests on blood of a newborn
+	- measurement of liver enzymes
+- In addition to ascorbate the glucose oxidase reaction may be inhibited by:
+	- All of the above
+	- Epsilon aminocaproic acid
+	- Acetoacetic acid
+	- Creatinine
+- A serous fluid that result from filtration of serum across a physically intact vascular wall, which is caused by a systemic disease such as congestive heart failure is known as:
+	- An exudates
+	- Synovial fluid
+	- A transudate
+	- An osmolite
+- A negative glucose oxidase test and a positive test for reducing sugars in urine indicates
+	- A trace quantity of glucose
+	- The presence of nonglucose reducing sugar such as galactose
+	- A false-negative glucose oxidase reaction
+	- True glycosuria
+- The usual acidity of urine is due to
+	- The excretion of amino acids
+	- The production of keto acids
+	- The reabsorption of bicarbonate
+	- The excretion of uric acid
+- A cerebrospinal fluid (CSF) electrophoresis can be a good test to aid in obtaining a diagnosis of central nervous system (CNS)-related disorders. If oligoclonal bands are found, their presence is associated with:
+	- Multiple myeloma
+	- Multiple sclerosis
+	- Bacterial meningitis
+	- Cerebral tumor
+- The presence of stool white blood cells (WBCs) indicates which one of the following intestinal conditions?
+	- Lactose intolerance
+	- Disaccharidase deficiency
+	- Colorectal cancer
+	- Infectious or inflammatory bowel disease
+- Which statement about the Watson-Schwartz test is true?
+	- Urobilinogen is extracted in chloroform and gives a pink color in the lower layer
+	- Urobilinogen is water soluble and gives a pink color in the upper layer
+	- Dietary indoles cannot be separated from PBG
+	- Porphobilinogen is extracted in n-butanol
+- At a temperature of 26degC, a urine specific gravity reads 1.014. If a temperature correction is employed, what would the corrected specific gravity be?
+	- 1.011
+	- 1.016
+	- 1.018
+	- 1.010
+- All of the statements below regarding urine urobilinogen are true except:
+	- High levels occurring with a positive bile test indicate obstructive jaundice
+	- An Ehrlich unit refers to urobilinogen in milligrams per unit time rather than volume
+	- Diurnal variation occurs, with highest levels seen in the afternoon
+	- Dry reagent strip tests do not detect decreased levels
+- Which of the following conditions is most likely to cause the hCG doubling time to be more rapid than normal and to continue beyond week 12?
+	- Molar Pregnancy
+	- Twins
+	- Ectopic Pregnancy
+	- Wrong Gestation Time Estimate
+- Which of the following is true of the detection of urinary glucose
+	- ketonuria may produce a false negative dipstick test for glucose
+	- any reducing substance can give a false positive reaction with the copper reduction method for glucose
+	- glucose cannot appear in the urine in the absence of an elevated plasma glucose
+	- the copper reduction method is specific for glucose
+- A urine sample is dark orange and turns brown after storage in the refrigerator overnight. The technologist requests a new specimen and tests it immediately. Which test result would differ between the two specimens?
+	- Nitrite
+	- Leukocyte esterase
+	- Urobilinogen
+	- Ketone
+- Precipitation tests for urine protein do NOT include which of the following?
+	- Dipstix
+	- Trichloroacetic acid
+	- Sulfosalicylic acid
+	- Acid and heat
+- Which statement below regarding renal function is true?
+	- Glomeruli are far more permeable to water and salt than other capillaries.
+	- The collecting tubule reabsorbs sodium and secretes potassium in response to aldosterone.
+	- The collecting duct is permeable to water only in the presence of antidiuretic hormone (ADH)
+	- All of the above
+- Zollinger-Ellison syndrome refers to which one of the following conditions?
+	- a condition of chronic osmotic diarrhea caused by a genetic disaccharidase deficiency
+	- a neoplasm of the pancreas causing increased secretion of gastrin and gastric secretion of acid
+	- the physiologic failure of gastric pH to fall lower than 3.5 with gastric stimulation
+	- a condition caused by the accumulation of uric acid in the synovial fluid of joints
+- To best assess urine for the presence of microalbuminuria, the protein concentration should be reported as ratio using which other analyte as a reference?
+	- Creatinine
+	- Specific Gravity
+	- Urea
+	- Uric acid
+- Which statement describes the principle of the dry reagent strip test for specific gravity?
+	- Solutes react with sodium tetrafluoroborate diazonium forming a blue-green color
+	- Dissolved solutes cause ionization of malic acid from a polyelectrolyte
+	- It is based on the protein  error of indicator effect
+	- Inhibition of the diazo reaction caused by ionized solute results in green to blue color change
+- Which statement about the dry reagent strip blood test is true?
+	- Test for blood are based upon its reaction with peroxidase
+	- A nonhemolyzed trace is present when there are 1-2 RBCs/HPF.
+	- A blood reaction is often positive in the absence of visible red color
+	- Salicylates cause a false-positive reaction
+- When a urine specimen is allowed to stand at room temperature, which one of the following does NOT occur?
+	- False-positive protein
+	- Disappearance  of formed elements
+	- Elevation in pH
+	- False-positive glucose
+- Which of the following statements regarding the nitroprusside reaction for ketones is true?
+	- The reaction is most sensitive to acetone
+	- Nitroprusside reacts with acetone, acetoacetic acid (AAA) and beta hydroxybutric acid
+	- The reaction is not sensitive enough to detect serum ketones
+	- May be falsely positive in phenylketonuria
+- Hemoglobin in urine can be differentiated from myoglobin using:
+	- Sodium dithionite to reduce hemoglobin
+	- 80% ammonium sulfate to precipitate hemoglobin
+	- Microscopic Exam
+	- o-Dianisidine instead of benzidine as the color indicator
