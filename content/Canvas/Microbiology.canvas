@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"ee99a485f62ecb7f","type":"group","x":-1220,"y":-260,"width":1360,"height":480,"color":"4","label":"Untitled group"},
+		{"id":"221e14d8e7b35621","type":"file","file":"Canvas/Fundamentals of Bacteriology.canvas","x":-740,"y":-200,"width":400,"height":400},
+		{"id":"3bd811f343c6a67d","x":-300,"y":-200,"width":400,"height":400,"type":"file","file":"Canvas/Methods of Bacterial Identification.canvas"},
+		{"id":"c03e1ca3fec9cfb5","x":-1180,"y":-200,"width":400,"height":400,"type":"file","file":"Canvas/General Properties of Microorganisms.canvas"}
+	],
+	"edges":[]
+}

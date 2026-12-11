@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"20e736e8e54855f2","type":"file","file":"Echinocytes.md","x":-263,"y":462,"width":463,"height":398},
+		{"id":"107fecfc4a80212d","type":"file","file":"Acanthocytes.md","x":240,"y":462,"width":520,"height":358},
+		{"id":"c76cee3ce830b3bd","type":"file","file":"Target Cells.md","x":800,"y":462,"width":540,"height":417},
+		{"id":"7f9194238a9a1501","type":"file","file":"Spherocytes.md","x":1380,"y":462,"width":566,"height":408},
+		{"id":"6601aab0e2257d53","type":"file","file":"Pyropoikilocytes.md","x":1980,"y":462,"width":380,"height":178},
+		{"id":"6e83b818ddc426bb","type":"file","file":"Teardrops.md","x":2400,"y":462,"width":477,"height":261},
+		{"id":"9dc5843c59234f41","type":"file","file":"Drepanocytes.md","x":2920,"y":462,"width":580,"height":318},
+		{"id":"ebc2955a9ba67dcb","type":"file","file":"Helmet cells.md","x":3540,"y":462,"width":500,"height":218},
+		{"id":"0073210e232b841b","type":"file","file":"Schistocytes.md","x":4080,"y":462,"width":520,"height":336},
+		{"id":"9688aa8b639f12fe","type":"file","file":"Elliptocytes.md","x":4640,"y":462,"width":400,"height":168},
+		{"id":"7df156bf8f9c49ea","type":"file","file":"Poikilocytosis.md","x":2020,"y":-440,"width":340,"height":520}
+	],
+	"edges":[
+		{"id":"9b89bf4f00fa15bb","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"20e736e8e54855f2","toSide":"top"},
+		{"id":"938734be0960b45f","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"107fecfc4a80212d","toSide":"top"},
+		{"id":"394fa288b4741238","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"c76cee3ce830b3bd","toSide":"top"},
+		{"id":"d23836d21a3ad0ac","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"7f9194238a9a1501","toSide":"top"},
+		{"id":"7ff6d3d8e338390a","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"6601aab0e2257d53","toSide":"top"},
+		{"id":"3e7373989ee443e8","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"6e83b818ddc426bb","toSide":"top"},
+		{"id":"22a59edb3c235fff","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"9dc5843c59234f41","toSide":"top"},
+		{"id":"426d776ca89c0410","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"ebc2955a9ba67dcb","toSide":"top"},
+		{"id":"b5f7638c035cca8b","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"0073210e232b841b","toSide":"top"},
+		{"id":"3e06842985703bd1","fromNode":"7df156bf8f9c49ea","fromSide":"bottom","toNode":"9688aa8b639f12fe","toSide":"top"}
+	]
+}

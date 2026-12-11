@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"dcae64a32b72116a","type":"file","file":"BAL Fluid Color.md","x":-340,"y":774,"width":880,"height":573},
+		{"id":"dc7c0783ffffef7c","type":"file","file":"Cells seen in BAL Fluid.md","x":600,"y":774,"width":720,"height":479},
+		{"id":"59407895afe45a22","type":"file","file":"Bronchoalveolar Lavage Fluid.md","x":250,"y":-160,"width":580,"height":730}
+	],
+	"edges":[
+		{"id":"b99fceb8751a0aeb","fromNode":"59407895afe45a22","fromSide":"bottom","toNode":"dcae64a32b72116a","toSide":"top"},
+		{"id":"b32eede54a09ebd8","fromNode":"59407895afe45a22","fromSide":"bottom","toNode":"dc7c0783ffffef7c","toSide":"top"}
+	]
+}

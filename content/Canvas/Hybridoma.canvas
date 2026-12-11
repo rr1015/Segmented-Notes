@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"6febf586679f5cd5","x":28,"y":-251,"width":692,"height":931,"type":"file","file":"Hybridoma.md"},
+		{"id":"833027998fea26aa","x":27,"y":720,"width":693,"height":1117,"type":"file","file":"Approaches to Cancer Immunotherapy using Monoclonal Antibodies.md"}
+	],
+	"edges":[
+		{"id":"c81a52bf16dc4a05","fromNode":"6febf586679f5cd5","fromSide":"bottom","toNode":"833027998fea26aa","toSide":"top"}
+	]
+}

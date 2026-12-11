@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"a6b12d144b8db8ba","x":-1160,"y":460,"width":1320,"height":1060,"type":"group","label":"Untitled group"},
+		{"id":"1736a354d106792b","x":-1140,"y":1060,"width":1280,"height":440,"type":"group","label":"Untitled group"},
+		{"id":"fe2fa1243156a3b5","x":-1120,"y":1080,"width":400,"height":400,"type":"file","file":"Simple Dilution.md"},
+		{"id":"ff6f79527b8840fb","x":-700,"y":1080,"width":400,"height":400,"type":"file","file":"Compound Dilution.md"},
+		{"id":"ed3092e8375b7c8b","x":-280,"y":1080,"width":400,"height":400,"type":"file","file":"Serial Dilution.md"},
+		{"id":"38761bc4a7461bed","x":-750,"y":480,"width":500,"height":480,"type":"file","file":"Dilution.md"},
+		{"id":"3b9a590374ce059c","x":-250,"y":-600,"width":664,"height":860,"type":"file","file":"Specimen Preparation in Serology.md"},
+		{"id":"30c472ddf760d470","x":414,"y":480,"width":585,"height":480,"type":"file","file":"Antibody Titer.md"}
+	],
+	"edges":[
+		{"id":"97754db7d3251367","fromNode":"38761bc4a7461bed","fromSide":"bottom","toNode":"1736a354d106792b","toSide":"top"},
+		{"id":"73591377e08e3988","fromNode":"3b9a590374ce059c","fromSide":"bottom","toNode":"a6b12d144b8db8ba","toSide":"top"},
+		{"id":"0a49169545f6e277","fromNode":"3b9a590374ce059c","fromSide":"bottom","toNode":"30c472ddf760d470","toSide":"top"}
+	]
+}

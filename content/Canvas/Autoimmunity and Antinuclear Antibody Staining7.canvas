@@ -1,0 +1,38 @@
+{
+	"nodes":[
+		{"id":"95a30a5394b6c021","type":"group","x":324,"y":-990,"width":1673,"height":2300,"label":"Untitled group"},
+		{"id":"c173c49f61f616b0","type":"group","x":-1720,"y":-990,"width":1440,"height":2110,"label":"Untitled group"},
+		{"id":"1a8a29d368e1d2d9","type":"group","x":324,"y":10,"width":1673,"height":1300,"label":"Untitled group"},
+		{"id":"01a05be175302b91","type":"file","file":"Media/Pasted image 20240120163419.png","x":-220,"y":540,"width":460,"height":460},
+		{"id":"84523808dd922fdf","type":"file","file":"Autoimmunity.md","x":-1306,"y":-970,"width":600,"height":640},
+		{"id":"62e089ef5e7087f4","type":"file","file":"Selected Autoimmune Conditions.md","x":-1674,"y":-200,"width":1336,"height":1275},
+		{"id":"06bfaa0e64ef3791","type":"file","file":"Autoimmunity and Antinuclear Antibody Staining.md","x":-136,"y":-1320,"width":740,"height":80},
+		{"id":"fa942f2cd0a9c6d4","type":"file","file":"Media/Pasted image 20240120162726.png","x":-2540,"y":-850,"width":1034,"height":400},
+		{"id":"5da8f27bf8473335","type":"file","file":"Media/Pasted image 20240120161300.png","x":240,"y":-730,"width":560,"height":680},
+		{"id":"fe70d1057c0f2617","type":"file","file":"Fluorescent Antinuclear Antibody Staining.md","x":904,"y":-970,"width":560,"height":580},
+		{"id":"5ce80a41bb0308ed","type":"file","file":"Common Nuclear Patterns and Disease Associations.md","x":964,"y":-310,"width":400,"height":249},
+		{"id":"3300ac3b354c0ec6","type":"file","file":"Peripheral.md","x":924,"y":30,"width":480,"height":540},
+		{"id":"a985aa187e2106e7","type":"file","file":"Speckled.md","x":924,"y":610,"width":480,"height":680},
+		{"id":"8e86e32181dc57de","type":"file","file":"Nucleolar.md","x":1464,"y":30,"width":513,"height":516},
+		{"id":"7c0e9103416b0665","type":"file","file":"Centromere.md","x":1464,"y":610,"width":513,"height":480},
+		{"id":"4c30c13a73ebb2cb","type":"file","file":"Homogenous.md","x":344,"y":30,"width":520,"height":820},
+		{"id":"ea714bb3903cf545","type":"file","file":"Media/Pasted image 20240120161702.png","x":2080,"y":680,"width":363,"height":290},
+		{"id":"4224dcec8fcb5c4d","type":"file","file":"Media/Pasted image 20240120162902.png","x":933,"y":1360,"width":463,"height":260},
+		{"id":"b148873fe353f910","type":"file","file":"Media/Pasted image 20240120163605.png","x":2080,"y":115,"width":528,"height":346}
+	],
+	"edges":[
+		{"id":"1b9b98320a62924d","fromNode":"5ce80a41bb0308ed","fromSide":"bottom","toNode":"1a8a29d368e1d2d9","toSide":"top"},
+		{"id":"f7a00d34c3c1d010","fromNode":"06bfaa0e64ef3791","fromSide":"bottom","toNode":"84523808dd922fdf","toSide":"top"},
+		{"id":"2f5ffa6415c17d0e","fromNode":"06bfaa0e64ef3791","fromSide":"bottom","toNode":"fe70d1057c0f2617","toSide":"top"},
+		{"id":"1c8d5e4b4be311d1","fromNode":"fe70d1057c0f2617","fromSide":"bottom","toNode":"5ce80a41bb0308ed","toSide":"top"},
+		{"id":"7dc10faf00b32726","fromNode":"84523808dd922fdf","fromSide":"bottom","toNode":"62e089ef5e7087f4","toSide":"top"},
+		{"id":"a039ed2764dd006e","fromNode":"4c30c13a73ebb2cb","fromSide":"left","toNode":"5da8f27bf8473335","toSide":"left"},
+		{"id":"a8308eb43727dd8a","fromNode":"7c0e9103416b0665","fromSide":"right","toNode":"ea714bb3903cf545","toSide":"left"},
+		{"id":"17d3254cf11975ee","fromNode":"84523808dd922fdf","fromSide":"left","toNode":"fa942f2cd0a9c6d4","toSide":"right"},
+		{"id":"70d7266e394dbd05","fromNode":"a985aa187e2106e7","fromSide":"left","toNode":"4224dcec8fcb5c4d","toSide":"left"},
+		{"id":"ccf9c24ce6d29b38","fromNode":"4c30c13a73ebb2cb","fromSide":"left","toNode":"01a05be175302b91","toSide":"right"},
+		{"id":"b74833374ce0e10b","fromNode":"3300ac3b354c0ec6","fromSide":"left","toNode":"01a05be175302b91","toSide":"right"},
+		{"id":"d31cb6c8318aed0b","fromNode":"a985aa187e2106e7","fromSide":"left","toNode":"01a05be175302b91","toSide":"right"},
+		{"id":"679c8550f5cb7e84","fromNode":"8e86e32181dc57de","fromSide":"right","toNode":"b148873fe353f910","toSide":"left"}
+	]
+}

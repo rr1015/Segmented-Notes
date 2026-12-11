@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"b82c48c385838c26","type":"file","file":"Infectious Disease Transmission.md","x":-600,"y":80,"width":1006,"height":960},
+		{"id":"9f10aaf2e64ccda2","type":"file","file":"Transfusion Transmitted Infections.md","x":138,"y":-160,"width":536,"height":79},
+		{"id":"06e7feeb6db34ec2","type":"file","file":"Methods of Detection (TTI).md","x":480,"y":80,"width":1100,"height":940}
+	],
+	"edges":[
+		{"id":"d1b0b23304908ea3","fromNode":"9f10aaf2e64ccda2","fromSide":"bottom","toNode":"b82c48c385838c26","toSide":"top"},
+		{"id":"af5c986dcbb83453","fromNode":"9f10aaf2e64ccda2","fromSide":"bottom","toNode":"06e7feeb6db34ec2","toSide":"top"}
+	]
+}

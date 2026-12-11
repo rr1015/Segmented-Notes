@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"600b234127387455","x":440,"y":20,"width":1071,"height":1380,"type":"group","label":"Untitled group"},
+		{"id":"b032c1c9c472a80f","x":-752,"y":20,"width":1119,"height":674,"type":"group","label":"Untitled group"},
+		{"id":"b285607eab6c00c3","x":-732,"y":280,"width":545,"height":389,"type":"file","file":"Suggested Guidelines for Record Retention.md"},
+		{"id":"41c01dd6ecc5780c","x":-133,"y":280,"width":480,"height":394,"type":"file","file":"Sample Storage (DOH).md"},
+		{"id":"b722fe74d6a64cd2","x":-432,"y":40,"width":567,"height":75,"type":"file","file":"Record Retention and Sample Storage.md"},
+		{"id":"d655d73e47fa4478","x":460,"y":220,"width":386,"height":906,"type":"file","file":"Refrigerators, Freezers, Platelet Incubators.md"},
+		{"id":"873d97d7543aeea7","x":920,"y":220,"width":571,"height":1160,"type":"file","file":"Laboratory Equipment.md"},
+		{"id":"bb25a5bd331fe0a9","x":603,"y":40,"width":635,"height":80,"type":"file","file":"Monitoring of Instruments or Equipment.md"},
+		{"id":"9dfef94b0fe442a4","x":203,"y":-400,"width":400,"height":169,"type":"file","file":"Quality Management.md"}
+	],
+	"edges":[
+		{"id":"85c57d9dea0a0b0b","fromNode":"b722fe74d6a64cd2","fromSide":"bottom","toNode":"b285607eab6c00c3","toSide":"top"},
+		{"id":"ae9211bf199ca313","fromNode":"b722fe74d6a64cd2","fromSide":"bottom","toNode":"41c01dd6ecc5780c","toSide":"top"},
+		{"id":"bf5e618c3f2c70d8","fromNode":"bb25a5bd331fe0a9","fromSide":"bottom","toNode":"d655d73e47fa4478","toSide":"top"},
+		{"id":"4819350a4bc719f9","fromNode":"bb25a5bd331fe0a9","fromSide":"bottom","toNode":"873d97d7543aeea7","toSide":"top"},
+		{"id":"30a973c471e81572","fromNode":"9dfef94b0fe442a4","fromSide":"bottom","toNode":"b722fe74d6a64cd2","toSide":"top"},
+		{"id":"de02aea060d540ed","fromNode":"9dfef94b0fe442a4","fromSide":"bottom","toNode":"bb25a5bd331fe0a9","toSide":"top"}
+	]
+}

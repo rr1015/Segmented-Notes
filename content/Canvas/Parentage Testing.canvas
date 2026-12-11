@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"ae09009973710eca","x":1480,"y":120,"width":1002,"height":540,"type":"group","label":"Untitled group"},
+		{"id":"49fbd321dcf991e3","x":-220,"y":120,"width":766,"height":660,"type":"file","file":"Genetic Systems Used in Parentage Testing.md"},
+		{"id":"9affed46b059e432","x":580,"y":120,"width":400,"height":343,"type":"file","file":"Mismatch (Parentage Testing).md"},
+		{"id":"b42200fd3971078e","x":1020,"y":120,"width":400,"height":382,"type":"file","file":"Interpretation of Results (Parentage Testing).md"},
+		{"id":"fb840228d994db4c","x":1500,"y":353,"width":445,"height":287,"type":"file","file":"Direct Exclusion (Parentage Testing).md"},
+		{"id":"d1b21327ac07b279","x":2025,"y":353,"width":437,"height":252,"type":"file","file":"Indirect Exclusion (Parentage Testing).md"},
+		{"id":"bd30539c5ecb514d","x":1825,"y":140,"width":325,"height":64,"type":"file","file":"Types of Exclusion.md"},
+		{"id":"9b9d2615c859f3a7","x":792,"y":-400,"width":456,"height":288,"type":"file","file":"Parentage Testing.md"}
+	],
+	"edges":[
+		{"id":"70d57a60faa78f3c","fromNode":"bd30539c5ecb514d","fromSide":"bottom","toNode":"fb840228d994db4c","toSide":"top"},
+		{"id":"068652a0b271cd8c","fromNode":"bd30539c5ecb514d","fromSide":"bottom","toNode":"d1b21327ac07b279","toSide":"top"},
+		{"id":"b6660fde5d449792","fromNode":"9b9d2615c859f3a7","fromSide":"bottom","toNode":"49fbd321dcf991e3","toSide":"top"},
+		{"id":"a202d3642c18243a","fromNode":"9b9d2615c859f3a7","fromSide":"bottom","toNode":"9affed46b059e432","toSide":"top"},
+		{"id":"1a763b21f38a243c","fromNode":"9b9d2615c859f3a7","fromSide":"bottom","toNode":"b42200fd3971078e","toSide":"top"},
+		{"id":"a1a52998d45d3b75","fromNode":"9b9d2615c859f3a7","fromSide":"bottom","toNode":"bd30539c5ecb514d","toSide":"top"}
+	]
+}

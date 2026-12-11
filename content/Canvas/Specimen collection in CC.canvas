@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"f6e70c0ae20c0679","type":"file","file":"Commonly Used Anticoagulants.md","x":1540,"y":329,"width":1020,"height":611},
+		{"id":"91ddb6aed372142d","type":"file","file":"Order of Draw for Evacuated Tubes.md","x":2600,"y":329,"width":840,"height":694},
+		{"id":"34069922208177fb","type":"file","file":"Order of Draw for Microcollection Tubes.md","x":3480,"y":329,"width":462,"height":317},
+		{"id":"edaa670b64980079","type":"file","file":"Environmental Factors Associated with Evacuated Blood Collection Tubes.md","x":3980,"y":329,"width":821,"height":417},
+		{"id":"065040bc6b00c734","type":"file","file":"Special Situations in Phlebotomy.md","x":4840,"y":329,"width":778,"height":838},
+		{"id":"b82847d4c94f284e","type":"file","file":"Variables Affecting Selected Chemistry Analytes.md","x":5660,"y":329,"width":565,"height":2142},
+		{"id":"110423c8ded0503d","type":"file","file":"Special Test Requirements.md","x":6280,"y":329,"width":940,"height":726},
+		{"id":"af45aa6a3d830a8e","type":"file","file":"Basal State Collection.md","x":7260,"y":329,"width":420,"height":500},
+		{"id":"e3e33cd68dfea8b7","type":"file","file":"Point of Care Testing.md","x":7720,"y":329,"width":820,"height":785},
+		{"id":"8840d5a72bc8df5b","type":"file","file":"Phlebotomy Sources of Error.md","x":8600,"y":329,"width":923,"height":1181},
+		{"id":"7356aee58d2b726c","type":"file","file":"Important in Specimen Collection.md","x":440,"y":329,"width":1039,"height":998},
+		{"id":"1ec3d0e3764986b9","type":"file","file":"Types of Blood Specimens.md","x":-440,"y":329,"width":800,"height":540},
+		{"id":"2e84220ca25bce5e","type":"file","file":"Specimen Collection.md","x":4191,"y":-800,"width":400,"height":78}
+	],
+	"edges":[
+		{"id":"ac4b19cf55c8f7d7","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"1ec3d0e3764986b9","toSide":"top"},
+		{"id":"48f1582eef8bc4f4","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"7356aee58d2b726c","toSide":"top"},
+		{"id":"51ff1a740a6fb1a4","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"f6e70c0ae20c0679","toSide":"top"},
+		{"id":"1c62b9bced675c5b","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"91ddb6aed372142d","toSide":"top"},
+		{"id":"52abd88fa2125112","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"34069922208177fb","toSide":"top"},
+		{"id":"ca64075879a22078","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"edaa670b64980079","toSide":"top"},
+		{"id":"73a1e66a507669a6","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"065040bc6b00c734","toSide":"top"},
+		{"id":"d1bb6bfb3cd0398d","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"b82847d4c94f284e","toSide":"top"},
+		{"id":"f7f04d09b008a7a7","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"110423c8ded0503d","toSide":"top"},
+		{"id":"14cdc92df38faf45","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"af45aa6a3d830a8e","toSide":"top"},
+		{"id":"c3acd1fc8a1a316c","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"e3e33cd68dfea8b7","toSide":"top"},
+		{"id":"3d861a39c3d697bd","fromNode":"2e84220ca25bce5e","fromSide":"bottom","toNode":"8840d5a72bc8df5b","toSide":"top"}
+	]
+}

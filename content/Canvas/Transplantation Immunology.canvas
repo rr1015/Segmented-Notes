@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"5dc2251e615d00d4","x":280,"y":-400,"width":1380,"height":1200,"type":"group","label":"Untitled group"},
+		{"id":"fc329b8df5e649ee","x":300,"y":-105,"width":1340,"height":885,"color":"4","type":"group","label":"Untitled group"},
+		{"id":"c2f91520359c15e5","type":"file","file":"Types of Graft.md","x":-600,"y":-286,"width":745,"height":586},
+		{"id":"8076f47c5151d27c","type":"file","file":"Hyperacute.md","x":320,"y":-85,"width":400,"height":369},
+		{"id":"d0856563509e44c9","type":"file","file":"Acute.md","x":1200,"y":-85,"width":420,"height":405},
+		{"id":"3797e52ff706bc43","type":"file","file":"Accelerated.md","x":760,"y":-85,"width":400,"height":220},
+		{"id":"45db796146bc3bf5","type":"file","file":"Chronic.md","x":760,"y":180,"width":400,"height":428},
+		{"id":"bddd1ecea83a798f","x":1200,"y":360,"width":400,"height":400,"type":"file","file":"GVHD.md"},
+		{"id":"09d5eef0e0a86caa","type":"file","file":"Transplant Rejection.md","x":760,"y":-380,"width":400,"height":201},
+		{"id":"fb520c20890ae497","type":"file","file":"Transplantation Immunology.md","x":0,"y":-660,"width":464,"height":50}
+	],
+	"edges":[
+		{"id":"2466c1e14f71be60","fromNode":"09d5eef0e0a86caa","fromSide":"bottom","toNode":"fc329b8df5e649ee","toSide":"top"},
+		{"id":"48227031aa946996","fromNode":"fb520c20890ae497","fromSide":"bottom","toNode":"c2f91520359c15e5","toSide":"top"},
+		{"id":"51356c4de8cb39a8","fromNode":"fb520c20890ae497","fromSide":"bottom","toNode":"5dc2251e615d00d4","toSide":"top"}
+	]
+}

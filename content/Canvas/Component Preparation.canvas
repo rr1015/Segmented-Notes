@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"8391e268189f9ad5","x":-380,"y":-260,"width":2340,"height":1106,"type":"group","label":"Untitled group"},
+		{"id":"b97c6a4ebef6a124","type":"file","file":"Centrifugation (Blood Component Preparation).md","x":-360,"y":20,"width":340,"height":400},
+		{"id":"88bc200325fb96df","type":"file","file":"Sedimentation.md","x":26,"y":20,"width":400,"height":230},
+		{"id":"ff1826aad82fb79d","type":"file","file":"Leukocyte reduction.md","x":460,"y":20,"width":468,"height":513},
+		{"id":"ca894f9ceec682ff","type":"file","file":"Washing.md","x":980,"y":20,"width":404,"height":412},
+		{"id":"31189271e674a971","type":"file","file":"Irradiation.md","x":1420,"y":20,"width":460,"height":600},
+		{"id":"8e3c3a3b5bde43e8","type":"file","file":"Preparation of Blood Components.md","x":706,"y":-240,"width":549,"height":79},
+		{"id":"cba96cec8c7c80ba","type":"file","file":"Summary of Component Preparation.md","x":2031,"y":-240,"width":769,"height":806},
+		{"id":"ec143eaa6b29288f","type":"file","file":"Open System and Close System.md","x":2880,"y":-234,"width":600,"height":460},
+		{"id":"c6bf05dea9290c4e","type":"file","file":"Component Preparation.md","x":1880,"y":-520,"width":400,"height":85}
+	],
+	"edges":[
+		{"id":"f644f3f4cb52ffbe","fromNode":"8e3c3a3b5bde43e8","fromSide":"bottom","toNode":"b97c6a4ebef6a124","toSide":"top"},
+		{"id":"85f4c109f77ffedf","fromNode":"8e3c3a3b5bde43e8","fromSide":"bottom","toNode":"88bc200325fb96df","toSide":"top"},
+		{"id":"b6142c008928de19","fromNode":"8e3c3a3b5bde43e8","fromSide":"bottom","toNode":"ff1826aad82fb79d","toSide":"top"},
+		{"id":"4430e4075c71cbcd","fromNode":"8e3c3a3b5bde43e8","fromSide":"bottom","toNode":"ca894f9ceec682ff","toSide":"top"},
+		{"id":"4f42a06984ab3c14","fromNode":"8e3c3a3b5bde43e8","fromSide":"bottom","toNode":"31189271e674a971","toSide":"top"},
+		{"id":"211bfccf3847ce7a","fromNode":"c6bf05dea9290c4e","fromSide":"bottom","toNode":"8e3c3a3b5bde43e8","toSide":"top"},
+		{"id":"d9ced545d2f1e34e","fromNode":"c6bf05dea9290c4e","fromSide":"bottom","toNode":"cba96cec8c7c80ba","toSide":"top"},
+		{"id":"e7609d16b83a9013","fromNode":"c6bf05dea9290c4e","fromSide":"bottom","toNode":"ec143eaa6b29288f","toSide":"top"}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"f2aaa7160373afe9","type":"file","file":"Rejuvenation Solutions.md","x":240,"y":220,"width":513,"height":522},
+		{"id":"255518d7f76515bc","type":"file","file":"Submission of the Whole Blood to Blood Bank Center.md","x":800,"y":0,"width":486,"height":406},
+		{"id":"be4f42a00e469388","type":"file","file":"Donor Blood Unit Processing.md","x":1320,"y":0,"width":480,"height":460},
+		{"id":"67fe8df33c4759e3","x":-427,"y":220,"width":620,"height":740,"type":"file","file":"Additive Solutions.md"},
+		{"id":"eecd39317de2b809","type":"file","file":"Chemicals and Anticoagulant Solutions.md","x":-1080,"y":220,"width":620,"height":1180},
+		{"id":"0932ee56b664e994","type":"file","file":"Anticoagulants and Red Cell Additives.md","x":-397,"y":0,"width":560,"height":63},
+		{"id":"e7452f676757ee76","type":"file","file":"Blood Preservation and Banking.md","x":497,"y":-240,"width":495,"height":63}
+	],
+	"edges":[
+		{"id":"7e6ffca293526fb5","fromNode":"0932ee56b664e994","fromSide":"bottom","toNode":"eecd39317de2b809","toSide":"top"},
+		{"id":"9fa2c51c42db6a11","fromNode":"0932ee56b664e994","fromSide":"bottom","toNode":"f2aaa7160373afe9","toSide":"top"},
+		{"id":"0a85d3d807be2d36","fromNode":"e7452f676757ee76","fromSide":"bottom","toNode":"0932ee56b664e994","toSide":"top"},
+		{"id":"0961d22f39d465b8","fromNode":"e7452f676757ee76","fromSide":"bottom","toNode":"255518d7f76515bc","toSide":"top"},
+		{"id":"e246525f7a65047a","fromNode":"e7452f676757ee76","fromSide":"bottom","toNode":"be4f42a00e469388","toSide":"top"},
+		{"id":"777a7a91d1564b82","fromNode":"0932ee56b664e994","fromSide":"bottom","toNode":"67fe8df33c4759e3","toSide":"top"}
+	]
+}

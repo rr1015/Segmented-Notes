@@ -1,0 +1,43 @@
+{
+	"nodes":[
+		{"id":"eda7b330118bbad9","type":"group","x":-500,"y":-560,"width":920,"height":1047,"label":"Untitled group"},
+		{"id":"a7027af1c6df7625","type":"group","x":1520,"y":-560,"width":1000,"height":963,"label":"Untitled group"},
+		{"id":"149ed83b3ca72b33","type":"group","x":520,"y":-560,"width":900,"height":960,"label":"Untitled group"},
+		{"id":"e61138d3be34e910","type":"group","x":-480,"y":-220,"width":880,"height":687,"label":"Untitled group"},
+		{"id":"cf9645aca13c125d","type":"group","x":1540,"y":-220,"width":960,"height":603,"label":"Untitled group"},
+		{"id":"84acf0f32dd2de34","type":"group","x":540,"y":-238,"width":860,"height":618,"label":"Untitled group"},
+		{"id":"00a7bea8d0f7bff9","type":"file","file":"Synergism.md","x":-20,"y":-200,"width":400,"height":235},
+		{"id":"78b48024cbcacb26","type":"file","file":"Properties of Cytokines.md","x":-260,"y":-540,"width":400,"height":236},
+		{"id":"93fc8c13553c2cd0","type":"file","file":"Pleiotropy.md","x":-460,"y":-200,"width":400,"height":317},
+		{"id":"d143e7a5b75660ca","type":"file","file":"Antagonism.md","x":-20,"y":50,"width":400,"height":166},
+		{"id":"19f5eba96f1ba83f","type":"file","file":"Redundancy.md","x":-460,"y":133,"width":400,"height":235},
+		{"id":"0f9b24b30d3065f8","type":"file","file":"Cascade Induction.md","x":-20,"y":251,"width":400,"height":196},
+		{"id":"9e36b82b46e2c80f","type":"file","file":"Mediators and regulators of innate immunity.md","x":560,"y":-218,"width":400,"height":278},
+		{"id":"42440f64a1bb498a","type":"file","file":"Functional Categories of Cytokines.md","x":760,"y":-540,"width":400,"height":211},
+		{"id":"c117bac35a050e98","type":"file","file":"Stimulators of Hematopoiesis.md","x":560,"y":80,"width":400,"height":280},
+		{"id":"658bf67123284b2f","type":"file","file":"Mediators and regulators of adaptive immunity.md","x":980,"y":-218,"width":400,"height":278},
+		{"id":"d1d8ba3e15696211","type":"file","file":"Classification of Cytokines.md","x":1804,"y":-540,"width":440,"height":235},
+		{"id":"e4d8d727e5840e56","type":"file","file":"Chemokines.md","x":1567,"y":-200,"width":400,"height":166},
+		{"id":"56a06f713634d8c6","type":"file","file":"Colony Stimulating Factors.md","x":2000,"y":-200,"width":460,"height":149},
+		{"id":"3a9c313503096463","type":"file","file":"Cytokines Associated with Innate Immunity.md","x":2560,"y":-560,"width":860,"height":1194},
+		{"id":"547834e928c38eb8","type":"file","file":"Interleukins.md","x":2060,"y":-23,"width":400,"height":352},
+		{"id":"80b55233919e87c6","type":"file","file":"Interferons.md","x":1567,"y":-4,"width":473,"height":169},
+		{"id":"30feb1b625772713","type":"file","file":"Tumor Necrosis Factors.md","x":1567,"y":193,"width":473,"height":64},
+		{"id":"10081e802b00e6ab","type":"file","file":"Transforming Growth Factor.md","x":1567,"y":269,"width":473,"height":73},
+		{"id":"f75316a8f000d4e2","type":"file","file":"Cytokines Associated with Adaptive Immunity.md","x":3460,"y":-560,"width":701,"height":815},
+		{"id":"353ce70a244152f1","type":"file","file":"Initial Stages of Inflammatory Response.md","x":4200,"y":-560,"width":402,"height":532},
+		{"id":"4edc57606f8ad2df","type":"file","file":"Cytokines.md","x":1787,"y":-1280,"width":475,"height":497},
+		{"id":"3fce3f8e40b4270e","x":144,"y":528,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[
+		{"id":"da724ecb00189bec","fromNode":"78b48024cbcacb26","fromSide":"bottom","toNode":"e61138d3be34e910","toSide":"top"},
+		{"id":"67e94a07996737d4","fromNode":"4edc57606f8ad2df","fromSide":"bottom","toNode":"78b48024cbcacb26","toSide":"top"},
+		{"id":"13ef841e1dc5f06d","fromNode":"42440f64a1bb498a","fromSide":"bottom","toNode":"84acf0f32dd2de34","toSide":"top"},
+		{"id":"653957c1ce17d538","fromNode":"4edc57606f8ad2df","fromSide":"bottom","toNode":"42440f64a1bb498a","toSide":"top"},
+		{"id":"fc44dece2774552a","fromNode":"d1d8ba3e15696211","fromSide":"bottom","toNode":"cf9645aca13c125d","toSide":"top"},
+		{"id":"85b0c160540e9284","fromNode":"4edc57606f8ad2df","fromSide":"bottom","toNode":"d1d8ba3e15696211","toSide":"top"},
+		{"id":"c6ff3facb6c5f518","fromNode":"4edc57606f8ad2df","fromSide":"bottom","toNode":"3a9c313503096463","toSide":"top"},
+		{"id":"6c2701018cd464fc","fromNode":"4edc57606f8ad2df","fromSide":"bottom","toNode":"f75316a8f000d4e2","toSide":"top"},
+		{"id":"d29bc565dfecc12a","fromNode":"4edc57606f8ad2df","fromSide":"bottom","toNode":"353ce70a244152f1","toSide":"top"}
+	]
+}

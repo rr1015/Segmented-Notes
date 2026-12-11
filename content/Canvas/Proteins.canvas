@@ -1,0 +1,43 @@
+{
+	"nodes":[
+		{"id":"d5ed33cb9454fe6a","x":6380,"y":-194,"width":3680,"height":4649,"type":"group","label":"Untitled group"},
+		{"id":"b09a8397204a85d7","x":10320,"y":-194,"width":2448,"height":1378,"color":"3","type":"group","label":"Untitled group"},
+		{"id":"4866ee5c2f5e50ea","x":520,"y":-174,"width":960,"height":944,"type":"file","file":"Protein Structure.md"},
+		{"id":"068cf65606271180","x":1733,"y":-174,"width":400,"height":74,"type":"file","file":"Protein Classification.md"},
+		{"id":"5ff4b37fe200f743","x":1540,"y":20,"width":787,"height":440,"type":"file","file":"Simple Proteins.md"},
+		{"id":"9a5d59d18fb288f4","x":2420,"y":-174,"width":744,"height":1323,"type":"file","file":"Protein Catabolism and Nitrogen Balance.md"},
+		{"id":"3391cd1a8d6d8636","x":3220,"y":-174,"width":800,"height":1618,"type":"file","file":"Selected Significant Plasma Proteins.md"},
+		{"id":"39b2c47df8d5a4c9","x":4060,"y":-174,"width":1380,"height":1744,"type":"file","file":"Other Proteins of Importance.md"},
+		{"id":"b64c6f02db944e54","x":5500,"y":-174,"width":793,"height":1116,"type":"file","file":"Total Protein, Albumin, Globulin, AG Ratio.md"},
+		{"id":"cdfa03ccf2963d15","x":-80,"y":-174,"width":532,"height":1065,"type":"file","file":"Functions of Proteins.md"},
+		{"id":"1c4520e37ab75625","x":6400,"y":1012,"width":1239,"height":1464,"type":"file","file":"Components of Protein Electrophoresis.md"},
+		{"id":"38afd430eacbe135","x":7760,"y":2119,"width":2280,"height":2316,"type":"file","file":"Abnormal SPE Patterns.md"},
+		{"id":"ea4334292bf3af73","x":8471,"y":1012,"width":858,"height":874,"type":"file","file":"Normal Serum Protein Electrophoresis Patterns.md"},
+		{"id":"6aec242ec2489e7b","x":7639,"y":-174,"width":674,"height":810,"color":"3","type":"file","file":"Protein Electrophoresis.md"},
+		{"id":"0b57e3ea12ad1f25","x":10340,"y":186,"width":368,"height":408,"type":"file","file":"Biuret Method.md"},
+		{"id":"2f792bad4a93b333","x":10748,"y":186,"width":392,"height":354,"type":"file","file":"Kjeldahl Method.md"},
+		{"id":"0290ac2c36eac5c2","x":11188,"y":186,"width":560,"height":529,"type":"file","file":"Direct Optical Method.md"},
+		{"id":"46342bf7334bd392","x":11215,"y":-174,"width":506,"height":83,"type":"file","file":"Protein Determination Methods.md"},
+		{"id":"383beda45bf4a84b","x":11788,"y":186,"width":960,"height":978,"type":"file","file":"Dye-Binding Techniques.md"},
+		{"id":"ebd87047150935fd","x":3354,"y":-2560,"width":532,"height":1010,"type":"file","file":"Proteins.md"}
+	],
+	"edges":[
+		{"id":"350bca18f67b9ba2","fromNode":"068cf65606271180","fromSide":"bottom","toNode":"5ff4b37fe200f743","toSide":"top"},
+		{"id":"28b9ad99abc5e8f1","fromNode":"6aec242ec2489e7b","fromSide":"bottom","toNode":"1c4520e37ab75625","toSide":"top"},
+		{"id":"cf00c7a15c0f37ee","fromNode":"ea4334292bf3af73","fromSide":"bottom","toNode":"38afd430eacbe135","toSide":"top"},
+		{"id":"2699b3c70f770e8b","fromNode":"46342bf7334bd392","fromSide":"bottom","toNode":"0b57e3ea12ad1f25","toSide":"top"},
+		{"id":"815f77f89db7c520","fromNode":"46342bf7334bd392","fromSide":"bottom","toNode":"2f792bad4a93b333","toSide":"top"},
+		{"id":"e1cba3d7bd99ee61","fromNode":"46342bf7334bd392","fromSide":"bottom","toNode":"0290ac2c36eac5c2","toSide":"top"},
+		{"id":"094f9ddc34d054ca","fromNode":"46342bf7334bd392","fromSide":"bottom","toNode":"383beda45bf4a84b","toSide":"top"},
+		{"id":"bcef21b785e157e6","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"cdfa03ccf2963d15","toSide":"top"},
+		{"id":"be70132c0e78fff5","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"4866ee5c2f5e50ea","toSide":"top"},
+		{"id":"8894919a4f3bde0c","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"068cf65606271180","toSide":"top"},
+		{"id":"ee1ef37d125543df","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"9a5d59d18fb288f4","toSide":"top"},
+		{"id":"30bee98cb2d2c323","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"3391cd1a8d6d8636","toSide":"top"},
+		{"id":"586b319161a819e8","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"39b2c47df8d5a4c9","toSide":"top"},
+		{"id":"22a0e7f4de933689","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"b64c6f02db944e54","toSide":"top"},
+		{"id":"a34eeb14881a584e","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"6aec242ec2489e7b","toSide":"top"},
+		{"id":"9edd02ce33b1d769","fromNode":"ebd87047150935fd","fromSide":"bottom","toNode":"46342bf7334bd392","toSide":"top"},
+		{"id":"a8cdc66d5fc00fe0","fromNode":"6aec242ec2489e7b","fromSide":"bottom","toNode":"ea4334292bf3af73","toSide":"top"}
+	]
+}

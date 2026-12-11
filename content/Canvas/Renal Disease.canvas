@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"e09948e5eeda2179","type":"group","x":800,"y":180,"width":2320,"height":1580,"label":"Untitled group"},
+		{"id":"aa48cabead576cee","type":"group","x":-920,"y":180,"width":1640,"height":2214,"label":"Untitled group"},
+		{"id":"47aae0d5bfc1ff6a","type":"file","file":"Glomerular Disorders.md","x":-300,"y":200,"width":400,"height":400},
+		{"id":"a40f0e8bc22acbbe","type":"file","file":"Clinical Information and Laboratory Testing of Glomerular Disorders.md","x":-900,"y":800,"width":1600,"height":1574},
+		{"id":"709a02892dd02b97","type":"file","file":"Tubular Disorders.md","x":1766,"y":240,"width":430,"height":169},
+		{"id":"f60ce74499b0243f","type":"file","file":"Clinical Information and Laboratory Testing of Tubular Disorders.md","x":820,"y":789,"width":1161,"height":798},
+		{"id":"d90ec4d49ba38ee1","type":"file","file":"Proximal and Distal Tubular Dysfunctions.md","x":2080,"y":800,"width":941,"height":932},
+		{"id":"11afcd9b79425851","type":"file","file":"Clinical Information and Laboratory Testing of Interstitial Disorders.md","x":3240,"y":877,"width":819,"height":799},
+		{"id":"2eb3bab1fbee39b8","type":"file","file":"Interstitial Disorders.md","x":3432,"y":205,"width":436,"height":240},
+		{"id":"cd2a4b9dbdcb7c56","type":"file","file":"Renal Disease.md","x":1858,"y":-720,"width":246,"height":78},
+		{"id":"df84ed92981dd290","type":"file","file":"Renal Failure.md","x":4160,"y":147,"width":580,"height":505},
+		{"id":"d683bd629dceebf7","type":"file","file":"Renal Calculi.md","x":4780,"y":147,"width":920,"height":1130},
+		{"id":"5d0c1a5a9beb0bc1","type":"file","file":"Renal Calculi Composition.md","x":4951,"y":1442,"width":578,"height":892}
+	],
+	"edges":[
+		{"id":"0ad658134ec6efc2","fromNode":"47aae0d5bfc1ff6a","fromSide":"bottom","toNode":"a40f0e8bc22acbbe","toSide":"top"},
+		{"id":"4b41400c4c63ee07","fromNode":"709a02892dd02b97","fromSide":"bottom","toNode":"f60ce74499b0243f","toSide":"top"},
+		{"id":"bd841f12f20892d6","fromNode":"2eb3bab1fbee39b8","fromSide":"bottom","toNode":"11afcd9b79425851","toSide":"top"},
+		{"id":"f6bb7a543f232ef6","fromNode":"709a02892dd02b97","fromSide":"bottom","toNode":"d90ec4d49ba38ee1","toSide":"top"},
+		{"id":"b4333dc15f0522aa","fromNode":"d683bd629dceebf7","fromSide":"bottom","toNode":"5d0c1a5a9beb0bc1","toSide":"top"},
+		{"id":"38cb63bb9b2e0c98","fromNode":"cd2a4b9dbdcb7c56","fromSide":"bottom","toNode":"47aae0d5bfc1ff6a","toSide":"top"},
+		{"id":"ecab1c34b9269c54","fromNode":"cd2a4b9dbdcb7c56","fromSide":"bottom","toNode":"709a02892dd02b97","toSide":"top"},
+		{"id":"b76e8430a1546219","fromNode":"cd2a4b9dbdcb7c56","fromSide":"bottom","toNode":"2eb3bab1fbee39b8","toSide":"top"},
+		{"id":"3ce26438648a10fe","fromNode":"cd2a4b9dbdcb7c56","fromSide":"bottom","toNode":"df84ed92981dd290","toSide":"top"},
+		{"id":"c3b9568a9e3adb3c","fromNode":"cd2a4b9dbdcb7c56","fromSide":"bottom","toNode":"d683bd629dceebf7","toSide":"top"}
+	]
+}

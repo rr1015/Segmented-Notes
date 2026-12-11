@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"Microorganisms.md","type":"file","file":"Subjects/Microbiology/Microorganisms.md","x":360,"y":1200,"width":420,"height":381},
+		{"id":"Prokaryotic vs Eukaryotic Cells.md","type":"file","file":"Subjects/Microbiology/Prokaryotic vs Eukaryotic Cells.md","x":820,"y":1200,"width":700,"height":1110},
+		{"id":"Viruses - Viroids - Prions.md","type":"file","file":"Subjects/Microbiology/Viruses - Viroids - Prions.md","x":1560,"y":1200,"width":820,"height":692},
+		{"id":"General Properties of Microorganisms.md","type":"file","file":"Subjects/Microbiology/General Properties of Microorganisms.md","x":920,"y":840,"width":500,"height":100}
+	],
+	"edges":[
+		{"id":"f8705afa058f6cc8","fromNode":"General Properties of Microorganisms.md","fromSide":"bottom","toNode":"Microorganisms.md","toSide":"top"},
+		{"id":"3d34a132fa5f0055","fromNode":"General Properties of Microorganisms.md","fromSide":"bottom","toNode":"Prokaryotic vs Eukaryotic Cells.md","toSide":"top"},
+		{"id":"2ed5ae2187e47cd8","fromNode":"General Properties of Microorganisms.md","fromSide":"bottom","toNode":"Viruses - Viroids - Prions.md","toSide":"top"}
+	]
+}

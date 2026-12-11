@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"af34ad62d78d21c7","type":"group","border":"cs-border-none","x":-500,"y":-160,"width":1700,"height":840,"color":"5","label":"RMT MARCH 2024"},
+		{"id":"b1c1c631a9730167","type":"group","x":-560,"y":720,"width":1803,"height":302,"label":"Untitled group"},
+		{"id":"009a68cbc0262564","type":"file","file":"March 2024 MTLE Notes.md","x":-460,"y":-120,"width":1620,"height":500},
+		{"id":"0e13ad9605e96da8","type":"file","file":"Canvas/Hematology.canvas","x":60,"y":740,"width":266,"height":262,"color":"#ff0000"},
+		{"id":"cc3feb4808d930cd","type":"file","file":"Canvas/Clinical Microscopy.canvas","x":360,"y":740,"width":266,"height":262,"color":"3"},
+		{"id":"55f0118ebd9061d9","type":"file","file":"Canvas/Clinical Chemistry.canvas","x":665,"y":740,"width":266,"height":262},
+		{"id":"1c162fad0f0577e1","type":"file","file":"Canvas/Microbiology.canvas","x":963,"y":740,"width":260,"height":260},
+		{"id":"913d2ea92059d1a3","type":"file","file":"Canvas/Immunoserology.canvas","x":-540,"y":740,"width":266,"height":262,"color":"1"},
+		{"id":"6f4aa893eeccf22f","type":"file","file":"Canvas/Blood Bank.canvas","x":-240,"y":740,"width":266,"height":262,"color":"#ff0000"},
+		{"id":"2d8aa1868bcd09de","type":"text","text":"---\ncssclasses: header-timer\n---\n\n```widgets\ntype: countdown\ndate: 2024-03-21 00:00:00\nto: RMT March 2024\n```","x":-5,"y":420,"width":710,"height":220,"color":"1"}
+	],
+	"edges":[],
+	"metadata":{}
+}

@@ -1,0 +1,37 @@
+{
+	"nodes":[
+		{"id":"266f20882af3cd6e","type":"group","x":1641,"y":-180,"width":3199,"height":1244,"label":"Untitled group"},
+		{"id":"db62d92c78bbffae","type":"group","x":2260,"y":140,"width":1360,"height":904,"label":"Untitled group"},
+		{"id":"8c08533c5fbd5d5c","type":"group","x":-320,"y":-80,"width":880,"height":739,"label":"Untitled group"},
+		{"id":"7248b04416062cae","type":"file","file":"Autologous Transfusion.md","subpath":"#^8c0b4d","x":1661,"y":144,"width":495,"height":636},
+		{"id":"e25b1d4b3b23e9ed","type":"file","file":"Allogenic Transfusion.md","x":-300,"y":-60,"width":400,"height":69},
+		{"id":"fb27b1ac904a1b7c","type":"text","text":"![[Autologous Transfusion#^cm4gns]]","x":-300,"y":42,"width":400,"height":158},
+		{"id":"b51d7a04f6a0f123","type":"file","file":"Direct Transfusion.md","x":-300,"y":240,"width":400,"height":169},
+		{"id":"ed3738c4fab04683","type":"file","file":"Indirect Transfusion.md","x":-300,"y":440,"width":400,"height":199},
+		{"id":"24c83b2d421357b5","type":"file","file":"Exchange Transfusion.md","x":140,"y":-60,"width":400,"height":294},
+		{"id":"04cdbd4f6896ecb9","type":"file","file":"Intrauterine Transfusion.md","x":140,"y":271,"width":400,"height":169},
+		{"id":"84e4bf74794a2ac7","type":"file","file":"Types of Transfusion.md","x":-40,"y":-220,"width":336,"height":59},
+		{"id":"76bac46fd1a13f23","type":"file","file":"Infusion of Blood Components.md","x":800,"y":-157,"width":660,"height":2097},
+		{"id":"2916074ef9fe9e50","type":"file","file":"Transfusion.md","x":1339,"y":-520,"width":242,"height":68},
+		{"id":"dcf4eaa3ce6eb309","type":"file","file":"Therapeutic Bleeding.md","x":3560,"y":160,"width":399,"height":471},
+		{"id":"b86c377cd9999726","type":"file","file":"Hemapheresis or Apheresis blood collection.md","x":2595,"y":160,"width":652,"height":75},
+		{"id":"3500a43207b91573","type":"file","file":"Methods (Hemapheresis of Apheresis Blood Collection).md","x":2280,"y":400,"width":680,"height":624},
+		{"id":"4115e46d447e0c02","type":"file","file":"Massive Blood Transfusion.md","x":4000,"y":160,"width":375,"height":424},
+		{"id":"97ac28ba9d8d9a64","type":"file","file":"Special Categories.md","x":2921,"y":-160,"width":400,"height":82},
+		{"id":"29ef12cae8c7ccc5","type":"file","file":"Emergency Transfusion.md","x":4420,"y":160,"width":400,"height":400},
+		{"id":"3d12af95e0b3edf0","type":"file","file":"Frequency of Donation (Hemapheresis of Apheresis Blood Collection).md","x":2987,"y":396,"width":520,"height":400}
+	],
+	"edges":[
+		{"id":"67dff0efec94e5b3","fromNode":"2916074ef9fe9e50","fromSide":"bottom","toNode":"84e4bf74794a2ac7","toSide":"top"},
+		{"id":"e436141e551096b3","fromNode":"84e4bf74794a2ac7","fromSide":"bottom","toNode":"8c08533c5fbd5d5c","toSide":"top"},
+		{"id":"77bf48d6670c7cc5","fromNode":"b86c377cd9999726","fromSide":"bottom","toNode":"3500a43207b91573","toSide":"top"},
+		{"id":"a525dcfba501b676","fromNode":"b86c377cd9999726","fromSide":"bottom","toNode":"3d12af95e0b3edf0","toSide":"top"},
+		{"id":"3002f039c47628fe","fromNode":"97ac28ba9d8d9a64","fromSide":"bottom","toNode":"7248b04416062cae","toSide":"top"},
+		{"id":"cca35c0941cf5e90","fromNode":"97ac28ba9d8d9a64","fromSide":"bottom","toNode":"b86c377cd9999726","toSide":"top"},
+		{"id":"ca4489e0c903effd","fromNode":"97ac28ba9d8d9a64","fromSide":"bottom","toNode":"dcf4eaa3ce6eb309","toSide":"top"},
+		{"id":"24bca82382787918","fromNode":"97ac28ba9d8d9a64","fromSide":"bottom","toNode":"4115e46d447e0c02","toSide":"top"},
+		{"id":"eda62ffbcacb4166","fromNode":"97ac28ba9d8d9a64","fromSide":"bottom","toNode":"29ef12cae8c7ccc5","toSide":"top"},
+		{"id":"5131b59b950bd61c","fromNode":"2916074ef9fe9e50","fromSide":"bottom","toNode":"76bac46fd1a13f23","toSide":"top"},
+		{"id":"1a10f2466a10f077","fromNode":"2916074ef9fe9e50","fromSide":"bottom","toNode":"97ac28ba9d8d9a64","toSide":"top"}
+	]
+}

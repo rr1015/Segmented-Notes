@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"823f3a7d478b12d6","x":3320,"y":920,"width":2660,"height":1667,"type":"group","label":"Untitled group"},
+		{"id":"6b1a4cd94cc46617","x":-271,"y":929,"width":1131,"height":587,"type":"file","file":"Buffer Systems.md"},
+		{"id":"7462a0643d8832b6","x":-191,"y":1640,"width":972,"height":727,"type":"file","file":"Regulation of Blood pH.md"},
+		{"id":"fb267a64f6d1ad41","x":920,"y":929,"width":724,"height":365,"type":"file","file":"Henderson-Hasselbach Equation.md"},
+		{"id":"39f9b52b0411bb2f","x":1680,"y":929,"width":980,"height":731,"type":"file","file":"Acid-Base Disorders.md"},
+		{"id":"f4e5da5e4d759ba5","x":2700,"y":929,"width":560,"height":1230,"type":"file","file":"Identifying Acid-Base Disorders.md"},
+		{"id":"280313bb1c8f685d","x":2640,"y":2280,"width":680,"height":380,"type":"file","file":"Normal Values (Acid-Base Disorders).md"},
+		{"id":"2891198905b9cb89","x":3340,"y":1920,"width":791,"height":610,"type":"file","file":"Electrodes for Blood Gas Analysis.md"},
+		{"id":"c5a1be209686b985","x":4160,"y":1920,"width":900,"height":647,"type":"file","file":"Errors in Blood Gas Analysis.md"},
+		{"id":"3f0fae8b42b6cbc4","x":5100,"y":1920,"width":860,"height":406,"type":"file","file":"Associated Results (Blood Gas Analysis).md"},
+		{"id":"b14ca346c3f0b7fe","x":4386,"y":940,"width":448,"height":726,"type":"file","file":"Sample Collection for Blood Gas Analysis.md"},
+		{"id":"fc56cee95a5fcc86","x":1713,"y":-160,"width":914,"height":558,"type":"file","file":"Acid-Base Balance.md"}
+	],
+	"edges":[
+		{"id":"8ca83b37fc9e9b6d","fromNode":"6b1a4cd94cc46617","fromSide":"bottom","toNode":"7462a0643d8832b6","toSide":"top"},
+		{"id":"2ff2d5cba8d0bd5d","fromNode":"f4e5da5e4d759ba5","fromSide":"bottom","toNode":"280313bb1c8f685d","toSide":"top"},
+		{"id":"e340bd9314117771","fromNode":"b14ca346c3f0b7fe","fromSide":"bottom","toNode":"2891198905b9cb89","toSide":"top"},
+		{"id":"dfa612593dd24869","fromNode":"b14ca346c3f0b7fe","fromSide":"bottom","toNode":"c5a1be209686b985","toSide":"top"},
+		{"id":"2b8bc9d540afe9f2","fromNode":"b14ca346c3f0b7fe","fromSide":"bottom","toNode":"3f0fae8b42b6cbc4","toSide":"top"},
+		{"id":"ce928b54e26089ec","fromNode":"fc56cee95a5fcc86","fromSide":"bottom","toNode":"6b1a4cd94cc46617","toSide":"top"},
+		{"id":"87b9733070b37467","fromNode":"fc56cee95a5fcc86","fromSide":"bottom","toNode":"fb267a64f6d1ad41","toSide":"top"},
+		{"id":"6141e729913811cd","fromNode":"fc56cee95a5fcc86","fromSide":"bottom","toNode":"39f9b52b0411bb2f","toSide":"top"},
+		{"id":"0d700641ec3f6e1d","fromNode":"fc56cee95a5fcc86","fromSide":"bottom","toNode":"f4e5da5e4d759ba5","toSide":"top"},
+		{"id":"c8cd03c422719cdb","fromNode":"fc56cee95a5fcc86","fromSide":"bottom","toNode":"b14ca346c3f0b7fe","toSide":"top"}
+	]
+}

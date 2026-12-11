@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "e2397db41038ad14",
+      "type": "file",
+      "file": "Trace Elements.md",
+      "x": -227,
+      "y": -33,
+      "width": 987,
+      "height": 1608
+    },
+    {
+      "id": "d6014c42eb1b588f",
+      "type": "file",
+      "file": "Fat Soluble Vitamins.md",
+      "x": 800,
+      "y": -33,
+      "width": 680,
+      "height": 772
+    },
+    {
+      "id": "d68580c7e9cee562",
+      "type": "file",
+      "file": "Water Soluble Vitamins.md",
+      "x": 1520,
+      "y": -33,
+      "width": 980,
+      "height": 1296
+    },
+    {
+      "id": "a2b134a524894e38",
+      "type": "file",
+      "file": "Trace Elements and Vitamins.md",
+      "x": 940,
+      "y": -480,
+      "width": 400,
+      "height": 95
+    }
+  ],
+  "edges": [
+    {
+      "id": "e5f92957f397382d",
+      "fromNode": "a2b134a524894e38",
+      "fromSide": "bottom",
+      "toNode": "e2397db41038ad14",
+      "toSide": "top"
+    },
+    {
+      "id": "35ab52756574eb9a",
+      "fromNode": "a2b134a524894e38",
+      "fromSide": "bottom",
+      "toNode": "d6014c42eb1b588f",
+      "toSide": "top"
+    },
+    {
+      "id": "9735b079479f57b9",
+      "fromNode": "a2b134a524894e38",
+      "fromSide": "bottom",
+      "toNode": "d68580c7e9cee562",
+      "toSide": "top"
+    }
+  ]
+}

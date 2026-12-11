@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"dd7435f4ef5b36f8","type":"group","x":2000,"y":240,"width":2680,"height":1480,"label":"Untitled group"},
+		{"id":"f2b42935ea2a17c3","type":"group","x":3789,"y":629,"width":820,"height":1022,"label":"Untitled group"},
+		{"id":"39fc236324ba7ccf","type":"file","file":"Advantages and Disadvantages of Automation.md","x":-440,"y":280,"width":780,"height":373},
+		{"id":"01125ded97ee14ad","type":"file","file":"Steps in Automated Analysis.md","x":380,"y":280,"width":720,"height":639},
+		{"id":"13ad4cd840324826","type":"file","file":"Automation Terminologies.md","x":1140,"y":280,"width":784,"height":475},
+		{"id":"b4353661bf983f6e","type":"file","file":"Thin-Film Analyzers (Dry Slide Technology).md","x":3937,"y":649,"width":524,"height":316},
+		{"id":"ddc3e72e3e7ba3aa","type":"file","file":"Layers in Thin-Film Analyzers.md","x":3809,"y":1049,"width":780,"height":582},
+		{"id":"2ebb4e8448d23a0a","type":"file","file":"Continuous Flow Analyzers.md","x":2020,"y":617,"width":565,"height":309},
+		{"id":"027403b660b13ca9","type":"file","file":"Centrifugal Analyzers.md","x":3170,"y":617,"width":599,"height":305},
+		{"id":"7b68d3d284071802","type":"file","file":"Automation.md","x":1356,"y":-320,"width":353,"height":143},
+		{"id":"ceeccabd4e8e4d47","type":"file","file":"Discrete Analyzers.md","x":2630,"y":617,"width":500,"height":298},
+		{"id":"f419b0f1ec941819","type":"file","file":"Basic Approaches in Automation.md","x":2975,"y":280,"width":495,"height":77},
+		{"id":"8631e1b0e744e981","type":"file","file":"Laboratory Automation and Information Systems.md","x":3040,"y":-960,"width":730,"height":87},
+		{"id":"f0520002066d943c","type":"file","file":"Functions and Components of LIS.md","x":4960,"y":-13,"width":740,"height":293},
+		{"id":"9e6f5a88c02a9036","type":"file","file":"Laboratory Information System.md","x":5111,"y":-260,"width":438,"height":129}
+	],
+	"edges":[
+		{"id":"5ce6d48d987af1b7","fromNode":"f419b0f1ec941819","fromSide":"bottom","toNode":"2ebb4e8448d23a0a","toSide":"top"},
+		{"id":"cd41a03bd8c1ee7a","fromNode":"b4353661bf983f6e","fromSide":"bottom","toNode":"ddc3e72e3e7ba3aa","toSide":"top"},
+		{"id":"c1992c01bad2faa5","fromNode":"9e6f5a88c02a9036","fromSide":"bottom","toNode":"f0520002066d943c","toSide":"top"},
+		{"id":"94c115b4a4097474","fromNode":"f419b0f1ec941819","fromSide":"bottom","toNode":"ceeccabd4e8e4d47","toSide":"top"},
+		{"id":"aabdcd895badc585","fromNode":"f419b0f1ec941819","fromSide":"bottom","toNode":"027403b660b13ca9","toSide":"top"},
+		{"id":"6e76bb2ba7c992ee","fromNode":"f419b0f1ec941819","fromSide":"bottom","toNode":"b4353661bf983f6e","toSide":"top"},
+		{"id":"dd3bfd067b6b37e3","fromNode":"7b68d3d284071802","fromSide":"bottom","toNode":"39fc236324ba7ccf","toSide":"top"},
+		{"id":"e93cc819625698e0","fromNode":"7b68d3d284071802","fromSide":"bottom","toNode":"01125ded97ee14ad","toSide":"top"},
+		{"id":"b10e3d4cf8258f25","fromNode":"7b68d3d284071802","fromSide":"bottom","toNode":"13ad4cd840324826","toSide":"top"},
+		{"id":"c57ae374fddd0ca8","fromNode":"7b68d3d284071802","fromSide":"bottom","toNode":"f419b0f1ec941819","toSide":"top"},
+		{"id":"4e1025b4f293c0e1","fromNode":"8631e1b0e744e981","fromSide":"bottom","toNode":"7b68d3d284071802","toSide":"top"},
+		{"id":"6800833a778332ff","fromNode":"8631e1b0e744e981","fromSide":"bottom","toNode":"9e6f5a88c02a9036","toSide":"top"}
+	]
+}

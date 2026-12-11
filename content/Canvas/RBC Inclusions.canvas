@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"217cbd20597e6225","type":"group","x":4760,"y":40,"width":1066,"height":720,"label":"Untitled group"},
+		{"id":"01a2d53098c63348","type":"file","file":"Nucleated RBCs.md","x":-224,"y":26,"width":504,"height":494},
+		{"id":"2dfbde6f9313d7b5","type":"file","file":"Howell-Jolly Bodies.md","x":320,"y":26,"width":557,"height":442},
+		{"id":"07102f536fce04d2","type":"file","file":"Basophilic Stipplings.md","x":920,"y":26,"width":460,"height":445},
+		{"id":"c44199228f4bdea2","type":"file","file":"Pappenheimer Bodies.md","x":1420,"y":26,"width":558,"height":461},
+		{"id":"d28616a450719631","type":"file","file":"Cabot rings.md","x":2020,"y":26,"width":561,"height":310},
+		{"id":"b035054edb4ee713","type":"file","file":"Hemoglobin C crystals.md","x":2620,"y":26,"width":437,"height":215},
+		{"id":"f9e84ca7e62fa75b","type":"file","file":"Hemoglobin SC crystals.md","x":3100,"y":26,"width":540,"height":215},
+		{"id":"f3d0696defc3a44c","type":"file","file":"Heinz bodies.md","x":3680,"y":26,"width":519,"height":391},
+		{"id":"7086eee17aa89799","type":"file","file":"Malarial Parasites.md","x":4240,"y":26,"width":461,"height":140},
+		{"id":"1ebe01f6ae3954e1","type":"file","file":"RBC Inclusions.md","x":2705,"y":-420,"width":267,"height":81},
+		{"id":"a7c0e4bdbea000dd","type":"file","file":"Abnormal RBC Distribution.md","x":5086,"y":60,"width":444,"height":85},
+		{"id":"9234d203ab8a482f","type":"file","file":"Rouleaux.md","x":4780,"y":285,"width":506,"height":448},
+		{"id":"54f09195f38958b1","type":"file","file":"Agglutination.md","x":5326,"y":285,"width":480,"height":415}
+	],
+	"edges":[
+		{"id":"ed7cd7962fbeb2ad","fromNode":"a7c0e4bdbea000dd","fromSide":"bottom","toNode":"9234d203ab8a482f","toSide":"top"},
+		{"id":"3c2b4d8a3f33b102","fromNode":"a7c0e4bdbea000dd","fromSide":"bottom","toNode":"54f09195f38958b1","toSide":"top"},
+		{"id":"c1826625851a4296","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"01a2d53098c63348","toSide":"top"},
+		{"id":"a2b3ccc51e7636cf","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"2dfbde6f9313d7b5","toSide":"top"},
+		{"id":"bc6be5f98b6ad396","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"07102f536fce04d2","toSide":"top"},
+		{"id":"e75afa6b80105c2c","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"c44199228f4bdea2","toSide":"top"},
+		{"id":"2ac253c818c88b76","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"d28616a450719631","toSide":"top"},
+		{"id":"579e39d1ed757a59","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"b035054edb4ee713","toSide":"top"},
+		{"id":"852c3e34dc4be676","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"f9e84ca7e62fa75b","toSide":"top"},
+		{"id":"d7030bada099940f","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"f3d0696defc3a44c","toSide":"top"},
+		{"id":"437dbc0b91a67089","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"7086eee17aa89799","toSide":"top"},
+		{"id":"bd32eddc8c1dc3bc","fromNode":"1ebe01f6ae3954e1","fromSide":"bottom","toNode":"a7c0e4bdbea000dd","toSide":"top"}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"nodes":[
+		{"id":"ace01212f69658fa","type":"group","x":2000,"y":640,"width":3171,"height":2231,"label":"Untitled group"},
+		{"id":"b033753c2b30a40c","type":"group","x":890,"y":640,"width":965,"height":1031,"label":"Untitled group"},
+		{"id":"32e01993e37672db","type":"group","x":3460,"y":900,"width":1711,"height":1971,"label":"Untitled group"},
+		{"id":"f81ab53ba6256cda","type":"file","file":"Intrauterine Transfusion.md","subpath":"#HDN Management","x":2020,"y":920,"width":480,"height":420},
+		{"id":"bdfd69d45555734f","type":"file","file":"Exchange Transfusion.md","subpath":"#HDN Management","x":2540,"y":920,"width":439,"height":677},
+		{"id":"bc25ca27020edb4d","type":"file","file":"Phototherapy.md","x":3020,"y":920,"width":400,"height":210},
+		{"id":"463071e3a8967162","type":"file","file":"Management (HDN).md","x":3059,"y":660,"width":323,"height":61},
+		{"id":"688c805e3966fb12","type":"file","file":"Work-up (Prenatal Evaluation).md","x":3480,"y":1190,"width":366,"height":215},
+		{"id":"bd18fce909b1cca4","type":"file","file":"Work-up (Postpartum Evaluation).md","x":3900,"y":1190,"width":600,"height":820},
+		{"id":"75f02dcc5467cd8e","type":"file","file":"Rh Immune Globulin (RhIg) or Rhogam.md","x":3923,"y":920,"width":555,"height":80},
+		{"id":"6426f83d8b49a4fc","type":"file","file":"Indication (Rhogam).md","x":4540,"y":1190,"width":611,"height":1661},
+		{"id":"64e8d86bec861987","type":"file","file":"Hemolytic Disease of the Newborn.md","x":1495,"y":-160,"width":680,"height":535},
+		{"id":"2fd670e21e01cc96","type":"file","file":"Serologic Testing (HDN).md","x":910,"y":869,"width":400,"height":300},
+		{"id":"de5e5b954eaf4b40","type":"file","file":"Clinical Testing(HDN).md","x":1340,"y":869,"width":495,"height":782},
+		{"id":"a70010df0e86aafc","type":"file","file":"Laboratory Investigation.md","x":1132,"y":660,"width":417,"height":76},
+		{"id":"e380b7006ebc1668","type":"file","file":"Antibodies Identified in Prenatal Specimens Causing of HDFN.md","x":80,"y":660,"width":640,"height":1700}
+	],
+	"edges":[
+		{"id":"6dd19235b1fe3b9e","fromNode":"a70010df0e86aafc","fromSide":"bottom","toNode":"2fd670e21e01cc96","toSide":"top"},
+		{"id":"9586a47669a84219","fromNode":"a70010df0e86aafc","fromSide":"bottom","toNode":"de5e5b954eaf4b40","toSide":"top"},
+		{"id":"7b8569326dc3007a","fromNode":"75f02dcc5467cd8e","fromSide":"bottom","toNode":"688c805e3966fb12","toSide":"top"},
+		{"id":"0a5004b73a5f4fe0","fromNode":"75f02dcc5467cd8e","fromSide":"bottom","toNode":"bd18fce909b1cca4","toSide":"top"},
+		{"id":"398a3568ea8085ed","fromNode":"75f02dcc5467cd8e","fromSide":"bottom","toNode":"6426f83d8b49a4fc","toSide":"top"},
+		{"id":"2147440dbb4bcfd0","fromNode":"463071e3a8967162","fromSide":"bottom","toNode":"f81ab53ba6256cda","toSide":"top"},
+		{"id":"907dc155c80bdf6f","fromNode":"463071e3a8967162","fromSide":"bottom","toNode":"bdfd69d45555734f","toSide":"top"},
+		{"id":"b0a56e0b146d484c","fromNode":"463071e3a8967162","fromSide":"bottom","toNode":"bc25ca27020edb4d","toSide":"top"},
+		{"id":"6a9ee6f7fb63bab9","fromNode":"463071e3a8967162","fromSide":"bottom","toNode":"75f02dcc5467cd8e","toSide":"top"},
+		{"id":"3553e2233711bf71","fromNode":"64e8d86bec861987","fromSide":"bottom","toNode":"e380b7006ebc1668","toSide":"top"},
+		{"id":"1c23473c66c6ac22","fromNode":"64e8d86bec861987","fromSide":"bottom","toNode":"b033753c2b30a40c","toSide":"top"},
+		{"id":"96c109ccd7da642d","fromNode":"64e8d86bec861987","fromSide":"bottom","toNode":"463071e3a8967162","toSide":"top"}
+	]
+}

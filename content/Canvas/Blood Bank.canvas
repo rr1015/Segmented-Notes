@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"f46fdd20bcb867e0","type":"group","x":-480,"y":-480,"width":2760,"height":1560,"color":"2","label":"Untitled group"},
+		{"id":"27c82d3263d28c00","type":"file","file":"Canvas/Introduction - Blood Banking.canvas","x":-400,"y":-360,"width":400,"height":400},
+		{"id":"cdc0c5a40058ec58","type":"file","file":"Canvas/ABO Blood Group System.canvas","x":40,"y":-360,"width":400,"height":400},
+		{"id":"817ff86d147f4566","type":"file","file":"Canvas/Blood Donor Selection and Processing.canvas","x":-400,"y":120,"width":400,"height":400},
+		{"id":"8d7b9d07d6ca688f","type":"file","file":"Canvas/Blood Bank Techniques and Procedures.canvas","x":-400,"y":600,"width":400,"height":400},
+		{"id":"d037c4f83cce5556","type":"file","file":"Canvas/Transfusion Reactions.canvas","x":1360,"y":120,"width":400,"height":400},
+		{"id":"7ad005a9f8bb713e","type":"file","file":"Canvas/Minor Blood Groups.canvas","x":1360,"y":-360,"width":400,"height":400},
+		{"id":"b15c8dc55d91876d","type":"file","file":"Canvas/Quality MAnagement.canvas","x":1360,"y":600,"width":400,"height":400},
+		{"id":"9c151fcbd508f27d","type":"file","file":"Canvas/Miscellaneous Antigens.canvas","x":1800,"y":-360,"width":400,"height":400},
+		{"id":"fe0c99885468e7a6","type":"file","file":"Canvas/Transfusion Trransmitted Infections.canvas","x":1800,"y":120,"width":400,"height":400},
+		{"id":"50f025db182afbd8","type":"file","file":"Canvas/Transfusion.canvas","x":920,"y":120,"width":400,"height":400},
+		{"id":"25f105146a352bab","type":"file","file":"Canvas/Component Preparation.canvas","x":40,"y":120,"width":400,"height":400},
+		{"id":"ec84736cac5fdd1c","type":"file","file":"Canvas/Hemolytic Disease of the Newborn.canvas","x":40,"y":600,"width":400,"height":400},
+		{"id":"e810462ac663537c","type":"file","file":"Canvas/Rh Blood Group System.canvas","x":480,"y":-360,"width":400,"height":400},
+		{"id":"dce5f45c73cae670","type":"file","file":"Canvas/Common Blood Groups.canvas","x":920,"y":-360,"width":400,"height":400},
+		{"id":"03a5269346ccf80b","type":"file","file":"Canvas/Autoimmune Hemolytic Anemia.canvas","x":480,"y":600,"width":400,"height":400},
+		{"id":"4c600d95f96bc538","type":"file","file":"Canvas/Parentage Testing.canvas","x":920,"y":600,"width":400,"height":400},
+		{"id":"4da06fe973cb464a","type":"file","file":"Canvas/Transfusion Therapy.canvas","x":480,"y":120,"width":400,"height":400}
+	],
+	"edges":[]
+}

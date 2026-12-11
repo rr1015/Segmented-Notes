@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"c596f541abbe6039","x":-821,"y":234,"width":1314,"height":806,"type":"group","label":"Untitled group"},
+		{"id":"b64d44b705303a76","x":620,"y":234,"width":1312,"height":757,"type":"group","label":"Untitled group"},
+		{"id":"fd1964cf44f0420e","x":-335,"y":254,"width":335,"height":169,"type":"file","file":"Components (PCR).md"},
+		{"id":"c30cc14d062a6922","x":-801,"y":560,"width":400,"height":272,"type":"file","file":"Template DNA.md"},
+		{"id":"9d8a4d159d789771","x":-367,"y":560,"width":400,"height":460,"type":"file","file":"Forward & Reverse Primers.md"},
+		{"id":"312efd14b08952d0","x":73,"y":560,"width":400,"height":337,"type":"file","file":"Thermostable DNA Polymerase.md"},
+		{"id":"941352233fb6eddf","x":640,"y":732,"width":400,"height":239,"type":"file","file":"Denaturation.md"},
+		{"id":"de0c279bddf7f22f","x":1072,"y":732,"width":400,"height":239,"type":"file","file":"Annealing.md"},
+		{"id":"79fa5d219dc23aa2","x":1512,"y":732,"width":400,"height":173,"type":"file","file":"Elongation.md"},
+		{"id":"4781bead1fa9b62a","x":1072,"y":254,"width":400,"height":321,"type":"file","file":"General Steps (PCR).md"},
+		{"id":"db6e0610b2b9bddb","type":"file","file":"Polymerase Chain Reaction.md","x":360,"y":-400,"width":400,"height":324}
+	],
+	"edges":[
+		{"id":"a2a191892a00228c","fromNode":"db6e0610b2b9bddb","fromSide":"bottom","toNode":"fd1964cf44f0420e","toSide":"top"},
+		{"id":"bea928425ba70a4a","fromNode":"fd1964cf44f0420e","fromSide":"bottom","toNode":"c30cc14d062a6922","toSide":"top"},
+		{"id":"29127c02f2f85e06","fromNode":"fd1964cf44f0420e","fromSide":"bottom","toNode":"9d8a4d159d789771","toSide":"top"},
+		{"id":"bef335eecb5f080e","fromNode":"fd1964cf44f0420e","fromSide":"bottom","toNode":"312efd14b08952d0","toSide":"top"},
+		{"id":"7d12b7afb206db9e","fromNode":"4781bead1fa9b62a","fromSide":"bottom","toNode":"941352233fb6eddf","toSide":"top"},
+		{"id":"f0f07c4ec4d453ed","fromNode":"4781bead1fa9b62a","fromSide":"bottom","toNode":"de0c279bddf7f22f","toSide":"top"},
+		{"id":"5768829d4126eaa8","fromNode":"4781bead1fa9b62a","fromSide":"bottom","toNode":"79fa5d219dc23aa2","toSide":"top"},
+		{"id":"e581f15fbe467542","fromNode":"db6e0610b2b9bddb","fromSide":"bottom","toNode":"4781bead1fa9b62a","toSide":"top"}
+	]
+}

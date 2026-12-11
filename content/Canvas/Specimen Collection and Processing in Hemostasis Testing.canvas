@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"1d4a011622a24e4d","type":"group","x":880,"y":-80,"width":2741,"height":1357,"label":"Untitled group"},
+		{"id":"6a931f8075c65da1","type":"group","x":1520,"y":260,"width":2101,"height":1017,"label":"Untitled group"},
+		{"id":"c3cbf971df913f13","type":"file","file":"General Considerations in Hemostasis Testing.md","x":7,"y":-80,"width":463,"height":153},
+		{"id":"710e4c52caa803b4","type":"file","file":"Needle Size.md","x":900,"y":260,"width":542,"height":406},
+		{"id":"c1baf7f622d3ad3e","type":"file","file":"Causes of Activation (Specimen collection in Hemosasis Testing).md","x":-300,"y":160,"width":1080,"height":880},
+		{"id":"cf2b3284400064ff","type":"file","file":"Sodium Oxalate.md","x":1540,"y":705,"width":440,"height":206},
+		{"id":"75cee6a4d41af36c","type":"file","file":"Trisodium Citrate.md","x":2001,"y":705,"width":675,"height":552},
+		{"id":"5eedf71b1dab5952","type":"file","file":"Equipment.md","x":1739,"y":-60,"width":222,"height":85},
+		{"id":"647be54e24510865","type":"file","file":"Evacuated Tubes or Syringes (Hemosasis Testing).md","x":2339,"y":280,"width":505,"height":91},
+		{"id":"8ba7d910fbc5cef2","type":"file","file":"Subjects/Hematology/Anticoagulants.md","x":2447,"y":434,"width":290,"height":77},
+		{"id":"9d6d7de870fbdb56","type":"file","file":"Specimen Collection in Hemostasis Testing.md","x":720,"y":-400,"width":604,"height":85},
+		{"id":"ee68ffecce3feb1d","type":"file","file":"EDTA.md","x":2721,"y":705,"width":414,"height":174},
+		{"id":"8c58a5b400bf8ea6","type":"file","file":"heparin.md","x":3181,"y":705,"width":420,"height":174},
+		{"id":"f9d7ae87439a1870","x":3760,"y":-573,"width":1126,"height":431,"type":"file","file":"Specimen Handling and Processing (Hemostasis Testing).md"}
+	],
+	"edges":[
+		{"id":"30ed933a473e8954","fromNode":"9d6d7de870fbdb56","fromSide":"bottom","toNode":"c3cbf971df913f13","toSide":"top"},
+		{"id":"1bbafec04d9c1912","fromNode":"c3cbf971df913f13","fromSide":"bottom","toNode":"c1baf7f622d3ad3e","toSide":"top"},
+		{"id":"d4deacf6b4049e77","fromNode":"5eedf71b1dab5952","fromSide":"bottom","toNode":"710e4c52caa803b4","toSide":"top"},
+		{"id":"8752c74cd0ac3196","fromNode":"647be54e24510865","fromSide":"bottom","toNode":"8ba7d910fbc5cef2","toSide":"top"},
+		{"id":"5f66ffe5be731f7a","fromNode":"8ba7d910fbc5cef2","fromSide":"bottom","toNode":"cf2b3284400064ff","toSide":"top"},
+		{"id":"6d06403b3e0f8e2d","fromNode":"8ba7d910fbc5cef2","fromSide":"bottom","toNode":"75cee6a4d41af36c","toSide":"top"},
+		{"id":"bcc447b2a879d1a6","fromNode":"8ba7d910fbc5cef2","fromSide":"bottom","toNode":"ee68ffecce3feb1d","toSide":"top"},
+		{"id":"ab1c01e90602ffb7","fromNode":"8ba7d910fbc5cef2","fromSide":"bottom","toNode":"8c58a5b400bf8ea6","toSide":"top"},
+		{"id":"1f75a2697562fbe8","fromNode":"5eedf71b1dab5952","fromSide":"bottom","toNode":"647be54e24510865","toSide":"top"},
+		{"id":"f9f522d6d8b0addd","fromNode":"9d6d7de870fbdb56","fromSide":"bottom","toNode":"5eedf71b1dab5952","toSide":"top"},
+		{"id":"c616369e9e39e581","fromNode":"9d6d7de870fbdb56","fromSide":"right","toNode":"f9d7ae87439a1870","toSide":"left"}
+	]
+}

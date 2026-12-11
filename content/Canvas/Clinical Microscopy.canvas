@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"eb0ac48a88eefcdc","type":"group","x":-80,"y":-320,"width":2280,"height":1920,"color":"4","label":"Untitled group"},
+		{"id":"16208f42bddf1a78","type":"file","file":"Canvas/Laboratory Safety (Clinical Microscopy).canvas","x":-23,"y":-203,"width":400,"height":400},
+		{"id":"0d5d353ba75dd4f0","type":"file","file":"Canvas/Quality Management (CM).canvas","x":420,"y":-203,"width":400,"height":400},
+		{"id":"04c7d23ebaecb761","type":"file","file":"Canvas/Introduction to Urinalysis.canvas","x":860,"y":-203,"width":400,"height":400},
+		{"id":"45c0427f8461f62f","type":"file","file":"Canvas/Renal Function.canvas","x":1300,"y":-203,"width":400,"height":400},
+		{"id":"94565f28252e41ee","type":"file","file":"Canvas/Chemical Examination (Urinalysis).canvas","x":-23,"y":240,"width":400,"height":400},
+		{"id":"4a2ed2c5acb08073","type":"file","file":"Canvas/Microscopic Examination (Urinalysis).canvas","x":420,"y":240,"width":400,"height":400},
+		{"id":"b437ca069ed3bc9e","type":"file","file":"Canvas/Renal Disease.canvas","x":860,"y":240,"width":400,"height":400},
+		{"id":"9a1fbe91e268d0ca","type":"file","file":"Canvas/Semen.canvas","x":-23,"y":680,"width":400,"height":400},
+		{"id":"c3e8a7d56e1db8d7","type":"file","file":"Canvas/Miscellaneous Topics (Clinical Microscopy).canvas","x":1740,"y":1120,"width":400,"height":400},
+		{"id":"2c023942d4bd57e3","type":"file","file":"Canvas/Physical Examination (Urinalysis).canvas","x":1740,"y":-203,"width":400,"height":400},
+		{"id":"7be6b13b29a30ef0","type":"file","file":"Canvas/Urine Screening for Metabolic Disorders.canvas","x":1300,"y":240,"width":400,"height":400},
+		{"id":"f48e0d33dec51292","type":"file","file":"Canvas/Cerebrospinal Fluid.canvas","x":1740,"y":240,"width":400,"height":400},
+		{"id":"9a16a8855fe23944","type":"file","file":"Canvas/Synovial Fluid.canvas","x":420,"y":680,"width":400,"height":400},
+		{"id":"8b5ab8c25d55b01f","type":"file","file":"Canvas/Serous Fluid.canvas","x":860,"y":680,"width":400,"height":400},
+		{"id":"f84e7066e46a34e9","type":"file","file":"Canvas/Sputum.canvas","x":1300,"y":680,"width":400,"height":400},
+		{"id":"ac861b1e72e9f0b6","type":"file","file":"Canvas/Bronchoalveolear Lavage Fluid.canvas","x":1740,"y":680,"width":400,"height":400},
+		{"id":"05d773f561260037","type":"file","file":"Canvas/Amniotic Fluid.canvas","x":-23,"y":1120,"width":400,"height":400},
+		{"id":"bec0f2e19879082f","type":"file","file":"Canvas/Gastric Fluid.canvas","x":420,"y":1120,"width":400,"height":400},
+		{"id":"8fa014e44c7a6301","type":"file","file":"Canvas/Fecal Analysis.canvas","x":860,"y":1120,"width":400,"height":400},
+		{"id":"0dbdec16071bbee3","type":"file","file":"Canvas/Vaginal Secretions.canvas","x":1300,"y":1120,"width":400,"height":400}
+	],
+	"edges":[]
+}

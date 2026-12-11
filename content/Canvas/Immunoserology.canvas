@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"d463e20677b4b5dd","type":"group","x":-280,"y":-360,"width":1800,"height":1840,"color":"3","label":"Untitled group"},
+		{"id":"bb79a3a8cc4d103e","type":"file","file":"Canvas/Introduction - IS.canvas","x":-240,"y":-282,"width":400,"height":398},
+		{"id":"80007c662b00f0b0","type":"file","file":"Canvas/Hybridoma.canvas","x":-240,"y":158,"width":400,"height":400},
+		{"id":"1997416a36787235","type":"file","file":"Canvas/Cytokines.canvas","x":200,"y":158,"width":400,"height":400},
+		{"id":"ae6a6e5990fab43c","type":"file","file":"Canvas/Lymphoid Organs and Lymphocytes.canvas","x":200,"y":-284,"width":400,"height":400},
+		{"id":"489dbd947868e11f","type":"file","file":"Canvas/Antigens and Major Histocompatibility Complex.canvas","x":640,"y":-282,"width":400,"height":400},
+		{"id":"7071385c92455f10","type":"file","file":"Canvas/Autoimmunity and Antinuclear Antibody Staining7.canvas","x":200,"y":598,"width":400,"height":400},
+		{"id":"2096250cff9db2ed","type":"file","file":"Canvas/Transplantation Immunology.canvas","x":-240,"y":598,"width":400,"height":400},
+		{"id":"755032777ed2f84e","type":"file","file":"Canvas/Agglutination and Precipitation Reactions.canvas","x":-240,"y":1038,"width":400,"height":400},
+		{"id":"1dd8f55b01dad3ac","type":"file","file":"Canvas/Labelled Immunoassays.canvas","x":200,"y":1038,"width":400,"height":400},
+		{"id":"248d397b92c468fb","type":"file","file":"Canvas/Immunoglobulins.canvas","x":1080,"y":-282,"width":400,"height":400},
+		{"id":"847ba6461ec50c03","type":"file","file":"Canvas/Infectious Disease Serology.canvas","x":640,"y":1038,"width":400,"height":400},
+		{"id":"1cd51202a8e1c50d","type":"file","file":"Canvas/Polymerase Chain Reaction.canvas","x":1080,"y":1038,"width":400,"height":400},
+		{"id":"ebf2016deefed20b","type":"file","file":"Canvas/Hypersensitivity.canvas","x":1080,"y":158,"width":400,"height":400},
+		{"id":"3cbc503f355baf8e","type":"file","file":"Canvas/Complement.canvas","x":640,"y":158,"width":400,"height":400},
+		{"id":"aebd43831a578034","type":"file","file":"Canvas/Tumor Immunology.canvas","x":640,"y":598,"width":400,"height":400},
+		{"id":"5b98c8d6fe3dc57b","type":"file","file":"Canvas/Specimen Preparation in Serology.canvas","x":1080,"y":598,"width":400,"height":400}
+	],
+	"edges":[]
+}

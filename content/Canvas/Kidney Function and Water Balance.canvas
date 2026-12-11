@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"38392055c5779a04","x":920,"y":0,"width":2436,"height":1036,"type":"group","label":"Untitled group"},
+		{"id":"0513c8e1a48589cb","x":-640,"y":0,"width":810,"height":587,"type":"file","file":"Body Water Compartments.md"},
+		{"id":"deff0358e3d2e6ea","x":220,"y":0,"width":660,"height":340,"type":"file","file":"Types of Transport.md"},
+		{"id":"74f906e2b87fa566","x":940,"y":363,"width":632,"height":551,"type":"file","file":"Measured Osmolality.md"},
+		{"id":"e4dfa44095051538","x":1612,"y":363,"width":666,"height":330,"type":"file","file":"Estimated Osmolality.md"},
+		{"id":"e346dd3c92058a59","x":2312,"y":363,"width":580,"height":653,"type":"file","file":"Osmolal Gap.md"},
+		{"id":"003e00dedee1634b","x":2932,"y":363,"width":404,"height":356,"type":"file","file":"Reference Ranges for Osmolality.md"},
+		{"id":"bb88b5c7110acb8d","x":1734,"y":20,"width":423,"height":80,"type":"file","file":"Osmolality Determination.md"},
+		{"id":"56f941c6a36e94b2","x":3400,"y":0,"width":677,"height":788,"type":"file","file":"Renin-Angtiotensin Aldosterone System.md"},
+		{"id":"411cee4528e2c875","x":1675,"y":-800,"width":540,"height":80,"type":"file","file":"Kidney Function and Water Balance.md"}
+	],
+	"edges":[
+		{"id":"ca4717eb4fe89e6d","fromNode":"bb88b5c7110acb8d","fromSide":"bottom","toNode":"74f906e2b87fa566","toSide":"top"},
+		{"id":"674a74fd35c542fa","fromNode":"bb88b5c7110acb8d","fromSide":"bottom","toNode":"e4dfa44095051538","toSide":"top"},
+		{"id":"b653844435a250bf","fromNode":"bb88b5c7110acb8d","fromSide":"bottom","toNode":"e346dd3c92058a59","toSide":"top"},
+		{"id":"3f97e4ba1f450233","fromNode":"bb88b5c7110acb8d","fromSide":"bottom","toNode":"003e00dedee1634b","toSide":"top"},
+		{"id":"a370b73306004599","fromNode":"411cee4528e2c875","fromSide":"bottom","toNode":"0513c8e1a48589cb","toSide":"top"},
+		{"id":"dd9eb46cc52a9dcf","fromNode":"411cee4528e2c875","fromSide":"bottom","toNode":"deff0358e3d2e6ea","toSide":"top"},
+		{"id":"be94e03a36916780","fromNode":"411cee4528e2c875","fromSide":"bottom","toNode":"bb88b5c7110acb8d","toSide":"top"},
+		{"id":"48e09e4a771b4c75","fromNode":"411cee4528e2c875","fromSide":"bottom","toNode":"56f941c6a36e94b2","toSide":"top"}
+	]
+}

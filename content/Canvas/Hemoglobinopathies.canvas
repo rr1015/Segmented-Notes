@@ -1,0 +1,16 @@
+{
+	"nodes":[
+		{"id":"0d6bd7e967902089","type":"group","x":-287,"y":-220,"width":2127,"height":900,"label":"Untitled group"},
+		{"id":"5be338501d13ed50","type":"file","file":"Sickle Cell Disease (Hb SS).md","x":-267,"y":383,"width":567,"height":257},
+		{"id":"ac16d7297d39b61e","type":"file","file":"Sickle Cell Trait (Hb AS).md","x":340,"y":383,"width":418,"height":208},
+		{"id":"770d81b21b31ea2c","type":"file","file":"Hb C Disease.md","x":800,"y":383,"width":462,"height":245},
+		{"id":"34b1f9e78a45b230","type":"file","file":"Hb SC Disease.md","x":1300,"y":383,"width":520,"height":277},
+		{"id":"bd01e8f106536bcc","type":"file","file":"Hemoglobinopathies.md","x":465,"y":-180,"width":670,"height":353}
+	],
+	"edges":[
+		{"id":"be914dd2c86f4e2f","fromNode":"bd01e8f106536bcc","fromSide":"bottom","toNode":"5be338501d13ed50","toSide":"top"},
+		{"id":"23cc3b6a176ab104","fromNode":"bd01e8f106536bcc","fromSide":"bottom","toNode":"ac16d7297d39b61e","toSide":"top"},
+		{"id":"627fc34ed50198b6","fromNode":"bd01e8f106536bcc","fromSide":"bottom","toNode":"770d81b21b31ea2c","toSide":"top"},
+		{"id":"32944c4c25e26564","fromNode":"bd01e8f106536bcc","fromSide":"bottom","toNode":"34b1f9e78a45b230","toSide":"top"}
+	]
+}

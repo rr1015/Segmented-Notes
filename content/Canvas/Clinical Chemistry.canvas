@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"1174b6db7b80d9f1","type":"group","x":-380,"y":-320,"width":2200,"height":2420,"color":"#fbff00","label":"Untitled group"},
+		{"id":"69a4a295986b14f5","type":"file","file":"Canvas/Lipids and Lipoproteins.canvas","x":-360,"y":720,"width":400,"height":400},
+		{"id":"61eb770a34df2865","type":"file","file":"Canvas/Toxicology.canvas","x":-360,"y":1680,"width":400,"height":400},
+		{"id":"2ae61ef17fee5e92","type":"file","file":"Canvas/Kidney Function and Water Balance.canvas","x":80,"y":720,"width":400,"height":400},
+		{"id":"6bca3202252c7c40","type":"file","file":"Canvas/Clinically Significant Enzymes.canvas","x":-360,"y":1200,"width":400,"height":400},
+		{"id":"0c6e11b5a43a5244","type":"file","file":"Canvas/Liver Function Assessment.canvas","x":80,"y":1200,"width":400,"height":400},
+		{"id":"4d0ca997155c904d","type":"file","file":"Canvas/Trace Elements and Vitamins.canvas","x":80,"y":1680,"width":400,"height":400},
+		{"id":"d21ac4cf7de73ecd","type":"file","file":"Canvas/Electrolytes.canvas","x":520,"y":720,"width":400,"height":400},
+		{"id":"07ba339354d56beb","type":"file","file":"Canvas/Acid-Base Balance.canvas","x":960,"y":720,"width":400,"height":400},
+		{"id":"81260a1a64152bcc","type":"file","file":"Canvas/Clinical Enzymology.canvas","x":1400,"y":720,"width":400,"height":400},
+		{"id":"1e90eb0fbcbe1ff0","type":"file","file":"Canvas/Cardiac Function Assessment.canvas","x":520,"y":1200,"width":400,"height":400},
+		{"id":"c3c392a7839b6250","type":"file","file":"Canvas/Laboratory Safety (Clinical Chemistry).canvas","x":-360,"y":-240,"width":400,"height":400},
+		{"id":"1f649807d95846cb","type":"file","file":"Canvas/Laboratory Mathematics.canvas","x":520,"y":-240,"width":400,"height":400},
+		{"id":"aeb65384cf77f3bc","type":"file","file":"Canvas/Laboratory Instrumentation (Clinical Chemistry).canvas","x":960,"y":-240,"width":400,"height":400},
+		{"id":"6453535029c85bec","type":"file","file":"Canvas/Analytical Techniques.canvas","x":1400,"y":-240,"width":400,"height":400},
+		{"id":"43517159d6835a64","type":"file","file":"Canvas/Carbohydrates.canvas","x":520,"y":240,"width":400,"height":400},
+		{"id":"45eed3f8253d2201","type":"file","file":"Canvas/Proteins.canvas","x":960,"y":240,"width":400,"height":400},
+		{"id":"4c4bf591dc44fc8f","type":"file","file":"Canvas/Nonprotein Nitrogenous Compouns.canvas","x":1400,"y":240,"width":400,"height":400},
+		{"id":"e55a7304f485d437","type":"file","file":"Canvas/Therapeutic Drug Monitoring.canvas","x":1400,"y":1200,"width":400,"height":400},
+		{"id":"14f74b6dea74d4ed","type":"file","file":"Canvas/Endocrinology.canvas","x":960,"y":1200,"width":400,"height":400},
+		{"id":"ca145ae1d8125bcf","type":"file","file":"Canvas/Quality Management (CC).canvas","x":80,"y":-240,"width":400,"height":400},
+		{"id":"11619b8787333a51","type":"file","file":"Canvas/Laboratory Automation and Information Systems.canvas","x":-360,"y":240,"width":400,"height":400},
+		{"id":"4d481f4a631c28ab","type":"file","file":"Canvas/Specimen collection in CC.canvas","x":80,"y":240,"width":400,"height":400}
+	],
+	"edges":[]
+}

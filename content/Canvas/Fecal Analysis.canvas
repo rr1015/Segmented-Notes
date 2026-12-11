@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"d4c3c73adebbd193","x":320,"y":360,"width":2660,"height":1986,"type":"group","label":"Untitled group"},
+		{"id":"acf5246926a68e86","x":5040,"y":360,"width":1440,"height":1391,"type":"group","label":"Untitled group"},
+		{"id":"d4c5c51ff3ce5ab2","x":-294,"y":364,"width":526,"height":1163,"type":"file","file":"Macroscopic Stool Characteristics.md"},
+		{"id":"63dd4d541b20050b","x":340,"y":1280,"width":960,"height":1046,"type":"file","file":"Fecal Fat Determination.md"},
+		{"id":"3597c84d2b46908f","x":506,"y":660,"width":628,"height":452,"type":"file","file":"Fats.md"},
+		{"id":"c41825a1d7fa42d6","x":2160,"y":660,"width":800,"height":704,"type":"file","file":"Fecal Leukocytes.md"},
+		{"id":"3db2d8ccf86700ea","x":1380,"y":660,"width":680,"height":692,"type":"file","file":"Muscle Fibers.md"},
+		{"id":"f1aebed02e5bbe1b","x":1520,"y":380,"width":400,"height":80,"type":"file","file":"Microscopic Examination.md"},
+		{"id":"37998cdde80c0cf8","x":3040,"y":360,"width":980,"height":970,"type":"file","file":"Chemical Test - Guaiac Fecal Occult Blood Test.md"},
+		{"id":"669a48c29d2b8542","x":4080,"y":360,"width":920,"height":734,"type":"file","file":"Other Fecal Screening Tests.md"},
+		{"id":"5971e24ff9e4a0df","x":5060,"y":1280,"width":800,"height":451,"type":"file","file":"Major Mechanisms of Diarrhea.md"},
+		{"id":"f6341efad5ce3a0f","x":5920,"y":1280,"width":540,"height":402,"type":"file","file":"Differential Features for Diarrhea.md"},
+		{"id":"89c2a71c83b94c5a","x":5460,"y":380,"width":760,"height":733,"type":"file","file":"Diarrhea.md"},
+		{"id":"063b86087f660051","x":3296,"y":-480,"width":469,"height":239,"type":"file","file":"Fecal analysis.md"}
+	],
+	"edges":[
+		{"id":"fff81d0a2b829dd8","fromNode":"063b86087f660051","fromSide":"bottom","toNode":"d4c5c51ff3ce5ab2","toSide":"top"},
+		{"id":"d30b071cd37d6005","fromNode":"3597c84d2b46908f","fromSide":"bottom","toNode":"63dd4d541b20050b","toSide":"top"},
+		{"id":"5ac28f267f18b818","fromNode":"f1aebed02e5bbe1b","fromSide":"bottom","toNode":"3597c84d2b46908f","toSide":"top"},
+		{"id":"51bcfa2978aeb127","fromNode":"f1aebed02e5bbe1b","fromSide":"bottom","toNode":"3db2d8ccf86700ea","toSide":"top"},
+		{"id":"72b8b019dc0354e9","fromNode":"f1aebed02e5bbe1b","fromSide":"bottom","toNode":"c41825a1d7fa42d6","toSide":"top"},
+		{"id":"9300bc96b60bfa45","fromNode":"89c2a71c83b94c5a","fromSide":"bottom","toNode":"5971e24ff9e4a0df","toSide":"top"},
+		{"id":"e3afb287cb3276fc","fromNode":"89c2a71c83b94c5a","fromSide":"bottom","toNode":"f6341efad5ce3a0f","toSide":"top"},
+		{"id":"23aade2a19083a36","fromNode":"063b86087f660051","fromSide":"bottom","toNode":"f1aebed02e5bbe1b","toSide":"top"},
+		{"id":"b53a94f5f9635388","fromNode":"063b86087f660051","fromSide":"bottom","toNode":"37998cdde80c0cf8","toSide":"top"},
+		{"id":"fb350cdc8ff83844","fromNode":"063b86087f660051","fromSide":"bottom","toNode":"669a48c29d2b8542","toSide":"top"},
+		{"id":"7aa2c4223ae9d821","fromNode":"063b86087f660051","fromSide":"bottom","toNode":"89c2a71c83b94c5a","toSide":"top"}
+	]
+}

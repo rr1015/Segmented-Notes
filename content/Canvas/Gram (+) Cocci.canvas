@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"9eb00786bf6a7eb0","x":-208,"y":-228,"width":428,"height":363,"type":"file","file":"Subjects/Microbiology/Gram (+) Cocci.md"},
+		{"id":"c7518d1490412b9f","x":-400,"y":366,"width":581,"height":354,"type":"file","file":"Subjects/Microbiology/Staphylococcus.md"},
+		{"id":"11df04649eca4f96","x":-40,"y":920,"width":920,"height":698,"type":"file","file":"Subjects/Microbiology/S. epidermidis.md"},
+		{"id":"74f49ed5618b4524","x":-1240,"y":920,"width":1080,"height":1880,"type":"file","file":"Subjects/Microbiology/S. aureus.md"},
+		{"id":"eb4a50623cf599b6","x":480,"y":160,"width":680,"height":612,"type":"file","file":"Subjects/Microbiology/Micrococcus.md"},
+		{"id":"3e8175e8f0f57692","x":1220,"y":160,"width":1100,"height":1771,"type":"file","file":"Subjects/Microbiology/Streptococcus.md"}
+	],
+	"edges":[
+		{"id":"ac1a0b65e98a42f4","fromNode":"c7518d1490412b9f","fromSide":"bottom","toNode":"74f49ed5618b4524","toSide":"top"},
+		{"id":"50d07f37af09f80f","fromNode":"c7518d1490412b9f","fromSide":"bottom","toNode":"11df04649eca4f96","toSide":"top"}
+	]
+}

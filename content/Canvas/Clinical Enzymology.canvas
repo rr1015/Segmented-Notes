@@ -1,0 +1,39 @@
+{
+	"nodes":[
+		{"id":"ef083ccb1d32b50f","x":3520,"y":560,"width":4526,"height":1580,"type":"group","label":"Untitled group"},
+		{"id":"d135758a296ddb81","type":"group","x":440,"y":540,"width":940,"height":588,"label":"Untitled group"},
+		{"id":"125dff6d249abd9d","type":"file","file":"Approaches in Measuring Enzyme Activity.md","x":2380,"y":560,"width":1040,"height":764},
+		{"id":"e6252f52cb7d90f9","type":"file","file":"Induced Fit Theory.md","x":960,"y":788,"width":400,"height":320},
+		{"id":"4a3460adf0c3995f","type":"file","file":"First Order vs Zero Order Kinetics.md","x":1440,"y":560,"width":897,"height":348},
+		{"id":"e0c383ff433bed9b","type":"file","file":"Temperature.md","subpath":"#Enzyme Activity","x":3926,"y":1080,"width":760,"height":967},
+		{"id":"89bf91386c0b4bb9","x":4726,"y":1080,"width":374,"height":240,"type":"file","file":"Enzyme Concentration.md"},
+		{"id":"f89d4780d0557425","x":5145,"y":1080,"width":400,"height":479,"type":"file","file":"Substrate Concentration.md"},
+		{"id":"d5809ee40e8edc09","x":5586,"y":1080,"width":720,"height":632,"type":"file","file":"Cofactors.md"},
+		{"id":"2284d751e3a2dbbf","x":6346,"y":1080,"width":920,"height":1040,"type":"file","file":"Inhibitors.md"},
+		{"id":"d8ca7c858219eb87","x":7306,"y":1080,"width":720,"height":393,"type":"file","file":"Isoenzymes.md"},
+		{"id":"3c9c833fe40f66cc","type":"file","file":"Subjects/Clinical Chemistry/Enzyme pH.md","subpath":"#Enzyme Activity","x":3540,"y":1080,"width":348,"height":351},
+		{"id":"aebbf19750314e20","type":"file","file":"Factors Affecting Enzyme Activity.md","x":5676,"y":580,"width":540,"height":80},
+		{"id":"d68b59f4415bf142","x":8160,"y":560,"width":860,"height":1325,"type":"file","file":"Enzyme Classification.md"},
+		{"id":"d5371a83cefc8446","type":"file","file":"Enzyme Structure.md","x":-374,"y":549,"width":734,"height":570},
+		{"id":"ee2a9aa220c1f90a","type":"file","file":"Enzyme Theories.md","x":776,"y":560,"width":281,"height":79},
+		{"id":"76f7f4dcf30cdfc5","type":"file","file":"Lock and Key Theory.md","x":460,"y":788,"width":424,"height":306},
+		{"id":"7d6c77209be1efbd","type":"file","file":"Clinical Enzymology.md","x":2646,"y":-800,"width":508,"height":420}
+	],
+	"edges":[
+		{"id":"5c64c0a8f0bb36a8","fromNode":"ee2a9aa220c1f90a","fromSide":"bottom","toNode":"76f7f4dcf30cdfc5","toSide":"top"},
+		{"id":"5c3ef2549083d10e","fromNode":"ee2a9aa220c1f90a","fromSide":"bottom","toNode":"e6252f52cb7d90f9","toSide":"top"},
+		{"id":"14a18439fd1c98bc","fromNode":"aebbf19750314e20","fromSide":"bottom","toNode":"3c9c833fe40f66cc","toSide":"top"},
+		{"id":"617c3791aec42e13","fromNode":"aebbf19750314e20","fromSide":"bottom","toNode":"e0c383ff433bed9b","toSide":"top"},
+		{"id":"2605a3d54a8aeab5","fromNode":"aebbf19750314e20","fromSide":"bottom","toNode":"89bf91386c0b4bb9","toSide":"top"},
+		{"id":"df951ddd697604b0","fromNode":"aebbf19750314e20","fromSide":"bottom","toNode":"f89d4780d0557425","toSide":"top"},
+		{"id":"3e429b8b410c4763","fromNode":"aebbf19750314e20","fromSide":"bottom","toNode":"d5809ee40e8edc09","toSide":"top"},
+		{"id":"21d433fcb49aac1a","fromNode":"aebbf19750314e20","fromSide":"bottom","toNode":"2284d751e3a2dbbf","toSide":"top"},
+		{"id":"d9bbb6e216c5c19b","fromNode":"aebbf19750314e20","fromSide":"bottom","toNode":"d8ca7c858219eb87","toSide":"top"},
+		{"id":"6390eefc15c85e34","fromNode":"7d6c77209be1efbd","fromSide":"bottom","toNode":"d5371a83cefc8446","toSide":"top"},
+		{"id":"0d8d2394733805cf","fromNode":"7d6c77209be1efbd","fromSide":"bottom","toNode":"ee2a9aa220c1f90a","toSide":"top"},
+		{"id":"81a37159c1c743c6","fromNode":"7d6c77209be1efbd","fromSide":"bottom","toNode":"4a3460adf0c3995f","toSide":"top"},
+		{"id":"d726517f6abfcfd3","fromNode":"7d6c77209be1efbd","fromSide":"bottom","toNode":"125dff6d249abd9d","toSide":"top"},
+		{"id":"ceb9d6246cd4dc02","fromNode":"7d6c77209be1efbd","fromSide":"bottom","toNode":"aebbf19750314e20","toSide":"top"},
+		{"id":"97b4adeafaf91b3e","fromNode":"7d6c77209be1efbd","fromSide":"bottom","toNode":"d68b59f4415bf142","toSide":"top"}
+	]
+}

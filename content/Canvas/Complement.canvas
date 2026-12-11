@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"b5ccb3d3d8f12245","x":2640,"y":860,"width":1605,"height":1080,"type":"group","label":"Untitled group"},
+		{"id":"39460d909b077003","type":"group","x":360,"y":840,"width":1360,"height":1120,"label":"Untitled group"},
+		{"id":"791a0b81c146d9ab","type":"group","x":380,"y":1240,"width":1320,"height":700,"label":"Untitled group"},
+		{"id":"fb69dd3ca636d0ce","type":"file","file":"Deficiencies of Complement Components.md","x":1760,"y":860,"width":808,"height":620},
+		{"id":"caf55c01cbeab74d","type":"file","file":"DAF.md","x":1280,"y":1493,"width":400,"height":140},
+		{"id":"46fce6383bbdb538","type":"file","file":"C1 INH.md","x":1280,"y":1277,"width":400,"height":176},
+		{"id":"d5ff0b6be0be710a","type":"file","file":"Immunologic Assays of Individual Components.md","x":2660,"y":1257,"width":505,"height":643},
+		{"id":"2cb63ed16da9ba35","type":"file","file":"Hemolytic Titration Assay.md","x":3197,"y":1257,"width":568,"height":663},
+		{"id":"9fee4c53f1593d2e","type":"file","file":"Laboratory Detection of Complement Abnormalities.md","x":3281,"y":880,"width":400,"height":211},
+		{"id":"184b25922f7c37da","type":"file","file":"Tripe System Strips.md","x":3805,"y":1257,"width":420,"height":383},
+		{"id":"ad5c1c4065a7f2cd","x":4300,"y":860,"width":427,"height":534,"type":"file","file":"Complement Fixation Test.md"},
+		{"id":"a1bc483c6980638c","type":"file","file":"C4b-binding protein.md","x":840,"y":1277,"width":400,"height":176},
+		{"id":"14d6dbca93343d4b","type":"file","file":"S-protein.md","x":840,"y":1493,"width":400,"height":170},
+		{"id":"b72177206dd9cda9","type":"file","file":"Complement Regulators.md","x":840,"y":860,"width":400,"height":297},
+		{"id":"2b3c5aabf597883e","type":"file","file":"MIRL.md","x":840,"y":1704,"width":400,"height":199},
+		{"id":"216be46648d56975","type":"file","file":"Complement Pathways.md","x":-360,"y":840,"width":652,"height":669},
+		{"id":"b5c919647f902e27","type":"file","file":"Factor H.md","x":400,"y":1493,"width":400,"height":211},
+		{"id":"d23363c17558824f","type":"file","file":"Factor I.md","x":400,"y":1277,"width":400,"height":143},
+		{"id":"3bc2e8adb941f5b8","type":"file","file":"Convergence of the Classical, Alternative, and Lectin Pathways.md","x":-1160,"y":840,"width":740,"height":1053},
+		{"id":"acbda0f7480d0646","type":"file","file":"Complement.md","x":1842,"y":-880,"width":644,"height":1087}
+	],
+	"edges":[
+		{"id":"5d4c4832243c78a1","fromNode":"acbda0f7480d0646","fromSide":"bottom","toNode":"3bc2e8adb941f5b8","toSide":"top"},
+		{"id":"78fb10a6675e2176","fromNode":"b72177206dd9cda9","fromSide":"bottom","toNode":"791a0b81c146d9ab","toSide":"top"},
+		{"id":"21b4a4a7c0f940b0","fromNode":"acbda0f7480d0646","fromSide":"bottom","toNode":"216be46648d56975","toSide":"top"},
+		{"id":"cb3d891da3d71118","fromNode":"acbda0f7480d0646","fromSide":"bottom","toNode":"39460d909b077003","toSide":"top"},
+		{"id":"423c06a0454096f3","fromNode":"9fee4c53f1593d2e","fromSide":"bottom","toNode":"2cb63ed16da9ba35","toSide":"top"},
+		{"id":"3d5cf411cba0c488","fromNode":"9fee4c53f1593d2e","fromSide":"bottom","toNode":"d5ff0b6be0be710a","toSide":"top"},
+		{"id":"8b9958c82833a389","fromNode":"9fee4c53f1593d2e","fromSide":"bottom","toNode":"184b25922f7c37da","toSide":"top"},
+		{"id":"7d73e6d3b49c5385","fromNode":"acbda0f7480d0646","fromSide":"bottom","toNode":"fb69dd3ca636d0ce","toSide":"top"},
+		{"id":"c9659ae62fefa235","fromNode":"acbda0f7480d0646","fromSide":"bottom","toNode":"b5ccb3d3d8f12245","toSide":"top"},
+		{"id":"b28b4bce78713751","fromNode":"acbda0f7480d0646","fromSide":"bottom","toNode":"ad5c1c4065a7f2cd","toSide":"top"}
+	]
+}

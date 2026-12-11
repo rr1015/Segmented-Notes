@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"b6c668b8106c95f9","x":-1600,"y":1120,"width":1602,"height":1320,"type":"group","label":"Untitled group"},
+		{"id":"ea7d1d27fd10e34b","x":84,"y":1120,"width":1331,"height":1280,"type":"group","label":"Untitled group"},
+		{"id":"f4f3f153a782fcdf","x":-616,"y":1400,"width":598,"height":613,"type":"file","file":"Platelets.md","subpath":"#^678d12"},
+		{"id":"ba783163cf8fac20","x":104,"y":1403,"width":786,"height":977,"type":"file","file":"Coagulation Factors.md"},
+		{"id":"21c8d96ac5f8c255","x":950,"y":1403,"width":445,"height":315,"type":"file","file":"Pathways (Secondary Hemostasis).md"},
+		{"id":"46b2c9d2d0b47b21","x":650,"y":1140,"width":400,"height":95,"type":"file","file":"Secondary Hemostasis.md"},
+		{"id":"93f35c094dc55c8a","x":-1580,"y":1400,"width":896,"height":447,"type":"file","file":"Blood Vessels.md"},
+		{"id":"11e454173edd9db7","x":-1532,"y":1980,"width":800,"height":440,"type":"file","file":"Substances Released by Endothelial Cells.md"},
+		{"id":"9a6ff2b6eeadbcda","x":-841,"y":1140,"width":313,"height":91,"type":"file","file":"Primary Hemostasis.md"},
+		{"id":"2cc4e0c49a119ca6","x":-376,"y":320,"width":960,"height":565,"type":"file","file":"Basic Sequence of Events in Primary and Secondary Hemostasis.md"},
+		{"id":"d0949d26c167d33b","type":"file","file":"Hemostasis.md","x":-57,"y":-160,"width":323,"height":327}
+	],
+	"edges":[
+		{"id":"3fb204a5f040dd53","fromNode":"d0949d26c167d33b","fromSide":"bottom","toNode":"2cc4e0c49a119ca6","toSide":"top"},
+		{"id":"b0be0a378275e592","fromNode":"93f35c094dc55c8a","fromSide":"bottom","toNode":"11e454173edd9db7","toSide":"top"},
+		{"id":"76d5f0794de4c6eb","fromNode":"9a6ff2b6eeadbcda","fromSide":"bottom","toNode":"93f35c094dc55c8a","toSide":"top"},
+		{"id":"4bee30f4f09bf834","fromNode":"9a6ff2b6eeadbcda","fromSide":"bottom","toNode":"f4f3f153a782fcdf","toSide":"top"},
+		{"id":"123be19a3b0b6a16","fromNode":"46b2c9d2d0b47b21","fromSide":"bottom","toNode":"ba783163cf8fac20","toSide":"top"},
+		{"id":"b0924842a25f471f","fromNode":"46b2c9d2d0b47b21","fromSide":"bottom","toNode":"21c8d96ac5f8c255","toSide":"top"},
+		{"id":"961b04778ad6fc99","fromNode":"2cc4e0c49a119ca6","fromSide":"bottom","toNode":"9a6ff2b6eeadbcda","toSide":"top"},
+		{"id":"2bfa4cab7b20c6a5","fromNode":"2cc4e0c49a119ca6","fromSide":"bottom","toNode":"46b2c9d2d0b47b21","toSide":"top"}
+	]
+}

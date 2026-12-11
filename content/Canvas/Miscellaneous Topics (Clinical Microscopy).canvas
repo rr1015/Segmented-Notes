@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"cb5e5b3ea89f006f","x":-800,"y":100,"width":1059,"height":976,"type":"file","file":"Human Chorionic Gonadotropin.md"},
+		{"id":"097e8e245695e85b","x":320,"y":100,"width":1040,"height":748,"type":"file","file":"Sweat Analysis.md"},
+		{"id":"ee17e37d1b383eb6","x":1400,"y":100,"width":940,"height":780,"type":"file","file":"Duodenal Contents.md"},
+		{"id":"6e691b3a017a7cdb","x":2400,"y":100,"width":760,"height":1020,"type":"file","file":"Appearance of Sediments Stained with Sternheimer-Malbin Stain.md"},
+		{"id":"116372431e6cfff5","x":3220,"y":100,"width":570,"height":980,"type":"file","file":"iQ200.md"},
+		{"id":"82577b4e8929fd6c","x":3840,"y":100,"width":400,"height":467,"type":"file","file":"UF-1000i analyzer.md"},
+		{"id":"6da1df5282805ee4","x":1688,"y":-560,"width":365,"height":80,"type":"file","file":"Miscellaneous Topics.md"}
+	],
+	"edges":[
+		{"id":"76ac2b3a5cf51b8e","fromNode":"6da1df5282805ee4","fromSide":"bottom","toNode":"cb5e5b3ea89f006f","toSide":"top"},
+		{"id":"29e9ab08d39bce40","fromNode":"6da1df5282805ee4","fromSide":"bottom","toNode":"097e8e245695e85b","toSide":"top"},
+		{"id":"df5a5af962fac5b6","fromNode":"6da1df5282805ee4","fromSide":"bottom","toNode":"ee17e37d1b383eb6","toSide":"top"},
+		{"id":"ea0343615aaf295f","fromNode":"6da1df5282805ee4","fromSide":"bottom","toNode":"6e691b3a017a7cdb","toSide":"top"},
+		{"id":"4c6d6f7c11ed0d00","fromNode":"6da1df5282805ee4","fromSide":"bottom","toNode":"116372431e6cfff5","toSide":"top"},
+		{"id":"89cd88fa1e6a254b","fromNode":"6da1df5282805ee4","fromSide":"bottom","toNode":"82577b4e8929fd6c","toSide":"top"}
+	]
+}

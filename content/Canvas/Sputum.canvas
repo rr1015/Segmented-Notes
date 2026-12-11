@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"f16816cd90dcd65f","x":-480,"y":740,"width":785,"height":682,"type":"file","file":"Specimen Collection & Preservation of Sputum.md"},
+		{"id":"c588b55f3b4865b0","x":360,"y":740,"width":760,"height":1640,"type":"file","file":"Macroscopic Examination of Sputum.md"},
+		{"id":"5e66c187f5273566","x":1160,"y":740,"width":800,"height":570,"type":"file","file":"Macroscopic Structures found in Sputum.md"},
+		{"id":"3064691fdef85459","x":2000,"y":740,"width":900,"height":778,"type":"file","file":"Microscopic Structures found in Sputum.md"},
+		{"id":"61849eea7131845e","x":881,"y":-200,"width":559,"height":587,"type":"file","file":"Sputum.md"}
+	],
+	"edges":[
+		{"id":"5474474887160c39","fromNode":"61849eea7131845e","fromSide":"bottom","toNode":"f16816cd90dcd65f","toSide":"top"},
+		{"id":"e3bc5fccb490b712","fromNode":"61849eea7131845e","fromSide":"bottom","toNode":"c588b55f3b4865b0","toSide":"top"},
+		{"id":"22258ee9eeb97cfd","fromNode":"61849eea7131845e","fromSide":"bottom","toNode":"3064691fdef85459","toSide":"top"},
+		{"id":"2ef30ab43ac97e99","fromNode":"61849eea7131845e","fromSide":"bottom","toNode":"5e66c187f5273566","toSide":"top"}
+	]
+}

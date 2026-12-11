@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"76a634576b1563c6","type":"group","x":2400,"y":920,"width":1361,"height":863,"label":"Untitled group"},
+		{"id":"bcdf67483b3452e8","type":"group","x":-80,"y":600,"width":1280,"height":557,"label":"Untitled group"},
+		{"id":"c7839bf3949369ff","type":"file","file":"Structure of Immunoglobulins.md","x":-920,"y":600,"width":778,"height":1316},
+		{"id":"bd42c0169fc219a7","type":"file","file":"Isotype.md","x":-60,"y":968,"width":400,"height":169},
+		{"id":"949dcd4e212a2bb7","type":"file","file":"Idiotype.md","x":360,"y":968,"width":400,"height":169},
+		{"id":"f2f130a217e15bf6","type":"file","file":"Allotype.md","x":780,"y":968,"width":400,"height":169},
+		{"id":"4bae2fd29622320c","type":"file","file":"Immunoglobulin Variation.md","x":360,"y":620,"width":400,"height":169},
+		{"id":"3a28c8b7de2285fc","type":"file","file":"Fragmentation of Antibodies.md","x":1240,"y":600,"width":404,"height":525},
+		{"id":"5512ac2420f60d29","type":"file","file":"Properties of Immunoglobulins.md","x":1680,"y":600,"width":665,"height":662},
+		{"id":"da1e38d6bd73b47a","type":"file","file":"IgG.md","x":2420,"y":940,"width":431,"height":823},
+		{"id":"24cc6a791c8a95a9","type":"file","file":"IgA.md","x":2901,"y":940,"width":400,"height":430},
+		{"id":"d25afde08af0642e","type":"file","file":"IgD.md","x":2901,"y":1411,"width":400,"height":352},
+		{"id":"194919aa62eb5fb9","type":"file","file":"IgM.md","x":3341,"y":940,"width":400,"height":471},
+		{"id":"ce03e7c51beee733","type":"file","file":"IgE.md","x":3341,"y":1441,"width":400,"height":322},
+		{"id":"7a674f747ad58aaa","type":"file","file":"Class of Immunoglobulins.md","x":2901,"y":581,"width":400,"height":236},
+		{"id":"91f356a85cdf133a","x":3840,"y":581,"width":608,"height":771,"type":"file","file":"Kinetics of Immune Response.md"},
+		{"id":"3d45160b6d3e6db7","type":"file","file":"Immunoglobulins.md","x":1667,"y":-280,"width":692,"height":495}
+	],
+	"edges":[
+		{"id":"19ac61d57a268233","fromNode":"4bae2fd29622320c","fromSide":"bottom","toNode":"bd42c0169fc219a7","toSide":"top"},
+		{"id":"7b81852e70217c42","fromNode":"4bae2fd29622320c","fromSide":"bottom","toNode":"949dcd4e212a2bb7","toSide":"top"},
+		{"id":"e4c493dbbe2979db","fromNode":"4bae2fd29622320c","fromSide":"bottom","toNode":"f2f130a217e15bf6","toSide":"top"},
+		{"id":"fa210b953f4ea9b9","fromNode":"7a674f747ad58aaa","fromSide":"bottom","toNode":"76a634576b1563c6","toSide":"top"},
+		{"id":"d91d8ecd11779cd2","fromNode":"3d45160b6d3e6db7","fromSide":"bottom","toNode":"c7839bf3949369ff","toSide":"top"},
+		{"id":"04cafbade5f29759","fromNode":"3d45160b6d3e6db7","fromSide":"bottom","toNode":"bcdf67483b3452e8","toSide":"top"},
+		{"id":"df8bccc23392244c","fromNode":"3d45160b6d3e6db7","fromSide":"bottom","toNode":"3a28c8b7de2285fc","toSide":"top"},
+		{"id":"d8ad968ab51d4fc0","fromNode":"3d45160b6d3e6db7","fromSide":"bottom","toNode":"5512ac2420f60d29","toSide":"top"},
+		{"id":"db388c8aeb57da4b","fromNode":"3d45160b6d3e6db7","fromSide":"bottom","toNode":"7a674f747ad58aaa","toSide":"top"},
+		{"id":"41c7a5e28e14fd4a","fromNode":"3d45160b6d3e6db7","fromSide":"bottom","toNode":"91f356a85cdf133a","toSide":"top"}
+	]
+}

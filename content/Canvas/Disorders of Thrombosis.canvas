@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"777be1635963e157","type":"file","file":"Primary (Disorders of Thrombosis).md","x":-426,"y":140,"width":846,"height":738},
+		{"id":"9ea7a4dbe810397c","type":"file","file":"Secondary (Disorders of Thrombosis).md","x":480,"y":140,"width":800,"height":520},
+		{"id":"623a57a6de313df7","type":"file","file":"Disorders of Thrombosis.md","x":240,"y":-100,"width":408,"height":90}
+	],
+	"edges":[
+		{"id":"29f13b1d6bc34aec","fromNode":"623a57a6de313df7","fromSide":"bottom","toNode":"777be1635963e157","toSide":"top"},
+		{"id":"f034a17d414918e6","fromNode":"623a57a6de313df7","fromSide":"bottom","toNode":"9ea7a4dbe810397c","toSide":"top"}
+	]
+}

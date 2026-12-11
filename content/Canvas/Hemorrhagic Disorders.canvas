@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"240e8349016281a2","type":"group","x":3120,"y":0,"width":3875,"height":1193,"label":"Untitled group"},
+		{"id":"1fa650f4d846d713","type":"file","file":"Extrinsic and Common Pathway Disorders.md","x":280,"y":-20,"width":780,"height":764},
+		{"id":"ef5e8c4d723ce263","type":"file","file":"Acquired Disorders of Coagulation and Fibrinolysis.md","x":1120,"y":-20,"width":1880,"height":1169},
+		{"id":"a21bf2c11c7c938b","type":"file","file":"Whole Blood Clot Lysis Time.md","x":3140,"y":600,"width":580,"height":262},
+		{"id":"634627267ec92861","type":"file","file":"Euglobulin Lysis Time.md","x":3760,"y":600,"width":596,"height":573},
+		{"id":"ff96f8258ca8c6af","type":"file","file":"Protamine Sulfate Gelation Test.md","x":4400,"y":600,"width":540,"height":419},
+		{"id":"da99ad2863eb1d1f","type":"file","file":"Laboratory Evaluation of Fibrinolysis.md","x":4347,"y":20,"width":646,"height":307},
+		{"id":"69f88edf59348a57","type":"file","file":"Ethanol Gelation Test.md","x":5000,"y":600,"width":651,"height":388},
+		{"id":"2b7562bab870f638","type":"file","file":"Intrinsic Pathway Disorders.md","x":-740,"y":-20,"width":980,"height":852},
+		{"id":"663e03b748e71143","type":"file","file":"Hemorrhagic Disorders.md","x":1865,"y":-800,"width":390,"height":87},
+		{"id":"ac9ee9496c9f00b0","type":"file","file":"Latex D-Dimer Assay.md","x":5700,"y":600,"width":506,"height":303},
+		{"id":"9463e45ccc062380","type":"file","file":"Anticoagulant Therapy.md","x":6240,"y":600,"width":735,"height":420}
+	],
+	"edges":[
+		{"id":"33a8b950e5f161b4","fromNode":"663e03b748e71143","fromSide":"bottom","toNode":"2b7562bab870f638","toSide":"top"},
+		{"id":"08e3cc44481da7fc","fromNode":"663e03b748e71143","fromSide":"bottom","toNode":"1fa650f4d846d713","toSide":"top"},
+		{"id":"39d5e86a2124f853","fromNode":"da99ad2863eb1d1f","fromSide":"bottom","toNode":"a21bf2c11c7c938b","toSide":"top"},
+		{"id":"52b6f1e6acca68e1","fromNode":"da99ad2863eb1d1f","fromSide":"bottom","toNode":"634627267ec92861","toSide":"top"},
+		{"id":"bd5f3a3d8e33a411","fromNode":"da99ad2863eb1d1f","fromSide":"bottom","toNode":"ff96f8258ca8c6af","toSide":"top"},
+		{"id":"27eba0b493485a81","fromNode":"da99ad2863eb1d1f","fromSide":"bottom","toNode":"69f88edf59348a57","toSide":"top"},
+		{"id":"d2f36eaf2e23ff66","fromNode":"da99ad2863eb1d1f","fromSide":"bottom","toNode":"ac9ee9496c9f00b0","toSide":"top"},
+		{"id":"e6d4581713f0385d","fromNode":"da99ad2863eb1d1f","fromSide":"bottom","toNode":"9463e45ccc062380","toSide":"top"},
+		{"id":"4ed145bdf5169d55","fromNode":"663e03b748e71143","fromSide":"bottom","toNode":"ef5e8c4d723ce263","toSide":"top"},
+		{"id":"39b8ad60b5241ea8","fromNode":"663e03b748e71143","fromSide":"bottom","toNode":"da99ad2863eb1d1f","toSide":"top"}
+	]
+}

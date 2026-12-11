@@ -1,0 +1,26 @@
+{
+	"nodes":[
+		{"id":"73593e0d01ac5366","type":"group","x":-747,"y":102,"width":2878,"height":1578,"label":"Untitled group"},
+		{"id":"86bd6fd07893285f","type":"file","file":"Xg Blood Group System (012).md","x":138,"y":122,"width":400,"height":299},
+		{"id":"294b0ba6ef2ca7f8","type":"file","file":"Diego Blood Group System (010).md","x":-727,"y":122,"width":425,"height":748},
+		{"id":"a097cb1475e7d438","type":"file","file":"Cartwright Blood Group System (011).md","x":-271,"y":122,"width":378,"height":389},
+		{"id":"ad887c3abb7c1ae3","type":"file","file":"Landsteiner-Weiner Blood Group System (016).md","x":-260,"y":620,"width":420,"height":460},
+		{"id":"93f86f1e41be5da1","type":"file","file":"Scianna Blood Group System (013).md","x":578,"y":122,"width":400,"height":447},
+		{"id":"5290d32b0a77205c","type":"file","file":"Gerbich Blood Group System (020).md","x":640,"y":620,"width":460,"height":500},
+		{"id":"08eee3ab6c149f6e","type":"file","file":"Gill Blood Group System (029).md","x":471,"y":1149,"width":415,"height":400},
+		{"id":"1ea7b5a33fe176b0","type":"file","file":"Human Leukocyte Antigens Detectable on RBCs.md","x":931,"y":1149,"width":418,"height":462},
+		{"id":"eab16c22edfa05e7","type":"file","file":"Dombrock Blood Group System (014).md","x":1038,"y":122,"width":381,"height":440},
+		{"id":"158edd2d0c7a0fed","type":"file","file":"Chido - Rodgers Blood Group System (017).md","x":200,"y":620,"width":400,"height":410},
+		{"id":"c046c7987db1cf0f","type":"file","file":"John Milton Hagen Blood Group System (026).md","x":131,"y":1149,"width":300,"height":340},
+		{"id":"a0c583cd8095843c","type":"file","file":"Raph Blood Group System (025).md","x":-309,"y":1149,"width":400,"height":486},
+		{"id":"ff49369972eac48a","type":"file","file":"OK Blood Group System (024).md","x":-705,"y":1149,"width":336,"height":391},
+		{"id":"f804731f3776d667","type":"file","file":"Colton Blood Group System (015).md","x":1458,"y":122,"width":420,"height":440},
+		{"id":"90ed8e4f439ab920","type":"file","file":"Knops Blood Group System (022).md","x":1480,"y":620,"width":289,"height":580},
+		{"id":"98d025403f5abdd9","type":"file","file":"Indian Blood Group System (023).md","x":1800,"y":620,"width":311,"height":529},
+		{"id":"32174e72c4ee558c","type":"file","file":"Cromer Blood Group System (021).md","x":1140,"y":620,"width":300,"height":400},
+		{"id":"e3f63a3929bc98ca","type":"file","file":"Minor Blood Group Systems.md","x":318,"y":-80,"width":441,"height":77}
+	],
+	"edges":[
+		{"id":"0297d2c71fc30d13","fromNode":"e3f63a3929bc98ca","fromSide":"bottom","toNode":"73593e0d01ac5366","toSide":"top"}
+	]
+}

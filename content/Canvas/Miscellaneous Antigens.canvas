@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"d86f2fe601548828","x":-400,"y":-380,"width":1800,"height":745,"type":"group","label":"Untitled group"},
+		{"id":"794f4a2952620a2d","x":1440,"y":-380,"width":940,"height":780,"type":"group","label":"Untitled group"},
+		{"id":"d0be8f9d56ae862d","type":"file","file":"Vel.md","x":-380,"y":-80,"width":431,"height":425},
+		{"id":"f9eb2d732248452b","type":"file","file":"Atᵃ.md","x":100,"y":-80,"width":400,"height":356},
+		{"id":"da50c894253012b0","type":"file","file":"Jrᵃ.md","x":540,"y":-80,"width":400,"height":400},
+		{"id":"8c3dc584503ded3b","type":"file","file":"Sdᵃ.md","x":980,"y":-80,"width":400,"height":371},
+		{"id":"5c1ef3059645e173","type":"file","file":"Miscellaneous Antigens.md","x":300,"y":-360,"width":400,"height":80},
+		{"id":"e98b09a0b267757f","type":"file","file":"Summary of Antibody Characteristics.md","x":2900,"y":-363,"width":1025,"height":938,"color":"4"},
+		{"id":"50917fe8e6a95faf","type":"file","file":"High-Incidence Antigens Unrelated to Principal Blood Group Systems.md","x":1460,"y":-360,"width":460,"height":740},
+		{"id":"3105ee02ec72e1be","type":"file","file":"Low-Incidence Antigens Unrelated to Principal Blood Group Systems.md","x":1960,"y":-360,"width":400,"height":467},
+		{"id":"0da9df8343b0b569","type":"file","file":"High-Titer, Low-Avidity (HTLA) Antibodies.md","x":2420,"y":-363,"width":440,"height":629}
+	],
+	"edges":[
+		{"id":"057774be8166f16c","fromNode":"5c1ef3059645e173","fromSide":"bottom","toNode":"d0be8f9d56ae862d","toSide":"top"},
+		{"id":"5413056f0daa9d0f","fromNode":"5c1ef3059645e173","fromSide":"bottom","toNode":"f9eb2d732248452b","toSide":"top"},
+		{"id":"1e734f6190f8c936","fromNode":"5c1ef3059645e173","fromSide":"bottom","toNode":"da50c894253012b0","toSide":"top"},
+		{"id":"45a80b355063e9e5","fromNode":"5c1ef3059645e173","fromSide":"bottom","toNode":"8c3dc584503ded3b","toSide":"top"}
+	]
+}

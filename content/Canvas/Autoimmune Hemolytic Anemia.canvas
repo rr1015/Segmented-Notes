@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"eeb1524892fd6237","x":-480,"y":520,"width":617,"height":472,"type":"file","file":"Conditions Associated with AIHA.md"},
+		{"id":"fb8461dae928efef","x":183,"y":520,"width":704,"height":539,"type":"file","file":"Drug-Induced (AIHA).md"},
+		{"id":"b5d93f9cd5f164ce","x":-1160,"y":520,"width":624,"height":454,"type":"file","file":"Warm and Cold AIHA.md"},
+		{"id":"d91e669c5b7aaa88","x":940,"y":520,"width":520,"height":700,"type":"file","file":"Diagnosis (AIHA).md"},
+		{"id":"6e789b4c4feb261a","x":-34,"y":-360,"width":435,"height":611,"type":"file","file":"Autoimmune Hemolytic Anemia.md"}
+	],
+	"edges":[
+		{"id":"442f252540f1b08b","fromNode":"6e789b4c4feb261a","fromSide":"bottom","toNode":"b5d93f9cd5f164ce","toSide":"top"},
+		{"id":"646916e889261bd7","fromNode":"6e789b4c4feb261a","fromSide":"bottom","toNode":"eeb1524892fd6237","toSide":"top"},
+		{"id":"10e91ea57378aa6a","fromNode":"6e789b4c4feb261a","fromSide":"bottom","toNode":"fb8461dae928efef","toSide":"top"},
+		{"id":"a65dee35caa5760d","fromNode":"6e789b4c4feb261a","fromSide":"bottom","toNode":"d91e669c5b7aaa88","toSide":"top"}
+	]
+}

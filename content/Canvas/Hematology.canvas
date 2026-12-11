@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"97a36debeb8e4b5a","type":"group","x":-40,"y":360,"width":2240,"height":1520,"color":"2","label":"Untitled group"},
+		{"id":"c7af8426088f2bd7","type":"group","x":-40,"y":-280,"width":2240,"height":502,"color":"2","label":"Untitled group"},
+		{"id":"4aeea75821e90f22","type":"file","file":"Canvas/Hematology 1 (Introduction).canvas","x":1,"y":-198,"width":400,"height":400},
+		{"id":"b1198fe37acecee7","type":"file","file":"Canvas/Routine Hematology Procedures.canvas","x":440,"y":-198,"width":400,"height":400},
+		{"id":"ff998b6f62ee06ba","type":"file","file":"Canvas/Special Hematology Procedures.canvas","x":880,"y":-198,"width":400,"height":400},
+		{"id":"1d4e893e9106aa2b","type":"file","file":"Canvas/Hematopoeisis.canvas","x":1320,"y":-198,"width":400,"height":400},
+		{"id":"ece0299f470870df","type":"file","file":"Canvas/Poikilocytosis.canvas","x":1,"y":1440,"width":400,"height":400},
+		{"id":"4b8ac76624408df6","type":"file","file":"Canvas/Hemostasis.canvas","x":1,"y":480,"width":400,"height":400},
+		{"id":"18d40cb0b6fb6305","type":"file","file":"Canvas/Mechanisms of Coagulation and Fibrinolysis.canvas","x":440,"y":480,"width":400,"height":400},
+		{"id":"6ac98e0f57198fba","type":"file","file":"Canvas/Disorders of Hemostasis.canvas","x":1,"y":960,"width":400,"height":400},
+		{"id":"10ce36b29cb38638","type":"file","file":"Canvas/Specimen Collection and Processing in Hemostasis Testing.canvas","x":880,"y":480,"width":400,"height":400},
+		{"id":"dd5c9167ea69ecbf","type":"file","file":"Canvas/RBC Inclusions.canvas","x":441,"y":1440,"width":400,"height":400},
+		{"id":"3347bf58dd6238da","type":"file","file":"Canvas/Leukocyte Disorders.canvas","x":880,"y":1440,"width":400,"height":400},
+		{"id":"62c108d0f5ec0567","type":"file","file":"Canvas/Routine Evaluation of Coagulation.canvas","x":1320,"y":480,"width":400,"height":400},
+		{"id":"1ac0bc0aeb1e0d30","type":"file","file":"Canvas/Tests for Primary Hemostasis.canvas","x":1760,"y":480,"width":400,"height":400},
+		{"id":"5b1ad9033f4258af","type":"file","file":"Canvas/Disorders of Thrombosis.canvas","x":441,"y":960,"width":400,"height":400},
+		{"id":"4b4c5edaf029029e","type":"file","file":"Canvas/Hemorrhagic Disorders.canvas","x":881,"y":960,"width":400,"height":400},
+		{"id":"a7fa206a4a4950b5","type":"file","file":"Canvas/Anemia.canvas","x":1320,"y":960,"width":400,"height":400},
+		{"id":"6145125305e8955b","type":"file","file":"Canvas/Hemoglobinopathies.canvas","x":1760,"y":960,"width":400,"height":400}
+	],
+	"edges":[]
+}
